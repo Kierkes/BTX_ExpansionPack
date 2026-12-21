@@ -40,7 +40,7 @@ namespace BTX_ExpansionPack.Features.Lances
             [HarmonyPrefix]
             public static void Prefix(ref string factionKey)
             {
-                if (!string.IsNullOrEmpty(factionKey) && CurrentYear >= 3052 && factionKey.StartsWith("LiaoA"))
+                if (CurrentYear >= 3052 && !string.IsNullOrEmpty(factionKey) && factionKey.StartsWith("LiaoA"))
                 {
                     Main.Logger.LogDebug($"[LanceOverrides] Forcing augmented lance formation for Capellan faction '{factionKey}' in year {CurrentYear}.");
                     factionKey = "AugmentedLance";

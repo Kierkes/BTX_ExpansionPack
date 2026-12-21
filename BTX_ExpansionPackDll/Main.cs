@@ -18,13 +18,13 @@ namespace BTX_ExpansionPack
     public class Main
     {
         private const string ModName = "BTX_ExpansionPack";
-        private const string HarmonyInstanceId = "com.github.AkiraBrahe.BTX_ExpansionPack";
+        private const string HarmonyInstanceId = "com.github.Kierk.BTX_ExpansionPack";
 
         internal static Harmony harmony;
         internal static string modDir;
         internal static ILog Logger { get; private set; }
         internal static ModSettings Settings { get; private set; }
-        private static bool initSuccess = true;
+        private static bool _initialized = false;
 
         public static bool HasAdvancedMechLab { get; private set; }
         public static bool HasPlayableVehicles => BTSimpleMechAssembly.Assembly.Settings.SalvageAndAssembleVehicles;
@@ -36,18 +36,20 @@ namespace BTX_ExpansionPack
 
             try
             {
+                // CheckModTekVersion(); // Add in future updates
                 Settings = JsonConvert.DeserializeObject<ModSettings>(settingsJSON) ?? new ModSettings();
                 HasAdvancedMechLab = Directory.Exists(Path.Combine(Path.GetDirectoryName(directory), "BTX_AdvancedMechLab"));
                 harmony = new Harmony(HarmonyInstanceId);
 
                 UpdateDynamicDifficultyLances(MetadataDatabase.Instance);
+                UnpatchConflictingMethods();
                 ApplyHarmonyPatches();
                 RegisterModComponents();
+                _initialized = true;
             }
             catch (Exception ex)
             {
-                initSuccess = false;
-                Logger.LogError($"Failed during initialization: {ex.Message}");
+                Logger.LogError($"Failed during initialization: {ex}");
             }
 
             Logger.Log("Mod initialized!");
@@ -55,7 +57,7 @@ namespace BTX_ExpansionPack
 
         public static void FinishedLoading()
         {
-            if (!initSuccess)
+            if (!_initialized)
             {
                 Logger.LogWarning("Skipping post-config setup. Initialization failed.");
                 return;
@@ -70,8 +72,20 @@ namespace BTX_ExpansionPack
             }
             catch (Exception ex)
             {
-                initSuccess = false;
-                Logger.LogError($"Failed during post-loading setup: {ex.Message}");
+                Logger.LogError($"Failed during post-loading setup: {ex}");
+            }
+        }
+
+        #region Init Phase
+
+        internal static void CheckModTekVersion()
+        {
+            var modTekAssembly = AppDomain.CurrentDomain.GetAssemblies().FirstOrDefault(a => a.GetName().Name == "ModTek");
+            var modTekVersion = modTekAssembly?.GetName().Version;
+
+            if (modTekVersion != null && modTekVersion.CompareTo(new Version(4, 5, 2)) < 0)
+            {
+                Logger.LogWarning("Outdated ModTek version detected. Please update to version 4.5.2 or higher.");
             }
         }
 
@@ -79,35 +93,10 @@ namespace BTX_ExpansionPack
         {
             mdd.ClearDynamicLanceDifficulty();
             mdd.BulkInsertDynamicLanceDifficulty(dynamicLanceDefs);
-            Logger.LogDebug("[1/3] Successfully updated dynamic lance definitions.");
+            Logger.LogDebug("[1/4] Successfully updated dynamic lance definitions.");
         }
 
-        internal static void ApplyHarmonyPatches()
-        {
-            UnpatchConflictingMethods();
-
-            try
-            {
-                harmony.PatchAll(Assembly.GetExecutingAssembly());
-                Logger.LogDebug("[2/3] Successfully applied Harmony patches.");
-            }
-            catch (Exception ex)
-            {
-                initSuccess = false;
-                Logger.LogError($"Error applying Harmony patches: {ex.Message}");
-            }
-        }
-
-        internal static void RegisterModComponents()
-        {
-            // PlayableVehicles.Register();
-            ComponentUpgrader.Register();
-            MovableBlockers.Register();
-
-            Logger.LogDebug("[3/3] Successfully registered mod components.");
-        }
-
-        private static void UnpatchConflictingMethods()
+        internal static void UnpatchConflictingMethods()
         {
             try
             {
@@ -155,45 +144,90 @@ namespace BTX_ExpansionPack
                 // --- Mech Affinity ---
                 /* Stock Config Tooltip */
                 harmony.Unpatch(AccessTools.DeclaredMethod(typeof(MechLabStockInfoPopup), "StockMechDefLoaded"), HarmonyPatchType.Postfix, "ca.jwolf.MechAffinity");
+
+                Logger.LogDebug("[2/4] Successfully unpatched conflicting methods.");
             }
             catch (Exception ex)
             {
-                initSuccess = false;
                 Logger.LogError($"Error unpatching conflicting methods: {ex.Message}");
+                throw;
             }
         }
 
+        internal static void ApplyHarmonyPatches()
+        {
+            try
+            {
+                harmony.PatchAll(Assembly.GetExecutingAssembly());
+                Logger.LogDebug("[3/4] Successfully applied Harmony patches.");
+            }
+            catch (Exception ex)
+            {
+                Logger.LogError($"Error applying Harmony patches: {ex.Message}");
+                throw;
+            }
+        }
+
+        internal static void RegisterModComponents()
+        {
+            // PlayableVehicles.Register();
+            ComponentUpgrader.Register();
+            MovableBlockers.Register();
+
+            Logger.LogDebug("[4/4] Successfully registered mod components.");
+        }
+
+        #endregion
+
+        #region Post-Init Phase
+
         internal static void ApplySettings()
         {
-            // Override anti-air to hit bonus
-            Quirks.MechQuirks.modSettings.AntiAircraftTargetingToHit = -4;
+            ApplyBEXSettings();
+            ApplyQuirkSettings();
+            RemoveNonStandardAmmoBins();
+        }
 
-            // Override engine quirk bonuses
-            Quirks.MechQuirks.modSettings.LargeToHit = 0;
-            Quirks.MechQuirks.modSettings.LargeInitiative = -1;
-            Quirks.MechQuirks.modSettings.ExtraLargeToHit = 1;
-            Quirks.MechQuirks.modSettings.ExtraLargeInitiative = -1;
-            Quirks.MechQuirks.modSettings.ExtremeToHit = 2;
-            Quirks.MechQuirks.modSettings.ExtremeInitiative = -1;
-
+        private static void ApplyBEXSettings()
+        {
             // Use custom DHS engine cooling
-            Extended_CE.Core.Settings.DHSEngineCooling = HasAdvancedMechLab ? 60 : Settings.Gameplay.UseCustomDHSEngineCooling
+            var bexSettings = Extended_CE.Core.Settings;
+            bexSettings.DHSEngineCooling = HasAdvancedMechLab ? 60 : Settings.Gameplay.UseCustomDHSEngineCooling
                 ? (int)Math.Round(30 * Settings.Gameplay.DHSEngineCoolingMultiplier)
-                : Extended_CE.Core.Settings.DHSEngineCooling;
+                : bexSettings.DHSEngineCooling;
+        }
 
-            // Remove non-standard ammo bins from shops
+        private static void ApplyQuirkSettings()
+        {
+            var settings = Quirks.MechQuirks.modSettings;
+            if (settings != null)
+            {
+                // Override anti-air to hit bonus
+                settings.AntiAircraftTargetingToHit = -4;
+
+                // Override engine quirk bonuses
+                settings.LargeToHit = 0;
+                settings.LargeInitiative = -1;
+                settings.ExtraLargeToHit = 1;
+                settings.ExtraLargeInitiative = -1;
+                settings.ExtremeToHit = 2;
+                settings.ExtremeInitiative = -1;
+            }
+        }
+
+        private static void RemoveNonStandardAmmoBins()
+        {
             if (Settings.Gameplay.RemoveNonStandardAmmoBins)
             {
-                if (BTX_CAC_CompatibilityDll.ItemCollectionDef_FromCSV.Replaces != null)
-                {
-                    List<string> keysToRemove = [.. BTX_CAC_CompatibilityDll.ItemCollectionDef_FromCSV.Replaces
+                var itemsToReplace = BTX_CAC_CompatibilityDll.ItemCollectionDef_FromCSV.Replaces;
+                if (itemsToReplace == null) return;
+                List<string> keysToRemove = [.. itemsToReplace
                         .Keys
                         .Where(key => key.StartsWith("Ammo_"))];
 
-                    foreach (string key in keysToRemove)
-                    {
-                        BTX_CAC_CompatibilityDll.ItemCollectionDef_FromCSV.Replaces.Remove(key);
-                    }
+                foreach (string key in keysToRemove)
+                {
+                    BTX_CAC_CompatibilityDll.ItemCollectionDef_FromCSV.Replaces.Remove(key);
                 }
             }
         }
@@ -213,11 +247,10 @@ namespace BTX_ExpansionPack
                 BTX_CAC_CompatibilityDll.ItemCollectionDef_FromCSV.Replaces["Gear_Mortar_MechMortar"].Amount = 1;
             }
 
-            // Update splits for new ammo bins and artillery weapons, remove non-salvageable SLDF weapons, and add prefix to all armor items
+            // Update items to replace when found in inventory (obsolete -> new) and add prefix to all armor items
             if (BTX_CAC_CompatibilityDll.Main.Splits != null)
             {
                 BTX_CAC_CompatibilityDll.Main.Splits.Remove("Ammo_AmmunitionBox_Generic_SRM_Inferno_Half");
-
                 var customSplits = new Dictionary<string, BTX_CAC_CompatibilityDll.WeaponAddonSplit>
                 {
                     // Ammo bins
@@ -298,6 +331,7 @@ namespace BTX_ExpansionPack
                 }
             }
 
+            // Ensure compatibility without playable vehicles
             if (!HasPlayableVehicles)
             {
                 foreach (var entry in FactionStores.FactionStoreScheduleBySystem)
@@ -391,13 +425,15 @@ namespace BTX_ExpansionPack
             FullXotlTables.Logger.Log("Done.");
         }
 
+        #endregion
+
         [HarmonyPatch(typeof(MainMenu), "Init")]
         public static class MainMenu_Init
         {
             [HarmonyPostfix]
             public static void Postfix()
             {
-                if (!initSuccess)
+                if (!_initialized)
                 {
                     Logger.LogError("Initialization failed.");
                     GenericPopupBuilder.Create(GenericPopupType.Warning,

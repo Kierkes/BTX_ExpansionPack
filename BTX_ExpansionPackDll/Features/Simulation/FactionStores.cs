@@ -161,7 +161,7 @@ namespace BTX_ExpansionPack.Features.Simulation
             return Regex.Replace(systemName, @"\s*\(.*\)", "");
         }
 
-        public static readonly Dictionary<string, string> SpecialSystemAliases = new()
+        private static readonly Dictionary<string, string> SpecialSystemAliases = new()
         {
             { "starsystemdef_TauCeti(NewEarth2116+)", "NewEarth" },
             { "starsystemdef_AlphaEridani(Achernar)", "Achernar" },

@@ -401,13 +401,13 @@ namespace BTX_ExpansionPack.Fixes.UI
         }
 
         /// <summary>
-        /// Enables the "Partial Refit" option for vehicles by default.
+        /// Enables partial vehicle refits, since Custom Units mod doesn't enable them by default.
         /// </summary>
         [HarmonyPatch(typeof(SaveManager), MethodType.Constructor, [typeof(MessageCenter)])]
         public static class SaveManager_Constructor
         {
             [HarmonyPrepare]
-            public static bool Prepare() => Main.HasPlayableVehicles && Main.Settings.Vehicle.EnablePartialVehicleRefits;
+            public static bool Prepare() => Main.Settings.Vehicle.EnablePartialVehicleRefits && Main.HasPlayableVehicles;
 
             [HarmonyPostfix]
             public static void Postfix()
