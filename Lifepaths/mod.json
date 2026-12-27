@@ -9,10 +9,6 @@
   "DependsOn": [ "BT_Extended_Timeline" ],
 
   "Manifest": [
-    {
-      "Type": "LifepathNodeDef",
-      "Path": "lifepathNode",
-      "AddToDB": false
-    }
+    { "Type": "LifepathNodeDef", "Path": "lifepathNode" }
   ]
 }

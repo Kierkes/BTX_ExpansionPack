@@ -1,20 +1,20 @@
 {
 	"Name": "JwTweaks",
-	"Version": "1.0.0",
 	"Enabled": true,
-	"Hidden": false,
+	"Hidden": true,
+	"PackagedOn": "2026-12-18T00:00:00Z",
 	"Author": "Jamie Wolf",
-	"DLL": "JwTweaks.dll",
-	"DLLEntryPoint": "JwTweaks.JTCore.Init",
 	"DependsOn": [
 		"IRBTModUtils"
 	],
-	"ConflictsWith": [],
-	"Manifest": [],
+	"DLL": "JwTweaks.dll",
+	"DLLEntryPoint": "JwTweaks.JTCore.Init",
 	"Settings": {
 		"ShowTooltips": true,
 		"ImprovedSaveSerialization": true,
+		"FixTravelContracts" : true,
 		"CustomSaveBlocks": true,
-		"EnhancedContractRequirements": true
+		"EnhancedContractRequirements": true,
+		"SaveLoadPerformanceEnhancements": true
 	}
 }

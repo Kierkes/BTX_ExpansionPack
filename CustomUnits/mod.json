@@ -62,6 +62,10 @@
     "DeployManualSpawnProtection": false,
     "DeployAutoSpawnProtection": false,
     "AskForDeployManual": true,
+    "ManualDeployForbidContractTypes": [
+      "Scramble_DefendBase",
+      "Split_DefendBase"
+    ],
     "Lances": [
       {
         "size": 4,
