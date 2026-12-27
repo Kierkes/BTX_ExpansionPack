@@ -4,7 +4,8 @@
   "affinityData": {
     "chassisNames": [
       "chrprfmech_cugulonbase-001_25",
-      "chrPrfMech_urbanmechBase-001_30"
+      "chrPrfMech_urbanmechBase-001_30",
+      "chrprfmech_urbiebase_30"
     ],
     "idType": "AssemblyVariant",
     "altMaps": [],

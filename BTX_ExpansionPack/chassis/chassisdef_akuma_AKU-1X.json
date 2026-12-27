@@ -14,7 +14,7 @@
   "MovementCapDefID": "movedef_mech_assault_3",
   "PathingCapDefID": "pathingdef_assault",
   "HardpointDataDefID": "hardpointdatadef_atlas3",
-  "PrefabIdentifier": "chrPrfMech_atlas3Base-001",
+  "PrefabIdentifier": "chrprfmech_atlas3base-001",
   "PrefabBase": "atlas3",
   "Tonnage": 90,
   "InitialTonnage": 25,
