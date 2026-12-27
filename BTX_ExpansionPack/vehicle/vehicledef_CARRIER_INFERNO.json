@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Inferno Carrier</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>180 ICE</color></b>\n\nThe SRM Carrier is a generic tracked vehicle designed to carry and launch short-range missiles. It is a relatively inexpensive and easy-to-produce vehicle, making it a popular choice for many factions.\n\nThis field-refit variant of the SRM Carrier replaces the standard ammunition with Inferno rounds, making it an even more dangerous foe in the hands of a skilled crew.",
     "Icon": "uixVhclIcon_srmcarrier",
     "Cost": 1846000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
@@ -160,5 +160,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": null
+  "MinAppearanceDate": "3025-01-01T00:00:00Z"
 }

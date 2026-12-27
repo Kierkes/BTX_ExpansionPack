@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Morningstar City Command Vehicle</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>280 XL</color></b>\n\nThe Morningstar is a specialized vehicle designed to coordinate urban battles. Its effectiveness has led to plans for expanded production outside the Federated Suns, even though the Morningstar is designed specifically to make use of their special autocannon munitions.\n\nThe vehicle is typically built around a C3 Master Computer, coordinating the fire of three other C3-equipped units. Protected by nine tons of armor, it's equipped with an Autocannon/10 and two tons of ammunition. A Targeting Computer improves the autocannon's accuracy, while three Machine Guns deter infantry attacks.",
     "Icon": "uixVhclIcon_morningstar",
     "Cost": 8353000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

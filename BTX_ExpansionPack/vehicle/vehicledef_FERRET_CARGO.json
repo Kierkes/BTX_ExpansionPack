@@ -3,9 +3,9 @@
     "items": [
       "mr-resize-0.6-0.6-0.45",
       "unit_vehicle",
-      "unit_weaponless",
       "unit_light",
       "unit_vtol",
+      "unit_weaponless",
       "unit_noncombatant",
       "role_none",
       "unit_armor_low",

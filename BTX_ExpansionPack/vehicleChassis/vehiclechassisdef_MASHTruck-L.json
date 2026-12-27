@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "MASH Truck",
-      "Exclude": false
+      "PrefabID": "MASH Truck"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>MASH Truck (Large)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>80 Fusion</color></b>\n\nMASH Trucks (Mobile Army Surgical Hospital) are mobile medical units equipped with state-of-the-art medical equipment and surgical facilities. They are often deployed near the front lines, so that they can provide immediate care to injured soldiers.\n\nThis uncommon refit of the MASH Truck removes most of the medical equipment to hold a full platoon of infantry, and swaps the Small Lasers for a One-Shot SRM-2 to deter pursuers.",
     "Icon": "uixVhclIcon_mashtruck",
     "Cost": 271000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": null,
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 0.85,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 6,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

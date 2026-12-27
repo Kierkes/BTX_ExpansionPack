@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Ares",
-      "Exclude": false
+      "PrefabID": "Ares"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ares Medium Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>5/8 (Tracked)</color>\tEngine: <color=#85DBF6>200 Fusion</color></b>\n\nThe Ares is a medium tank designed for long-range fire support. Fast and maneuverable, but with relatively light armor, it is best used in conjunction with APCs to support infantry. Its main weapon is an ER Large Laser mounted in the turret, supplemented by an LRM-15 and LRM-10 with Artemis IV FCS mounted in the front.",
     "Icon": "uixVhclIcon_ares",
     "Cost": 2149000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Medium Tank",

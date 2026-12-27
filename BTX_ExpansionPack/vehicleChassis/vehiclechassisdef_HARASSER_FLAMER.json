@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Harasser",
-      "Exclude": false
+      "PrefabID": "Harasser"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Harasser Missile Platform (Flamer)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (Hover)</color>\tEngine: <color=#85DBF6>120 ICE</color></b>\n\nThe Harasser is a low-cost hover tank equipped with a variety of missile launchers that was widely integrated into Galleon Light Tank units in the Free Worlds League.\n\nThis highly specialized 2851 variant mounts a vehicle Flamer and two SRM-4 racks in place of the SRM-6 racks.",
     "Icon": "uixVhclIcon_harasser",
     "Cost": 525000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Missile Platform",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

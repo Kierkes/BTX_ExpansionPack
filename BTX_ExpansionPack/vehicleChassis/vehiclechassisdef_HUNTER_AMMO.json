@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Hunter",
-      "Exclude": false
+      "PrefabID": "Hunter"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Hunter Light Support Tank (Ammo)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Tracked)</color>\tEngine: <color=#85DBF6>175 Fusion</color></b>\n\nThe Hunter Light Support Tank, popular among planetary militias and second-line units, is a cheap, reliable, and effective combat vehicle designed by Defiance Industries to provide covering fire support for withdrawing combat units from the front lines.\n\nThis 2960 variant drops the flamer for an additional ton of ammunition for its 20-tubed LRM launcher.",
     "Icon": "uixVhclIcon_hunter",
     "Cost": 1166000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Light Support Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

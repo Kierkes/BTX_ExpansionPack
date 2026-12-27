@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Morningstar",
-      "Exclude": false
+      "PrefabID": "Morningstar"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Morningstar City Command Vehicle (Laser)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>280 XL</color></b>\n\nThe Morningstar is a specialized vehicle designed to coordinate urban battles. Its effectiveness has led to plans for expanded production outside the Federated Suns, even though the Morningstar is designed specifically to make use of their special autocannon munitions.\n\nThis unpopular variant developed in 3065 removes the C3 Computer that is the Morningstar's entire reason for existing to replace it with a Large Laser.",
     "Icon": "uixVhclIcon_morningstar",
     "Cost": 6545000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "City Command Vehicle",
@@ -26,7 +26,7 @@
   "Tonnage": 60,
   "weightClass": "HEAVY",
   "BattleValue": 4700000,
-  "TopSpeed": 64.8,
+  "TopSpeed": 86.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,

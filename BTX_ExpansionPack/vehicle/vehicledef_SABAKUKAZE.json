@@ -11,6 +11,7 @@
       "unit_range_medium",
       "unit_armor_high",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
       "unit_playable_tanks"
     ],
@@ -24,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Sabaku Kaze Heavy Scout Hover Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>215 Fusion</color></b>\n\nThe Sabaku Kaze, which literally means \"Desert Wind\", is a hovertank based on the ancient Sand Devil design. A Davion strike destroyed its production plant, causing the Sabaku Kaze to fade from Combine front-line units and history.\n\nThe vehicle is equipped with four Medium Lasers and two Small Lasers in its turret, and forward- and rear-mounted SRM-4 launchers with a ton of ammunition for additional firepower.",
     "Icon": "uixVhclIcon_sabakukaze",
     "Cost": 2633000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

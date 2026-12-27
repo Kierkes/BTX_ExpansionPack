@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Mobile HQ (ICE)",
-      "Exclude": true
+      "PrefabID": "Mobile HQ (ICE)"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Mobile HQ (ICE - LL)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>55 ICE</color></b>\n\nMobile HQ vehicles were first developed by the SLDF for large-scale planetary operations. However, their numbers dwindled during the Succession Wars, as their remaining functional equipment was removed and installed in smaller command vans.\n\nAnother Succession Wars era downgrade uses an internal combustion engine and outfits the Mobile HQ with a Large Laser. The need for generators significantly reduces the communications gear capacity.",
     "Icon": "uixVhclIcon_mobilehq",
     "Cost": 263000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": null,
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 0.85,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 6,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

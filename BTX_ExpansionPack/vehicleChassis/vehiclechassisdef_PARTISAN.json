@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Partisan",
-      "Exclude": false
+      "PrefabID": "Partisan"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Partisan Heavy Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 ICE</color></b>\n\nKallon Industries, known for their anti-aircraft 'Mechs, designed the Partisan to offer a cheaper, more easily produced vehicle with a targeting system capable of tracking up to 200 targets, computing optimal targets, and linking to other Partisans' systems.\n\nThe Partisan's four turret-mounted Autocannon AC/5s are supplied with two tons of airbursting shells that are optimized for destroying aircraft. But these autocannons are also effective at providing direct fire support and can even be used to shoot down enemy missiles. In addition, the Partisan carries two Machine Guns for defense against infantry.",
     "Icon": "uixVhclIcon_partisan",
     "Cost": 1867000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

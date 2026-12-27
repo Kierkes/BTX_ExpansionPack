@@ -6,7 +6,6 @@
       "unit_vehicle_apc",
       "unit_light",
       "unit_hover",
-      "unit_noncombatant",
       "role_scout",
       "unit_lance_support",
       "unit_range_medium",
@@ -26,8 +25,8 @@
     "UIName": "Heavy Hover APC (SRM)",
     "Details": "<b>Name: <color=#85DBF6>Heavy Hover APC (SRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>75 ICE</color></b>\n\nThe Heavy Hover APC is a larger version of the Hover APC that can carry up to two platoons of infantry.\n\nSimilar to the LRM variant, this variant retains the front-mounted Machine Guns but loses three tons of infantry bay capacity, which is replaced with a front-mounted SRM-4 with 25 rounds of ammunition.",
     "Icon": "uixVhclIcon_heavyhoverapc",
-    "Cost": 319000,
-    "Rarity": 0,
+    "Cost": 318000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

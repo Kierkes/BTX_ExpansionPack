@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Partisan Heavy Tank (AC/2)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 ICE</color></b>\n\nKallon Industries, known for their anti-aircraft 'Mechs, designed the Partisan to offer a cheaper, more easily produced vehicle with a targeting system capable of tracking up to 200 targets, computing optimal targets, and linking to other Partisans' systems.\n\nThe AC/2 Partisan, a 3002 experiment to increase the effectiveness of the standard Partisan, replaces its four AC/5 autocannons with five AC/2 autocannons.",
     "Icon": "uixVhclIcon_partisan",
     "Cost": 1629000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

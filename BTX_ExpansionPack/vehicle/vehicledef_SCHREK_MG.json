@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Schrek PPC Carrier (Anti-Infantry)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nDesigned for extended, long-range bombardments, the Schrek PPC carrier is capable of unleashing a deadly rain of particle fire.\n\nIntroduced in 2833, this field variant sacrifices some armor for two Machine Guns to fend off infantry attacks.",
     "Icon": "uixVhclIcon_schrek",
     "Cost": 3812000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

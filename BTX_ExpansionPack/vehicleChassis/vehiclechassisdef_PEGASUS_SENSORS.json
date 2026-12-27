@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Pegasus",
-      "Exclude": false
+      "PrefabID": "Pegasus"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Pegasus Scout Hover Tank (Sensors)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>105 ICE</color></b>\n\nThe Pegasus is a popular recon hovercraft due to its good speed, decent armor, and respectable firepower. It can be found in almost all militaries, having been introduced during the First Succession War.\n\nThis 2798 version downgrades the SRM-6 racks with SRM-4 ones. The freed space is occupied by a Remote Sensor Dispenser.",
     "Icon": "uixVhclIcon_pegasus",
     "Cost": 909000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Scout Hover Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

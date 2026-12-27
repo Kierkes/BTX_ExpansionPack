@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Main Gauche",
-      "Exclude": false
+      "PrefabID": "Main Gauche"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Main Gauche Light Support Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>120 Fusion</color></b>\n\nThe Main Gauche is a fire support tank designed to complement Brooks Incorporated's Galleon. Though slower, its five tons of protection and long-range capabilities make it an ideal companion.\n\nThe primary weapon of the Main Gauche is a Light Gauss Rifle capable of engaging targets at extreme ranges. The tank's single-ton ammunition magazine limits sustained fire, necessitating careful targeting, especially since its only backup is a pair of Machine Guns, which are only a credible threat to unarmored infantry.",
     "Icon": "uixVhclIcon_maingauche",
     "Cost": 833000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Light Support Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

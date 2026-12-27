@@ -3,10 +3,9 @@
     "items": [
       "mr-resize-1.1-1.1-0.9",
       "unit_vehicle",
-      "unit_weaponless",
       "unit_light",
       "unit_wheels",
-      "unit_noncombatant",
+      "unit_weaponless",
       "role_scout",
       "unit_lance_vanguard",
       "unit_armor_high",
@@ -23,7 +22,7 @@
     "Details": "<b>Name: <color=#85DBF6>Swift Wind Scout Car (Armor)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (Wheeled)</color>\tEngine: <color=#85DBF6>60 Fusion</color></b>\n\nThe Swift Wind is a one-person scout car designed for the Capellan Confederation Armed Forces. It boasts advanced communication gear and fast speed, ensuring the pilot gets where they need to be and get out of there just as quickly, all while relaying information.\n\nAn uncommon Swift Wind variant, the Armored Swift Wind trades the cargo bay and most of the communications equipment for additional armor.",
     "Icon": "uixVhclIcon_swiftwind",
     "Cost": 90000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
@@ -66,5 +65,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": null
+  "MinAppearanceDate": "3025-01-01T00:00:00Z"
 }

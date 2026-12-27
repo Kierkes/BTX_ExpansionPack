@@ -9,6 +9,7 @@
       "unit_lance_vanguard",
       "unit_armor_low",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
       "unit_veepack"
     ],
@@ -22,7 +23,7 @@
     "Details": "<b>Name: <color=#85DBF6>Hover Scout</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (Hover)</color>\tEngine: <color=#85DBF6>80 Fusion</color></b>\n\nA generic design with no specific origin, the Hover Scout is a 10-ton hovercraft powered by a fusion engine. It has been encountered throughout the Inner Sphere and Periphery since at least 2801, although the use of a fusion engine is unusual for the lostech era.\n\nThe Hover Scout's armament consists of a turret-mounted Medium Laser. It also carries 1.65 tons of unspecified sensor equipment and one ton of armor, distributed almost evenly with a slight emphasis on the front.",
     "Icon": "uixVhclIcon_hoverapc",
     "Cost": 169000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

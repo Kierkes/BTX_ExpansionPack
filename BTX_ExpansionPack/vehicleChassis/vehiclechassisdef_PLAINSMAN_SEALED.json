@@ -1,16 +1,19 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Plainsman",
-      "Exclude": true
+      "PrefabID": "Plainsman (Fuel Cell)"
     }
   },
   "CustomParts": {
-    "MoveCost": "Amphibious",
-    "CrewLocation": "None",
+    "FiringArc": 360,
+    "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "Unaffected": {
-      "Fire": "true"
-    }
+      "Fire": true
+    },
+    "CrewLocation": "None"
   },
   "Description": {
     "Id": "vehiclechassisdef_PLAINSMAN_SEALED",
@@ -18,7 +21,7 @@
     "Details": "<b>Name: <color=#85DBF6>Plainsman Medium Hovertank (Sealed)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>140 Fuel Cell</color></b>\n\nThe Plainsman is a fast and hard-hitting hovertank designed by Pinard Protectorates Limited at the request of Wolf's Dragoons. It became a staple of many second-line forces throughout the Inner Sphere.\n\nThis version uses a flotation hull and environmental sealing to participate in amphibious operations. A fuel cell-powered motor replaces the ICE engine, and a single torpedo launcher replaces the forward-firing missile launcher.",
     "Icon": "uixVhclIcon_plainsman",
     "Cost": 1487000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Medium Hovertank",
@@ -37,7 +40,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Po",
-      "Exclude": false
+      "PrefabID": "Po"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {

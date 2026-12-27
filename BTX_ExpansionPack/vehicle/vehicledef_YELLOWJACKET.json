@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Yellow Jacket Gunship</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (VTOL)</color>\tEngine: <color=#85DBF6>40 ICE</color></b>\n\nOne of many VTOL designs in response to the Clan threat, the Yellow Jacket is a highly mobile fire support platform. Its single, powerful weapon allows for sustained long-range fire, making a lance of Yellow Jackets one of the most lethal forces an enemy can face.\n\nThe Yellow Jacket is built around a Gauss Rifle. This massive weapon, which constitutes the bulk of the craft's weight, can hurl rounds at speeds up to Mach 2.2. The Yellow Jacket's two tons of ammunition allow it to remain on the field for extended sorties, wreaking havoc on enemy lines.",
     "Icon": "uixVhclIcon_yellowjacket",
     "Cost": 1120000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

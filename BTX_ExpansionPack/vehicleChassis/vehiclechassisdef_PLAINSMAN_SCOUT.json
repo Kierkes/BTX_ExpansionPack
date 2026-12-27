@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Plainsman",
-      "Exclude": false
+      "PrefabID": "Plainsman"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Plainsman Medium Hovertank (Scout)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>140 ICE</color></b>\n\nThe Plainsman is a fast and hard-hitting hovertank designed by Pinard Protectorates Limited at the request of Wolf's Dragoons. It became a staple of many second-line forces throughout the Inner Sphere.\n\nThis 3065 variant replaces the front-mounted SRM-2 and its ammo with a Beagle Active Probe. This change allows for an additional half-ton of armor in critical areas to compensate for the loss of firepower.",
     "Icon": "uixVhclIcon_plainsman",
     "Cost": 1157000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Medium Hovertank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.4",
+      "unit_clan",
       "unit_omni_vehicle",
       "unit_vehicle",
       "unit_medium",
@@ -10,10 +11,11 @@
       "unit_lance_vanguard",
       "unit_range_medium",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -25,7 +27,7 @@
     "Details": "<b>Name: <color=#85DBF6>Epona Pursuit Tank B</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>215 Fusion</color></b>\n\nThe Epona Pursuit Tank was once a front-line unit in the most prestigious Galaxies of the Horses. Known for its speed and scouting capabilities, it is built on the largest hovercraft frame possible, reaching 150 km/h at the expense of armor.\n\nMeant for use in open terrain, the Epona B carries a large gun in the form of an Ultra Autocannon/10 in its turret. This is supplemented by two Streak SRM-4s in the vehicle's front that can exploit any holes the autocannon makes in an enemy's armor.",
     "Icon": "uixVhclIcon_epona",
     "Cost": 4062000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

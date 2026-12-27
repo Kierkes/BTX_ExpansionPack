@@ -5,7 +5,6 @@
       "unit_vehicle",
       "unit_light",
       "unit_vtol",
-      "unit_noncombatant",
       "role_scout",
       "unit_lance_vanguard",
       "unit_lance_support",
@@ -26,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ripper Infantry Transport (ERML)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>70 Fusion</color></b>\n\nThe Ripper is a VTOL aircraft that can carry a squad of infantry and their equipment. It was designed for quick response and deployment, and is often used to transport elite or jump infantry.\n\nThis simple modification replaces the standard lasers with ER Medium Lasers, increasing the weapon's range.",
     "Icon": "uixVhclIcon_ripper",
     "Cost": 389000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

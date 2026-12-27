@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Demolisher (Fusion)",
-      "Exclude": false
+      "PrefabID": "Demolisher (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Demolisher Heavy Tank (LB-X)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nTall, squat, and using four treads, the Demolisher has a well-earned, though sometimes exaggerated, reputation as one of the most deadly vehicles on the battlefield.\n\nA field refit that swaps the standard AC/20's for a pair of LB-20X's, this Demolisher is found throughout Davion and Lyran space, particularly among militia units not able to afford newer tanks.",
     "Icon": "uixVhclIcon_demolisher",
     "Cost": 5285000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

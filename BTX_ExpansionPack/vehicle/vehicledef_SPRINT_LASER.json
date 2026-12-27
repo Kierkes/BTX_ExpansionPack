@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Sprint Scout Helicopter (Laser)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>13/20 (VTOL)</color>\tEngine: <color=#85DBF6>80 Fusion</color></b>\n\nThe Sprint, a nimble scout helicopter, gained popularity in the Inner Sphere due to its ability to monitor Clan deployments and call in artillery. It is widely used in scout and recon detachments, despite its mediocre armor.\n\nThis variant trades the TAG for a single Medium Laser, enhancing its self-defense capabilities.",
     "Icon": "uixVhclIcon_sprint",
     "Cost": 491000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

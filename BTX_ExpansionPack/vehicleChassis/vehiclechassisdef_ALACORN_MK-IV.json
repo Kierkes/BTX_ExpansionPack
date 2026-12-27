@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Alacorn",
-      "Exclude": false
+      "PrefabID": "Alacorn (XL)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Alacorn Heavy Tank Mk IV</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>285 XL</color></b>\n\nDeveloped by the New Earth Trading Company in 2561, the Alacorn quickly gained a reputation in the SLDF as an effective and dependable tank.\n\nThe Alacorn Mk IV, a prototype developed shortly after the Mk III in 2588, is essentially an upgrade of the Mk II. It is still outfitted with the ultimate big-gun of its era: a trio of AC/20s. Despite addressing some of the Mk II's shortcomings, most notably its lack of armor, it had a limited production run.",
     "Icon": "uixVhclIcon_alacorn",
     "Cost": 16570000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

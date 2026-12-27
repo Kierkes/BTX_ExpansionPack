@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1",
+      "unit_clan",
       "unit_vehicle",
       "unit_vehicle_spotter",
       "unit_light",
@@ -11,10 +12,11 @@
       "unit_lance_assassin",
       "unit_range_medium",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_playable_tanks",
-      "unit_clan"
+      "unit_playable_tanks"
     ],
     "tagSetSourceFile": ""
   },

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Skulker",
-      "Exclude": false
+      "PrefabID": "Skulker"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -30,10 +30,10 @@
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

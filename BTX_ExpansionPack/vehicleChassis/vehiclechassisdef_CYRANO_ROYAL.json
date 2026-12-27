@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Cyrano",
-      "Exclude": true
+      "PrefabID": "Cyrano (XL)"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_CYRANO_ROYAL",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Cyrano Gunship (Royal)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>220 XL</color></b>\n\nThe Cyrano is a heavy VTOL that served as the SLDF's primary attack gunship. Production ceased after its manufacturing facility was destroyed in 2840.\n\nThe SLDF Royal units used an upgraded model that replaced the standard engine with an extralight version. The weight saving allows the VTOL to carry an extra one and a half tons of armor and two side-mounted Anti-Missile Systems. It also swaps its trademark laser for an extended range model and adds a TAG for good measure.",
     "Icon": "uixVhclIcon_cyrano",
     "Cost": 5266000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Gunship",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

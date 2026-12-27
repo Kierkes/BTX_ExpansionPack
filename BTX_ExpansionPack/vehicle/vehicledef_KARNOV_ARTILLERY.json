@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Karnov UR Transport (Artillery)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (VTOL)</color>\tEngine: <color=#85DBF6>100 Fusion</color></b>\n\nThe Karnov UR Transport is a heavy-lift VTOL used by the Successor State armed forces and mercenary units for supply and logistics missions for centuries.\n\nSimilar to the AC variant, the Artillery Karnov carries a Thumper artillery piece and 20 rounds of ammunition in place of the autocannon.",
     "Icon": "uixVhclIcon_karnov",
     "Cost": 1154000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

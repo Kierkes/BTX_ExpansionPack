@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Falcon",
-      "Exclude": false
+      "PrefabID": "Falcon"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Falcon Hover Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>215 ICE</color></b>\n\nThe Falcon, an upgraded variant of the LTV-4, is a versatile front-line combat hovertank designed to defend against bandits. Its more powerful engine allows it to outmaneuver enemy BattleMechs and destroy the vehicle's motive systems, crippling raid forces that rely on their speed. The hovertank is equipped with a Medium Laser and two SRM-6 racks for flanking and anti-armor missions. It has five and a half tons of standard armor, the same as the LTV-4. It also has a cargo bay for light-weight courier missions and extended patrols, although its internal combustion engine limits its range.",
     "Icon": "uixVhclIcon_falcon",
     "Cost": 1316000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Hover Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

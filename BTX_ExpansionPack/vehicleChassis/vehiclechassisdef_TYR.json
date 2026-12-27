@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Tyr",
-      "Exclude": false
+      "PrefabID": "Tyr"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Tyr Infantry Support Tank</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>170 Fusion</color></b>\n\nThe Tyr is an infantry transport vehicle designed by Clan Ghost Bear to carry Elemental warriors. A joint project with Rasalhague, the Tyr marks a step towards greater cooperation between the Clan and the conquered nation.\n\nWhile the Tyr is defensively formidable, it also has respectable firepower. A turret houses an ER Large Laser and two Streak SRM-4s, giving the crew the ability to support its charges either from a distance or up close.",
     "Icon": "uixVhclIcon_tyr",
     "Cost": 2436000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Infantry Support Tank",
@@ -27,14 +30,14 @@
   "Tonnage": 45,
   "weightClass": "MEDIUM",
   "BattleValue": 6300000,
-  "TopSpeed": 64.8,
+  "TopSpeed": 151.2,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

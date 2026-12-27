@@ -4,9 +4,9 @@
       "mr-resize-1.25",
       "unit_vehicle",
       "unit_vehicle_mashTruck",
-      "unit_weaponless",
       "unit_light",
       "unit_wheels",
+      "unit_weaponless",
       "unit_noncombatant",
       "role_none",
       "unit_armor_high",
@@ -23,7 +23,7 @@
     "Details": "<b>Name: <color=#85DBF6>MASH Truck (Unarmed)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>80 Fusion</color></b>\n\nMASH Trucks (Mobile Army Surgical Hospital) are mobile medical units equipped with state-of-the-art medical equipment and surgical facilities. They are often deployed near the front lines, so that they can provide immediate care to injured soldiers.\n\nMany doctors feel that arming a MASH Truck violates their Hippocratic Oath, and have the weapons removed. These variants generally mount additional armor, or in this case, additional cargo space for infantry.",
     "Icon": "uixVhclIcon_mashtruck",
     "Cost": 238000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
@@ -58,5 +58,5 @@
     }
   ],
   "inventory": [],
-  "MinAppearanceDate": null
+  "MinAppearanceDate": "3025-01-01T00:00:00Z"
 }

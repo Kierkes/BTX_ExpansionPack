@@ -24,8 +24,8 @@
     "UIName": "Kestrel VTOL (ML)",
     "Details": "<b>Name: <color=#85DBF6>Kestrel VTOL (ML)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>160 ICE</color></b>\n\nThe Kestrel is a VTOL designed by Wolf's Dragoons for their special operations teams. Prioritizing stealth over armor and firepower, the Kestrel is a potent tool for infiltration and extraction.\n\nThis field variant, first seen during the Fourth Succession War, replaces the machine guns with a single Medium Laser, power amplifier, and heat sinks. This dramatically reduces the cargo space available.",
     "Icon": "uixVhclIcon_kestrel",
-    "Cost": 509000,
-    "Rarity": 0,
+    "Cost": 511000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

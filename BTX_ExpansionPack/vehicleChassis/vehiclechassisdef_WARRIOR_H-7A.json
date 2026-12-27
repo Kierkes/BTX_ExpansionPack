@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Warrior",
-      "Exclude": false
+      "PrefabID": "Warrior"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_WARRIOR_H-7A",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

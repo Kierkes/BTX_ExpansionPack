@@ -23,7 +23,7 @@
     "Details": "<b>Name: <color=#85DBF6>Rotunda Scout Vehicle RND-J-1-11</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Wheeled)</color>\tEngine: <color=#85DBF6>160 Fusion</color></b>\n\nThe Rotunda is a covert reconnaissance wheeled vehicle intentionally designed to resemble a civilian sedan. It is built for maximum endurance while undercover, allowing for observation missions of up to three months.\n\nAlthough the Rotunda is intended as a light armored scout, it still has a small but significant weapons array consisting of a Large Laser and an SRM-2, which it can use to defend itself or take out targets of opportunity.",
     "Icon": "uixVhclIcon_rotunda",
     "Cost": 440000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

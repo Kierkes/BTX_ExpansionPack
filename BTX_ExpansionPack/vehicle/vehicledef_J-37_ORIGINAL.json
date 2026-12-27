@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>J-37 Ordnance Transport</color>\nArmor: <color=#85DBF6>BAR 5 Armor</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>230 Fusion</color></b>\n\nThe J-37 Ordnance Transport, an upgrade of the J-27 chassis, is produced by Ceres Metals in the Capellan Confederation. With a 17-ton cargo capacity, 5.5 tons of armor, and a one-ton infantry transport bay, the J-37 is well-protected and versatile. While its primary role is transportation, it is equipped with an ER small laser for self-defense, manned by a dedicated gunner.",
     "Icon": "uixVhclIcon_j37",
     "Cost": 275000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

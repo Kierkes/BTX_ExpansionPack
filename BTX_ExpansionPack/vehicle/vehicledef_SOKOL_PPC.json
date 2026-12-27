@@ -5,6 +5,7 @@
       "unit_vehicle",
       "unit_heavy",
       "unit_vtol",
+      "unit_chinTurret",
       "role_striker",
       "unit_lance_vanguard",
       "unit_lance_support",
@@ -22,47 +23,47 @@
     "Id": "vehicledef_SOKOL_PPC",
     "Name": "Sokol Superheavy VTOL",
     "UIName": "Sokol Superheavy VTOL (PPC)",
-    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL (PPC)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nThis Draconis Combine variant utilizes two ER PPCs for powerful long-range firepower, though it requires 20 tons of heat sinks.",
+    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL (PPC)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nThis Draconis Combine variant carries two ER PPCs for a powerful long-range punch. This comes at the cost of requiring 20 tons of heat sinks to keep its weapons cool.",
     "Icon": "uixVhclIcon_sokol",
-    "Cost": 6810000,
-    "Rarity": 0,
+    "Cost": 6952000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 160,
+      "CurrentArmor": 210,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 160,
+      "AssignedArmor": 210,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Left",
-      "CurrentArmor": 130,
+      "CurrentArmor": 175,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 130,
+      "AssignedArmor": 175,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Right",
-      "CurrentArmor": 130,
+      "CurrentArmor": 175,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 130,
+      "AssignedArmor": 175,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 105,
+      "CurrentArmor": 145,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 105,
+      "AssignedArmor": 145,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Turret",
-      "CurrentArmor": 10,
+      "CurrentArmor": 15,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 10,
+      "AssignedArmor": 15,
       "DamageLevel": "Functional"
     }
   ],
@@ -89,5 +90,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": null
+  "MinAppearanceDate": "3047-01-01T00:00:00Z"
 }

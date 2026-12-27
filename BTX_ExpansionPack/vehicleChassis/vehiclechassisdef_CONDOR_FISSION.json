@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Condor",
-      "Exclude": true
+      "PrefabID": "Condor (Fission)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Condor Heavy Hover Tank (Fission)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>165 Fission</color></b>\n\nThe Condor is a heavy cavalry unit designed to respond quickly to shifting battles. It is one of the few heavy hover tanks available, and one of the fastest vehicles in its weight class.\n\nThis Capellan Confederation prototype used a fission engine, necessitating the removal of the autocannon to accommodate the larger engine. In its place, a third Medium laser was installed. To improve survivability, sponson turrets were added, each armed with a Vehicle Flamer and a Machine Gun. The fission engine also enabled the tank to carry an additional two and a half tons of armor.",
     "Icon": "uixVhclIcon_condor",
     "Cost": 2490000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Hover Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

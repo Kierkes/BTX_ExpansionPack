@@ -6,8 +6,8 @@
       "unit_medium",
       "unit_tracks",
       "role_striker",
-      "unit_lance_assassin",
       "unit_lance_vanguard",
+      "unit_lance_assassin",
       "unit_range_long",
       "unit_armor_low",
       "unit_speed_medium",
@@ -25,7 +25,7 @@
     "UIName": "Vedette Medium Tank (RAC)",
     "Details": "<b>Name: <color=#85DBF6>Vedette Medium Tank (RAC)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Tracked)</color>\tEngine: <color=#85DBF6>250 ICE</color></b>\n\nThe Vedette Medium Tank is one of the most popular and common combat vehicles in the Inner Sphere, owing to its combination of speed and tightly focused armament. It works best in concert with other vehicle types or as a pack hunter with other Vedettes.\n\nA more advanced variant introduced in 3067 removes the Ultra AC and machine gun for a Rotary AC/5, boasting even heavier damage capacity.",
     "Icon": "uixVhclIcon_vedette",
-    "Cost": 949000,
+    "Cost": 948000,
     "Rarity": 0,
     "Purchasable": true
   },

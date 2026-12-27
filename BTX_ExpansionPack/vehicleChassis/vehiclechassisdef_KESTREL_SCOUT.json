@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Kestrel",
-      "Exclude": false
+      "PrefabID": "Kestrel"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_KESTREL_SCOUT",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Kestrel VTOL (Scout)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>160 ICE</color></b>\n\nThe Kestrel is a VTOL designed by Wolf's Dragoons for their special operations teams. Prioritizing stealth over armor and firepower, the Kestrel is a potent tool for infiltration and extraction.\n\nDesigned for Wolf's Dragoons' Special Recon Group and Seventh Kommando, this variant sacrifices the infantry bay to accommodate a VTOL Mast Mount, a Remote Sensor Dispenser, and additional Comms Equipment. The addition of a VTOL Jet Booster allows for burst speeds of 260 km/h. However, this specialized design limited its versatility, leading to its eventual discontinuation.",
     "Icon": "uixVhclIcon_kestrel",
     "Cost": 3562000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "VTOL",
@@ -35,14 +40,14 @@
   "Tonnage": 25,
   "weightClass": "LIGHT",
   "BattleValue": 875000,
-  "TopSpeed": 259.2,
+  "TopSpeed": 194.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

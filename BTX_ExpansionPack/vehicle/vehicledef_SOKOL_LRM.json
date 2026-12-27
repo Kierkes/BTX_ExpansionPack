@@ -5,12 +5,12 @@
       "unit_vehicle",
       "unit_heavy",
       "unit_vtol",
+      "unit_chinTurret",
       "role_striker",
       "unit_lance_vanguard",
       "unit_lance_support",
       "unit_range_long",
       "unit_armor_medium",
-      "unit_vehicle_case",
       "unit_speed_medium",
       "NoBiome_lunarVacuum",
       "unit_release",
@@ -23,47 +23,47 @@
     "Id": "vehicledef_SOKOL_LRM",
     "Name": "Sokol Superheavy VTOL",
     "UIName": "Sokol Superheavy VTOL (LRM)",
-    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL (LRM)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nThis variant is equipped with two Artemis IV-enhanced LRM-15s with three tons of ammunition. A chin-mounted Anti-Missile System enhances its survivability.",
+    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL (LRM)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nThis variant is equipped with two Artemis IV-enhanced LRM-15s with three tons of ammunition. A chin-mounted Anti-Missile System and eleven tons of armor greatly enhance its survivability.",
     "Icon": "uixVhclIcon_sokol",
-    "Cost": 7394000,
-    "Rarity": 0,
+    "Cost": 7708000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 160,
+      "CurrentArmor": 285,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 160,
+      "AssignedArmor": 285,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Left",
-      "CurrentArmor": 130,
+      "CurrentArmor": 245,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 130,
+      "AssignedArmor": 245,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Right",
-      "CurrentArmor": 130,
+      "CurrentArmor": 245,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 130,
+      "AssignedArmor": 245,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 105,
+      "CurrentArmor": 205,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 105,
+      "AssignedArmor": 205,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Turret",
-      "CurrentArmor": 10,
+      "CurrentArmor": 15,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 10,
+      "AssignedArmor": 15,
       "DamageLevel": "Functional"
     }
   ],
@@ -72,7 +72,7 @@
       "ComponentDefID": "Weapon_LRM_LRM15_0-STOCK",
       "ComponentDefType": "Weapon",
       "MountedLocation": "Front",
-      "HardpointSlot": 1,
+      "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "LocalGUID": "WeaponAttachment0"
     },
@@ -88,7 +88,7 @@
       "ComponentDefID": "Weapon_LRM_LRM15_0-STOCK",
       "ComponentDefType": "Weapon",
       "MountedLocation": "Front",
-      "HardpointSlot": 2,
+      "HardpointSlot": 1,
       "DamageLevel": "Functional",
       "LocalGUID": "WeaponAttachment1"
     },
@@ -104,7 +104,7 @@
       "ComponentDefID": "Weapon_AMSCAC_0",
       "ComponentDefType": "Weapon",
       "MountedLocation": "Front",
-      "HardpointSlot": 3,
+      "HardpointSlot": 2,
       "DamageLevel": "Functional"
     },
     {
@@ -143,5 +143,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": null
+  "MinAppearanceDate": "3047-01-01T00:00:00Z"
 }

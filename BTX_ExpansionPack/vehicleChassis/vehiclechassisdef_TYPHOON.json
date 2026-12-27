@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Typhoon",
-      "Exclude": false
+      "PrefabID": "Typhoon"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Typhoon Urban Assault Vehicle</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>190 Fusion</color></b>\n\nThe Typhoon, a new tank design developed by Jalastar Aerospace for the Federated Commonwealth Armed Forces, was introduced to replace armor forces lost during the Clan Invasion. Despite production delays, full-scale production began in 3057.\n\nThe main gun of the Typhoon is a powerful Class 20 Autocannon, capable of posing a threat to even the heaviest 'Mechs or vehicles. Additionally, it features a SRM-6 launcher, two pairs of Streak SRM-2s and Medium Pulse Lasers mounted on the turret, and another pair of Streak launchers fixed to the front. A Small Pulse Laser protects the rear, while a Beagle Active Probe aids in detecting enemies in urban combat.",
     "Icon": "uixVhclIcon_typhoon",
     "Cost": 2850000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Urban Assault Vehicle",

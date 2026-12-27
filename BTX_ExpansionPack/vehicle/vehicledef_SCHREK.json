@@ -23,8 +23,8 @@
     "UIName": "Schrek PPC Carrier (Standard)",
     "Details": "<b>Name: <color=#85DBF6>Schrek PPC Carrier</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nDesigned for extended, long-range bombardments, the Schrek PPC carrier is capable of unleashing a deadly rain of particle fire.\n\nThe trio of turret-mounted PPCs allow the Schrek to deliver horrific firepower on a target. Unlike other vehicles or BattleMechs with as many particle projection cannons, such as the Awesome, the Schrek has enough heat sinks to continuously fire all three PPCs at once from a fixed position.",
     "Icon": "uixVhclIcon_schrek",
-    "Cost": 3821000,
-    "Rarity": 0,
+    "Cost": 3820000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -22,8 +22,8 @@
     "UIName": "Typhoon Urban Assault Vehicle (Tracked)",
     "Details": "<b>Name: <color=#85DBF6>Typhoon Urban Assault Vehicle (Tracked)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>210 Fusion</color></b>\n\nThe Typhoon, a new tank design developed by Jalastar Aerospace for the Federated Commonwealth Armed Forces, was introduced to replace armor forces lost during the Clan Invasion. Despite production delays, full-scale production began in 3057.\n\nThis prototype uses a more traditional tracked chassis. However, due to the specific requirements of urban combat, the AFFS ultimately opted for a wheeled chassis, which is both cheaper and more suitable for the intended environment. The armament and armor protection of both variants remain identical.",
     "Icon": "uixVhclIcon_typhoon",
-    "Cost": 2850000,
-    "Rarity": 0,
+    "Cost": 3680000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -25,8 +25,8 @@
     "UIName": "Thor Artillery Vehicle (AC)",
     "Details": "<b>Name: <color=#85DBF6>Thor Artillery Vehicle (AC)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>200 ICE</color></b>\n\nThe Thor is a self-propelled artillery piece used by the Star League Defense Force in the 26th century. It was designed to provide mobile fire support to SLDF units and was armed with a 15-ton Thumper artillery piece.\n\nThis variant was stripped of its advanced equipment and armor, replacing the Thumper and medium lasers with an AC/10 and a quad-machinegun mount. A pair of heavy RL 20s gives this Thor a powerful close-range punch.",
     "Icon": "uixVhclIcon_thor",
-    "Cost": 978000,
-    "Rarity": 0,
+    "Cost": 877000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

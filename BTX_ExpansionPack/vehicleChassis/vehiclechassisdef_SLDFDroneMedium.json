@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "SLDF Drone",
-      "Exclude": true
+      "PrefabID": "Medium Drone"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "SLDF Medium Drone",
     "Details": "<b>Name: <color=#85DBF6>SLDF Medium Drone</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>280 Fusion</color></b>\n\nDrones are unmanned aerial or ground vehicles that are controlled either autonomously by onboard computers or remotely by a pilot. They have been used since the 20th century and can work together to form a \"sensor chain\", which significantly expands their detection range.",
     "Icon": "uixVhclIcon_sldfdrone",
-    "Cost": 2168000,
-    "Rarity": 0,
+    "Cost": 2199000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": null,
@@ -25,7 +25,7 @@
   "PrefabBase": "sldfdrone",
   "Tonnage": 60,
   "weightClass": "HEAVY",
-  "BattleValue": 3520000,
+  "BattleValue": 2660000,
   "TopSpeed": 86.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
@@ -128,7 +128,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 90,
+      "MaxArmor": 85,
       "InternalStructure": 30
     }
   ]

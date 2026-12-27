@@ -9,7 +9,7 @@
       "unit_lance_support",
       "unit_range_long",
       "unit_armor_high",
-      "unit_vehicle_case",
+      "unit_CASE",
       "unit_speed_low",
       "unit_release",
       "unit_veepack"
@@ -23,45 +23,45 @@
     "UIName": "Demon Tank (PPC)",
     "Details": "<b>Name: <color=#85DBF6>Demon Tank (PPC)</color>\nArmor: <color=#85DBF6>Standard + CASE</color>  Technology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b>\n\nOriginally created by the SLDF as its standard fighting vehicle, the Demon is a match for any light or medium BattleMech thanks to its powerful Gauss Rifle.\n\nThis variant was created to make a supply-independent version of the tank for the SLDF. The vehicle trades all of its weapons for two Particle Projector Cannons. While better than the original, it was not well received and thus relegated to the Hegemony's militia.",
     "Icon": "uixVhclIcon_demon",
-    "Cost": 2005000,
-    "Rarity": 0,
+    "Cost": 2012000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 240,
+      "CurrentArmor": 250,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 240,
+      "AssignedArmor": 250,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Left",
-      "CurrentArmor": 140,
+      "CurrentArmor": 150,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 140,
+      "AssignedArmor": 150,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Right",
-      "CurrentArmor": 140,
+      "CurrentArmor": 150,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 140,
+      "AssignedArmor": 150,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 95,
+      "CurrentArmor": 100,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 95,
+      "AssignedArmor": 100,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Turret",
-      "CurrentArmor": 145,
+      "CurrentArmor": 150,
       "CurrentInternalStructure": 30,
-      "AssignedArmor": 145,
+      "AssignedArmor": 150,
       "DamageLevel": "Functional"
     }
   ],

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Daimyo",
-      "Exclude": false
+      "PrefabID": "Daimyo"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,10 +14,10 @@
     "Details": "<b>Name: <color=#85DBF6>Daimyo HQ 67-K2</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>230 Fusion</color></b>\n\nThe Daimyo HQ is a heavy theater command unit used by the Draconis Combine. Weighting twice as much as a standard Mobile HQ, it uses the extra tonnage to increase its armor and defensive armament.\n\nThe K2 variant features two Light PPCs in the turret and a Machine Gun on the right and left sides instead of top turrets. It was created as an upgrade for the 67-K during the FedCom Civil War.",
     "Icon": "uixVhclIcon_daimyo",
     "Cost": 1621000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
-  "StockRole": "HQ",
+  "StockRole": "Mobile HQ",
   "MovementCapDefID": "movedef_vee_5",
   "PathingCapDefID": "pathingdef_medium_wheeled",
   "HardpointDataDefID": "hardpointdatadef_mobilehq",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 0.85,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 6,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Pilum",
-      "Exclude": false
+      "PrefabID": "Pilum"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Pilum Heavy Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>260 Fusion</color></b>\n\nThe Pilum Heavy Tank is a fast and maneuverable vehicle used by the Federated Commonwealth Armed Forces. It proved effective in combat against both the Clans and during the FedCom Civil War, particularly during the Eighth Crucis Lancers' last stand on Proserpina.\n\nThe Pilum's primary armament consists of two turret-mounted Artemis IV-controlled 15-tubed LRM launchers. For close-range defense, it is equipped with a pair of Streak SRM-2s. Two Medium Pulse Lasers are mounted in the front for additional firepower. The Arbalest launchers have 3 tons of ammunition for sustained fire, while the Streaks share a single ton.",
     "Icon": "uixVhclIcon_pilum",
     "Cost": 3324000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",

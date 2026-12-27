@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Browning",
-      "Exclude": false
+      "PrefabID": "Browning"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Browning Mobile HQ</color>\nArmor: <color=#85DBF6>Standard + CASE</color>  Technology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>7/11 (Wheeled)</color>\tEngine: <color=#85DBF6>155 Fusion</color></b>\n\nMobile HQ vehicles were first developed by the SLDF for large-scale planetary operations. However, their numbers dwindled during the Succession Wars, as their remaining functional equipment was removed and installed in smaller command vans.\n\nAn alternative to the original SLDF configuration and lacking the full communication suite, this variant carries a Guardian ECM Suite and an Anti-Missile System with a single ton of CASE-protected ammunition.",
     "Icon": "uixVhclIcon_browning",
     "Cost": 830000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Mobile HQ",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 0.85,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 6,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

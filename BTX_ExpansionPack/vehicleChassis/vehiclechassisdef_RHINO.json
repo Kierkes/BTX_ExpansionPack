@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Rhino",
-      "Exclude": false
+      "PrefabID": "Rhino"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Rhino",
     "Details": "<b>Name: <color=#85DBF6>Rhino Fire Support Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nThe Rhino Fire Support Tank, a far more heavily armored version of the ubiquitous LRM Carrier with seventeen tons of armor, was designed to anchor defensive lines and provide long-range fire support to friendly forces.\n\nThe standard Rhino mounts two LRM-20 launchers alongside a pair of Medium Lasers in its turret, and is supported by a single LRM-10 mounted in the front. The vehicle's total of four tons of LRM reloads compare favorably with the LRM Carrier, while the lasers allow it some defensive ability while retreating to rearm. However, the vehicle's extremely slow speed greatly hampers any retreat once engaged in battle.",
     "Icon": "uixVhclIcon_rhino",
-    "Cost": 4289000,
-    "Rarity": 0,
+    "Cost": 4288000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Fire Support Tank",
@@ -25,7 +25,7 @@
   "PrefabBase": "rhino",
   "Tonnage": 80,
   "weightClass": "ASSAULT",
-  "BattleValue": 7310000,
+  "BattleValue": 7315000,
   "TopSpeed": 54,
   "TurnRadius": 90,
   "movementType": "Tracked",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

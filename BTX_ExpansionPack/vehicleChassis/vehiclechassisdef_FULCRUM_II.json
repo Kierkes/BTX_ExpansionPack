@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Fulcrum",
-      "Exclude": false
+      "PrefabID": "Fulcrum"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +17,7 @@
     "Name": "Fulcrum II",
     "Details": "<b>Name: <color=#85DBF6>Fulcrum Heavy Hovertank II</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (Hover)</color>\tEngine: <color=#85DBF6>265 XL</color></b>\n\nThe Fulcrum Hovertank, first produced by Cyclops Incorporation of Skye in 3057, received an initial order of 500 units from the Lyran Alliance. Stationed along the Alliance's Periphery and Free Worlds League borders, it performed well during the FedCom Civil War and early Jihad.\n\nThe Fulcrum II, a 3067 variant of the original Fulcrum, sacrifice a Large Laser and a heat sink for two additional Medium Lasers and an SRM-6 launcher with a ton of ammunition. This modification enhances the vehicle's ability to engage targets at close range.",
     "Icon": "uixVhclIcon_fulcrum",
-    "Cost": 8676000,
+    "Cost": 8846000,
     "Rarity": 0,
     "Purchasable": true
   },
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Scorpion Mk II",
-      "Exclude": false
+      "PrefabID": "Scorpion (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Scorpion Light Tank Mk II</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>100 Fusion</color></b>\n\nThe Scorpion tank, produced by Quikscell Company in 2807, is known for its low cost, easy repair, and availability in numbers. Known as \"The Budget Tank\", it is found on many backwater and Periphery worlds.\n\nThis redesigned version of the Scorpion uses a fusion engine, allowing for more armor and an Ultra AC/5 to be mounted with two tons of ammunition.",
     "Icon": "uixVhclIcon_scorpion",
     "Cost": 593000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Light Tank",
@@ -25,7 +25,7 @@
   "PrefabBase": "scorpion",
   "Tonnage": 25,
   "weightClass": "LIGHT",
-  "BattleValue": 1750000,
+  "BattleValue": 1950000,
   "TopSpeed": 64.8,
   "TurnRadius": 90,
   "movementType": "Tracked",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

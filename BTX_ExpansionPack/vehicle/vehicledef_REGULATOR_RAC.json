@@ -10,8 +10,9 @@
       "unit_lance_assassin",
       "unit_range_long",
       "unit_armor_medium",
-      "unit_vehicle_case",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
       "unit_veepack"
     ],

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Galleon",
-      "Exclude": false
+      "PrefabID": "Galleon"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Galleon Light Tank GAL-200 (RL)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Tracked)</color>\tEngine: <color=#85DBF6>180 ICE</color></b>\n\nThe Galleon, a light combat vehicle first produced in 2692, served well during the Amaris Civil War as an economical means of supporting infantry and BattleMechs. It is often paired with the Harasser Missile Platform.\n\nThis 2801 refit equips the turret with a pair of Machine Guns and two Rocket Launcher 20s. Four Rocket Launcher 10s mounted on the tank's front provide additional firepower.",
     "Icon": "uixVhclIcon_galleon",
     "Cost": 456000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Light Tank",
@@ -25,7 +25,7 @@
   "PrefabBase": "galleon",
   "Tonnage": 30,
   "weightClass": "LIGHT",
-  "BattleValue": 2215000,
+  "BattleValue": 2110000,
   "TopSpeed": 97.2,
   "TurnRadius": 90,
   "movementType": "Tracked",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 3,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

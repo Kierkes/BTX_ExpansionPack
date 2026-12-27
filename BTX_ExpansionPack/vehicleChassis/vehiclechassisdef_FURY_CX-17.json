@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Fury",
-      "Exclude": true
+      "PrefabID": "Fury (Light)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,7 +13,7 @@
     "Name": "Fury CX-17",
     "Details": "<b>Name: <color=#85DBF6>Fury Command Tank CX-17</color>\nArmor: <color=#85DBF6>Reactive</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>320 Light</color></b>\n\nThe Fury began as a Star League Defense Force command and control tank, quickly becoming popular for its weaponry and level of protection. It was later produced in variants with more direct combat and combined arms roles.\n\nComStar's experimental CX-17 Fury variant is a dedicated command and control platform. Stripped of its original armament and armor, it is equipped with a pair of LB 5-X Autocannons, a Cockpit Command Console, a Drone Carrier Control System, and an Angel ECM suite. Fourteen tons of reactive armor and a light fusion engine provide protection and mobility for this unique vehicle.",
     "Icon": "uixVhclIcon_fury",
-    "Cost": 13417000,
+    "Cost": 13453000,
     "Rarity": 0,
     "Purchasable": true
   },
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

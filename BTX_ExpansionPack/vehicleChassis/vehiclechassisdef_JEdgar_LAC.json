@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "J. Edgar (ICE)",
-      "Exclude": false
+      "PrefabID": "J. Edgar (ICE)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,8 +17,8 @@
     "Name": "J. Edgar (LAC)",
     "Details": "<b>Name: <color=#85DBF6>J. Edgar Light Hover Tank (LAC)</color>\nArmor: <color=#85DBF6>Heavy Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>70 ICE</color></b>\n\nDesigned as a fast, cheap, and effective raider, the J.Edgar was the last military vehicle that Alphard Trading Corporation manufactured before they disappeared during the conflagration of the Succession Wars.\n\nAlphard Trading Company began production of an updated ICE variant in 3070. This Marian Hegemony design replaces the laser and missile weaponry with a Light Autocannon/5 and four Rocket Launcher 10s. It maintains the original variant's 129 km/h top speed and comparable protection, now achieved with 4.5 tons of heavy ferro-fibrous armor.",
     "Icon": "uixVhclIcon_jedgar",
-    "Cost": 678000,
-    "Rarity": 0,
+    "Cost": 684000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Light Hover Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -5,7 +5,6 @@
       "unit_vehicle",
       "unit_medium",
       "unit_tracks",
-      "unit_noncombatant",
       "role_brawler",
       "unit_lance_tank",
       "unit_range_long",
@@ -25,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Goblin Medium Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>180 ICE</color></b>\n\nThe origin of the Goblin design is unknown, but it was a common sight within the mechanized infantry regiments of the Star League. Later, Johnston Industries was producing the tank for the Federated Suns late into the First Succession War.\n\nThe most distinguishing feature of the Goblin is its infantry bay, which is large enough to hold one squad of infantry. The medium tank is armed with a Large Laser, accompanied by a Machine Gun for anti-infantry purposes. Though limited, this weapon loadout enables the Goblin to keep firing throughout extended engagements.",
     "Icon": "uixVhclIcon_goblin",
     "Cost": 608000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
@@ -89,5 +88,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": null
+  "MinAppearanceDate": "2500-01-01T00:00:00Z"
 }

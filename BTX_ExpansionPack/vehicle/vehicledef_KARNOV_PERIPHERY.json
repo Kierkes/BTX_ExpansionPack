@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Karnov UR Transport (Periphery)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (VTOL)</color>\tEngine: <color=#85DBF6>160 ICE</color></b>\n\nThe Karnov UR Transport is a heavy-lift VTOL used by the Successor State armed forces and mercenary units for supply and logistics missions for centuries.\n\nThis quick-strike variant sacrifices capacity to mount four rocket launcher 20s and six rocket launcher 10s, all firing forward.",
     "Icon": "uixVhclIcon_karnov",
     "Cost": 1088000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

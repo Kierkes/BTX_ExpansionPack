@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Igor",
-      "Exclude": false
+      "PrefabID": "Igor"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 360,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,34 +17,37 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_IGOR_AC10",
     "Name": "Igor UAC-77 (AC/10)",
-    "Details": "<b>Name: <color=#85DBF6>Igor Superheavy Gunship UAC-77 (AC/10)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (VTOL)</color>\tEngine: <color=#85DBF6>130 Fusion</color></b>\n\nThe Igor is a superheavy VTOL with a four-engined tiltjet design, similar to the Anhur. Its modular design allows it to quickly transport heavy armor across the battlefield or serve as a powerful attack vehicle.\n\nThis rarer variant carries twin Autocannon/10s with three tons of ammunition, allowing for greater armor penetration.",
+    "Details": "<b>Name: <color=#85DBF6>Igor Superheavy Gunship UAC-77 (AC/10)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (VTOL)</color>\tEngine: <color=#85DBF6>130 Fusion</color></b>\n\nThe Igor is a superheavy VTOL with a four-engined tiltjet design, similar to the Anhur. Its modular design allows it to quickly transport heavy armor across the battlefield or serve as a powerful attack vehicle.\n\nThis rarer variant carries twin Autocannon/10s, allowing for greater armor penetration. Similar to the AC/2 Igor, it trades some speed for its heavier armament.",
     "Icon": "uixVhclIcon_igor",
-    "Cost": 4134000,
-    "Rarity": 0,
+    "Cost": 3508000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Superheavy Gunship",
-  "MovementCapDefID": "movedef_vee_6",
+  "MovementCapDefID": "movedef_vee_5",
   "PathingCapDefID": "pathingdef_heavy_vtol",
   "HardpointDataDefID": "hardpointdatadef_curedkite",
   "PrefabIdentifier": "chrprfmech_redkite_vtol",
   "PrefabBase": "curedkite",
   "Tonnage": 60,
   "weightClass": "HEAVY",
-  "BattleValue": 3610000,
-  "TopSpeed": 97.2,
+  "BattleValue": 3830000,
+  "TopSpeed": 86.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 4,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -97,7 +102,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 120,
+      "MaxArmor": 185,
       "InternalStructure": 30
     },
     {
@@ -105,7 +110,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 105,
+      "MaxArmor": 145,
       "InternalStructure": 30
     },
     {
@@ -113,7 +118,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 105,
+      "MaxArmor": 145,
       "InternalStructure": 30
     },
     {
@@ -121,7 +126,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 60,
+      "MaxArmor": 120,
       "InternalStructure": 30
     },
     {
@@ -129,7 +134,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 10,
+      "MaxArmor": 15,
       "InternalStructure": 30
     }
   ]

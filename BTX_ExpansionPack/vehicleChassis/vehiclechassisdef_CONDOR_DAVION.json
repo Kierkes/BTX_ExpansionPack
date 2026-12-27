@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Condor",
-      "Exclude": false
+      "PrefabID": "Condor"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -26,7 +29,7 @@
   "PrefabBase": "condor",
   "Tonnage": 50,
   "weightClass": "MEDIUM",
-  "BattleValue": 2960000,
+  "BattleValue": 2885000,
   "TopSpeed": 129.6,
   "TurnRadius": 90,
   "movementType": "Wheeled",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

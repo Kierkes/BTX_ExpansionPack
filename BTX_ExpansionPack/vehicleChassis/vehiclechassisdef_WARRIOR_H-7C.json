@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Warrior",
-      "Exclude": false
+      "PrefabID": "Warrior"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_WARRIOR_H-7C",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Warrior Attack Helicopter H-7C</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (VTOL)</color>\tEngine: <color=#85DBF6>50 ICE</color></b>\n\nThe Warrior attack helicopter is a common sight across the Inner Sphere. Once dismissed as a worthless \"flying toy\" by the Lyran High Command, it has proven to be a vital military tool, providing quick response fire support.\n\nThe 7C variant substitutes an LRM-10 rack with two tons of reloads in place of the autocannon.",
     "Icon": "uixVhclIcon_warrior",
     "Cost": 713000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Attack Helicopter",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

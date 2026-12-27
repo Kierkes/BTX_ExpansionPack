@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.25",
+      "unit_clan",
       "unit_omni_vehicle",
       "unit_vehicle",
       "unit_vehicle_apc",
@@ -11,10 +12,11 @@
       "unit_lance_vanguard",
       "unit_range_long",
       "unit_armor_high",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -26,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Bandit-C Hovercraft B</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>215 Fusion</color></b>\n\nThe Bandit C was originally a Clan design before being downgraded for the Inner Sphere by the Wolf's Dragoons. While its infantry transport role limits its use of this technology, the Bandit C offers valuable flexibility in its various configurations.\n\nThis configuration provides long range fire support via a turret-mounted LRM-20.",
     "Icon": "uixVhclIcon_bandit",
     "Cost": 3660000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

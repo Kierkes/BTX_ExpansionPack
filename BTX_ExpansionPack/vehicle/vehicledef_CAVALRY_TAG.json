@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Cavalry Attack Helicopter (TAG)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (VTOL)</color>\tEngine: <color=#85DBF6>110 ICE</color></b>\n\nThe Cavalry Attack Helicopter, a 3054 VTOL from Michaelson Heavy Industries, excels in hit-and-run tactics. Despite ammunition limitations, it's proven reliable and effective across the Inner Sphere.\n\nThis configuration, first seen in 3059, completely removes the vehicle's primary armament and replaces it with an LRM-10 launcher and a TAG.",
     "Icon": "uixVhclIcon_cavalry",
     "Cost": 836000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

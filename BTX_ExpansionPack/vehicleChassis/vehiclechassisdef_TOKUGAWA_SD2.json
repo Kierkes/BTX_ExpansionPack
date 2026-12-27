@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Tokugawa",
-      "Exclude": false
+      "PrefabID": "Tokugawa (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Tokugawa Heavy Tank (SD2)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b></b>\n\nThe Tokugawa is a wheeled heavy tank designed in the Draconis Combine. It is an older design, dating back to the First Succession War, but it has remained in service ever since, even seeing extensive use after the Clan Invasion.\n\nThis is a limited production run used as a security vehicle on Atreus. It trades the standard weaponry for a turreted Ultra AC/10 with three tons of ammunition, two Streak SRM-4s, and a front-mounted Flamer. An Anti-Missile System and ferro-fibrous armor add additional protection.",
     "Icon": "uixVhclIcon_tokugawa",
     "Cost": 2415000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",

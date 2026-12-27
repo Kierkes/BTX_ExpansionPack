@@ -23,7 +23,7 @@
     "UIName": "Partisan Air Defense Tank (Standard)",
     "Details": "<b>Name: <color=#85DBF6>Partisan Air Defense Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nKallon Industries, known for their anti-aircraft 'Mechs, designed the Partisan to offer a cheaper, more easily produced vehicle with a targeting system capable of tracking up to 200 targets, computing optimal targets, and linking to other Partisans' systems.\n\nThe Partisan Air Defense Tank is a significant upgrade designed to engage and destroy Clan fighters. The use of a fusion engine and ferro-fibrous armor significantly increases the available mass and protection. Its weapons complement was replaced with twin LB 10-X ACs partnered with a pair of Autocannon/2s for long range fire. A C3 Slave unit allows for better coordination with the rest of the unit, increasing accuracy.",
     "Icon": "uixVhclIcon_partisan",
-    "Cost": 5081000,
+    "Cost": 5080000,
     "Rarity": 0,
     "Purchasable": true
   },

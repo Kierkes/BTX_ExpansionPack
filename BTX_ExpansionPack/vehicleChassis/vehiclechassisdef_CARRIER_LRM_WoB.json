@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "LRM Carrier",
-      "Exclude": true
+      "PrefabID": "LRM Carrier (XL)"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {

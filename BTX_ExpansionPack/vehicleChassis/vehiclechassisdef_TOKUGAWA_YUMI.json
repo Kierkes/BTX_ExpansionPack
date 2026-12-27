@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Tokugawa",
-      "Exclude": true
+      "PrefabID": "Tokugawa (XXL)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Tokugawa Yumi",
     "Details": "<b>Name: <color=#85DBF6>Tokugawa Heavy Tank Yumi</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Mixed-tech</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>280 XXL</color></b>\n\nThe Tokugawa is a wheeled heavy tank designed in the Draconis Combine. It is an older design, dating back to the First Succession War, but it has remained in service ever since, even seeing extensive use after the Clan Invasion.\n\nThis experimental prototype is a testbed for a new type of LRM launcher. The vehicle is equipped with an Extended LRM-15 launcher and a Class 10 Hyper-Velocity Autocannon. To accommodate these weapons, the engine is upgraded to a 280-rated XXL fusion engine. The Yumi is well-armored with 8.5 tons of Clan-spec ferro-fibrous armor and includes a C3 Slave computer for enhanced coordination with other units.",
     "Icon": "uixVhclIcon_tokugawa",
-    "Cost": 30843000,
-    "Rarity": 0,
+    "Cost": 30842000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",

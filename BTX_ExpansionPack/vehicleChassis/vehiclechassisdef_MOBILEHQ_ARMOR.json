@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Mobile HQ",
-      "Exclude": false
+      "PrefabID": "Mobile HQ"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Mobile HQ (Armor)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>130 Fusion</color></b>\n\nMobile HQ vehicles were first developed by the SLDF for large-scale planetary operations. However, their numbers dwindled during the Succession Wars, as their remaining functional equipment was removed and installed in smaller command vans.\n\nThis 3025 Mobile HQ variant adds three more tons of armor and a cargo bay that can accommodate a platoon of infantry. In return, the command vehicle only carries one ton of communications gear.",
     "Icon": "uixVhclIcon_mobilehq",
     "Cost": 438000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": null,
@@ -30,10 +30,10 @@
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 6,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

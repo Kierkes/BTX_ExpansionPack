@@ -5,7 +5,6 @@
       "unit_vehicle",
       "unit_light",
       "unit_vtol",
-      "unit_noncombatant",
       "role_scout",
       "unit_lance_support",
       "unit_range_medium",
@@ -25,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Nightshade ECM VTOL (Armor)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>14/21 (VTOL)</color>\tEngine: <color=#85DBF6>210 Fusion</color></b>\n\nThe Nightshade is a light VTOL designed specifically to carry a Guardian ECM Suite. Its limited armament and light protection made it highly unpopular, leading to its relegation to second-line militias and ComStar's Terran stockpiles.\n\nAfter the Guardian system became LosTech, the most common field refit was to strip the system out to create an impromptu and cramped two-person passenger bay.",
     "Icon": "uixVhclIcon_nightshade",
     "Cost": 1027000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

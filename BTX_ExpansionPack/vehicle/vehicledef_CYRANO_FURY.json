@@ -5,6 +5,7 @@
       "unit_vehicle",
       "unit_light",
       "unit_vtol",
+      "unit_chinTurret",
       "role_scout",
       "unit_lance_vanguard",
       "unit_range_long",
@@ -24,37 +25,37 @@
     "Details": "<b>Name: <color=#85DBF6>Cyrano Gunship (Fury)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (VTOL)</color>\tEngine: <color=#85DBF6>160 Fusion</color></b>\n\nThe Cyrano is a heavy VTOL that served as the SLDF's primary attack gunship. Production ceased after its manufacturing facility was destroyed in 2840.\n\nThe SLDF Fury Teams developed this variant, which mounts three Medium Lasers for increased firepower. An Anti-Missile System enhances protection against missile attacks, while a Machine Gun guards the rear ramp. A Guardian ECM Suite disrupts enemy targeting systems, and two tons of ferro-fibrous armor provide additional shielding. To accommodate these upgrades, a smaller engine was installed.",
     "Icon": "uixVhclIcon_cyrano",
     "Cost": 1910000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 85,
-      "CurrentInternalStructure": 30,
-      "AssignedArmor": 85,
+      "CurrentArmor": 60,
+      "CurrentInternalStructure": 15,
+      "AssignedArmor": 60,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Left",
-      "CurrentArmor": 25,
+      "CurrentArmor": 35,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 25,
+      "AssignedArmor": 35,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Right",
-      "CurrentArmor": 25,
+      "CurrentArmor": 35,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 25,
+      "AssignedArmor": 35,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 25,
+      "CurrentArmor": 35,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 25,
+      "AssignedArmor": 35,
       "DamageLevel": "Functional"
     },
     {

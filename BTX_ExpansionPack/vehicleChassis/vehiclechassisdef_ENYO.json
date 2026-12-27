@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Enyo",
-      "Exclude": false
+      "PrefabID": "Enyo"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Enyo",
     "Details": "<b>Name: <color=#85DBF6>Enyo Strike Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>6/9 (Tracked)</color>\tEngine: <color=#85DBF6>330 XL</color></b>\n\nThe Enyo Strike Tank, a Clan Hell's Horses design, is a fast, agile main battle tank. Its lightweight XL engine and substantial armor enable it to outmaneuver Clan medium 'Mechs.\n\nThe Enyo's main weapon is a highly accurate Large Pulse Laser mounted in the turret, offering respectable range and unlimited ammunition. Supporting this firepower are three Streak SRM-6 launchers, each with its own ammunition bin for sustained fire. One launcher joins the laser in the turret, while the other two are mounted on the front of the tank. Machine guns on each side provide protection against infantry.",
     "Icon": "uixVhclIcon_enyo",
-    "Cost": 8964000,
-    "Rarity": 0,
+    "Cost": 9048000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Strike Tank",
@@ -25,7 +25,7 @@
   "PrefabBase": "morrigu",
   "Tonnage": 55,
   "weightClass": "MEDIUM",
-  "BattleValue": 7520000,
+  "BattleValue": 7635000,
   "TopSpeed": 97.2,
   "TurnRadius": 90,
   "movementType": "Tracked",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

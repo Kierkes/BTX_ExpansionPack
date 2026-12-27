@@ -2,18 +2,19 @@
   "VehicleTags": {
     "items": [
       "mr-resize-0.6",
+      "unit_clan",
       "unit_vehicle",
       "unit_heavy",
       "unit_wheels",
-      "unit_range_long",
       "role_sniper",
       "unit_lance_support",
       "unit_lance_tank",
+      "unit_range_long",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_low",
       "unit_release",
-      "unit_playable_tanks",
-      "unit_clan"
+      "unit_playable_tanks"
     ],
     "tagSetSourceFile": ""
   },
@@ -25,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ishtar Heavy Fire Support Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>175 Fusion</color></b>\n\nThe Ishtar Heavy Fire Support Tank is less popular than smaller, more maneuverable Clan vehicles, but its heavy firepower makes it a staple of heavy garrison units.\n\nThe tank is equipped with two heavy autocannons: a UAC/10 that can double its rate of fire and an LB 10-X AC that can switch between slug and cluster munitions. Mounting these two autocannons in the Ishtar's turret gives them the most flexibility in acquiring targets. It also carries an Artemis IV-augmented LRM-15 launcher for long range and two ER Medium Lasers for medium range.",
     "Icon": "uixVhclIcon_ishtar",
     "Cost": 3317000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

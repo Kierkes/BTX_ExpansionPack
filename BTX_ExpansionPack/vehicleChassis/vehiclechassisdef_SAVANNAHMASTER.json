@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Savannah Master",
-      "Exclude": false
+      "PrefabID": "Savannah"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -18,7 +21,7 @@
     "Rarity": 0,
     "Purchasable": true
   },
-  "StockRole": "Hovercraft",
+  "StockRole": "Master Hovercraft",
   "MovementCapDefID": "movedef_vee_13",
   "PathingCapDefID": "pathingdef_light_hover",
   "HardpointDataDefID": "hardpointdatadef_savannah",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

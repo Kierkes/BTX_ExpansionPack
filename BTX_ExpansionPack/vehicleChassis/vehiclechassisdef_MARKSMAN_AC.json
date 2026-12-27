@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Marksman",
-      "Exclude": false
+      "PrefabID": "Marksman"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Marksman Artillery Vehicle (AC)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>260 Fusion</color></b>\n\nThe Star League-era Marksman was created as a fire support vehicle to carry the newly designed Sniper Artillery Piece. A successor to the Thor, the Marksman was supposed to use the same chassis, but the weight of the Sniper forced the designers to start with a new design.\n\nSimilar to the Thor AC refit, this version of the Marksman replaces the Sniper Artillery Piece with an Autocannon/20, three 10-tube Rocket Launchers, and two 15-tube Rocket Launchers. The Large Laser remains and three tons of autocannon ammunition allow the Marksman to terrorize enemy forces.",
     "Icon": "uixVhclIcon_marksman",
     "Cost": 3061000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Artillery Vehicle",
@@ -25,7 +25,7 @@
   "PrefabBase": "marksman",
   "Tonnage": 65,
   "weightClass": "HEAVY",
-  "BattleValue": 4880000,
+  "BattleValue": 4810000,
   "TopSpeed": 64.8,
   "TurnRadius": 90,
   "movementType": "Tracked",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 3,
+  "Radius": 4,
   "LOSSourcePositions": [
     {
       "x": 0,

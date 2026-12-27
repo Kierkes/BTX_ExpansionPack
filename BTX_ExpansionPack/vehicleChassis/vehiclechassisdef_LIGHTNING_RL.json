@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Lightning",
-      "Exclude": false
+      "PrefabID": "Lightning"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Lightning Attack Hovercraft (RL)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>11/17 (Hover)</color>\tEngine: <color=#85DBF6>210 Fusion</color></b>\n\nThe Lightning, a reconnaissance hovercraft designed for the Star League, was used to take down slow BattleMechs and vehicles. Commanders would combine multiple Lightnings to crush hostile lines, using their maneuverability to break formations.\n\nSpecifically designed to exploit the weaknesses of Stealth Armor-equipped 'Mechs at close range, this Word of Blake variant carries seven Rocket Launcher 15s and two Anti-Missile Systems for added protection.",
     "Icon": "uixVhclIcon_lightning",
     "Cost": 1883000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Attack Hovercraft",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

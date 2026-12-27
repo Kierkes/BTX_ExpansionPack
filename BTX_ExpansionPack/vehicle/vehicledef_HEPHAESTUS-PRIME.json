@@ -2,22 +2,22 @@
   "VehicleTags": {
     "items": [
       "mr-resize-0.9",
+      "unit_clan",
       "unit_omni_vehicle",
       "unit_vehicle",
       "unit_vehicle_spotter",
       "unit_light",
       "unit_hover",
-      "unit_role_ecmcarrier",
-      "unit_electronicWarfare",
       "role_scout",
       "unit_lance_vanguard",
       "unit_lance_support",
       "unit_range_short",
       "unit_armor_high",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -29,7 +29,7 @@
     "Details": "<b>Name: <color=#85DBF6>Hephaestus Scout Tank Prime</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>110 Fusion</color></b>\n\nThe Hephaestus Scout Tank, an OmniVehicle developed by Clan Hell's Horses, is a versatile platform based on the Star League-era Kanga. With a four-ton cargo bay, a fixed Active Probe, and five tons of armor, it offers moderate protection and utility.\n\nThe primary configuration is designed for electronic warfare with the addition of a TAG and an ECM Suite in pod mounts. While armed with only two Medium Pulse Lasers, its accurate weaponry can harass targets and effectively engage light armor. However, its true strength lies in its ability to control the battlefield through electronic warfare.",
     "Icon": "uixVhclIcon_hephaestus",
     "Cost": 1995000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

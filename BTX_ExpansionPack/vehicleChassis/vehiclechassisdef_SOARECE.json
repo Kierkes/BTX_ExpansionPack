@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Soarece",
-      "Exclude": false
+      "PrefabID": "Soarece"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,10 +14,10 @@
     "Details": "<b>Name: <color=#85DBF6>Soarece Superheavy MBT</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>2/3 (Tracked)</color>\tEngine: <color=#85DBF6>350 Fuel Cell</color></b>\n\nThe Soarece was a superheavy tank developed by the Free Worlds League during the Third Succession War. Intended to provide a cost-effective and durable platform, it proved to be slower and less versatile than the Ontos, prompting its discontinuation.\n\nDesigned as a heavy-hitting armored vehicle, the Soarece sports three classes of autocannon: a Class 2 for anti-aircraft defense, and Class 10 and 20 autocannons for the tank's offensive punch. All three cannons have plenty of ammunition, allowing the tank to stay active on the field in a prolonged fight. A front-mounted Machine Gun provides anti-infantry capabilities. This mammoth tank is protected by 40.5 tons of armor.",
     "Icon": "uixVhclIcon_soarece",
     "Cost": 12243000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
-  "StockRole": "Superheavy Main Battle Tank",
+  "StockRole": "Superheavy MBT",
   "MovementCapDefID": "movedef_vee_2",
   "PathingCapDefID": "pathingdef_assault_tracked",
   "HardpointDataDefID": "hardpointdatadef_myrmidon",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 6,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -85,7 +85,7 @@
       "Tonnage": 0,
       "InventorySlots": 0,
       "MaxArmor": 780,
-      "InternalStructure": 126
+      "InternalStructure": 90
     },
     {
       "Location": "Left",
@@ -93,7 +93,7 @@
       "Tonnage": 0,
       "InventorySlots": 0,
       "MaxArmor": 690,
-      "InternalStructure": 126
+      "InternalStructure": 90
     },
     {
       "Location": "Right",
@@ -101,15 +101,15 @@
       "Tonnage": 0,
       "InventorySlots": 0,
       "MaxArmor": 690,
-      "InternalStructure": 126
+      "InternalStructure": 90
     },
     {
       "Location": "Rear",
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 415,
-      "InternalStructure": 126
+      "MaxArmor": 530,
+      "InternalStructure": 90
     },
     {
       "Location": "Turret",
@@ -129,8 +129,8 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 665,
-      "InternalStructure": 126
+      "MaxArmor": 550,
+      "InternalStructure": 90
     }
   ]
 }

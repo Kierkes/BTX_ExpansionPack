@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Sprint",
-      "Exclude": false
+      "PrefabID": "Sprint"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_SPRINT_LASER",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Sprint Scout Helicopter (Laser)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>13/20 (VTOL)</color>\tEngine: <color=#85DBF6>80 Fusion</color></b>\n\nThe Sprint, a nimble scout helicopter, gained popularity in the Inner Sphere due to its ability to monitor Clan deployments and call in artillery. It is widely used in scout and recon detachments, despite its mediocre armor.\n\nThis variant trades the TAG for a single Medium Laser, enhancing its self-defense capabilities.",
     "Icon": "uixVhclIcon_sprint",
     "Cost": 491000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Scout Helicopter",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

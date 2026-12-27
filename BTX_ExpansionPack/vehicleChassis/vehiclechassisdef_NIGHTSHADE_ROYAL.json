@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Nightshade",
-      "Exclude": true
+      "PrefabID": "Nightshade (XL)"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_NIGHTSHADE_ROYAL",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Nightshade ECM VTOL (Royal)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>14/21 (VTOL)</color>\tEngine: <color=#85DBF6>210 XL</color></b>\n\nThe Nightshade is a light VTOL designed specifically to carry a Guardian ECM Suite. Its limited armament and light protection made it highly unpopular, leading to its relegation to second-line militias and ComStar's Terran stockpiles.\n\nThe SLDF Royal units upgraded the Nightshade with an extralight engine and ferro-fibrous armor. The weight savings allowed for an additional ton of armor and the replacement of the Medium Laser with a more powerful Large Pulse Laser.",
     "Icon": "uixVhclIcon_nightshade",
     "Cost": 3604000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "ECM VTOL",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

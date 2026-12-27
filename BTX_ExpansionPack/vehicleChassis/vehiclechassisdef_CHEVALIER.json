@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Chevalier",
-      "Exclude": false
+      "PrefabID": "Chevalier"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Chevalier Light Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>190 Fusion</color></b>\n\nThe Chevalier Light Tank, originally produced for the Star League, suffered heavy losses during the Succession Wars as Successor States cannibalized its design for parts. Only Millennium Industries continued production, later acquired by ComStar.\n\nDespite its weak armament compared to modern designs, the Chevalier is extremely ammunition-efficient, allowing it to stay in the fight longer than other vehicles of the same weight class. It mounts an ER Large Laser in its turret and a pair of front-mounted Streak SRM-2s to exploit any weaknesses in an opponent's armor.",
     "Icon": "uixVhclIcon_chevalier",
     "Cost": 1003000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Light Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 3,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Typhoon",
-      "Exclude": false
+      "PrefabID": "Typhoon"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Typhoon Urban Assault Vehicle (LB-X)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>190 Fusion</color></b>\n\nThe Typhoon, a new tank design developed by Jalastar Aerospace for the Federated Commonwealth Armed Forces, was introduced to replace armor forces lost during the Clan Invasion. Despite production delays, full-scale production began in 3057.\n\nThe newest variant uses a pair of LB 10-X Autocannons and replaces the four Streak systems with a pair of Streak SRM-4s. The Beagle Active Probe is swapped out for a C3 Slave Unit, and the Small Pulse Laser is replaced with an ER Small Laser.",
     "Icon": "uixVhclIcon_typhoon",
     "Cost": 3488000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Urban Assault Vehicle",

@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Marsden MBT II-A (LB-X)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>180 ICE</color></b>\n\nThe Marsden II Main Battle Tank, introduced in 2463 by Arcturan Arms, replaced its predecessor after 70 years of service. Using improved technical knowledge from Operation Prometheus, it was five tons lighter and boasted excellent firepower and thick armor.\n\nA Jihad-era production variant of the Marsden II-A, this tank receives an infusion of modern weaponry. The autocannon is replaced by an LB-X AC/10 with two tons of ammunition, the SRM-6 by two Streak SRM-2 launchers, and the turret regains the original II model's paired machine guns for anti-infantry defense.",
     "Icon": "uixVhclIcon_marsdenii",
     "Cost": 1622000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Schiltron Mobile Fire-Support Platform Prime</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>220 XL</color></b>\n\nThe Schiltron is designed to coordinate and support allied forces. Its modular design allows for quick reconfiguration to adapt to various mission parameters, while its C3 computer and ECM Suite enhance its command and control capabilities.\n\nThe primary configuration prioritizes long-range fire support, utilizing an Arrow IV artillery system with eight tons of ammunition. For close-range defense, it is equipped with a pair of Medium Lasers and four Small Lasers in a turret mount.",
     "Icon": "uixVhclIcon_schiltron",
     "Cost": 13721000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

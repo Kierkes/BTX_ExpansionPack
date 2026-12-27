@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Laser Carrier (MPL)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nFor centuries, mobile missile systems have been a staple of military forces. Missile Carriers play a crucial role in battles across the Inner Sphere, offering a potent mix of firepower and mobility.\n\nThe 3057 upgrade of the Laser Carrier replaces its original lasers with six Medium Pulse Lasers. This modification sacrifices range for increased armor protection, allowing the vehicle to engage in close-range combat.",
     "Icon": "uixVhclIcon_carrier",
     "Cost": 2421000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,

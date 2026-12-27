@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Fury Command Tank (C3M)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>320 Light</color></b>\n\nThe Fury began as a Star League Defense Force command and control tank, quickly becoming popular for its weaponry and level of protection. It was later produced in variants with more direct combat and combined arms roles.\n\nDesigned to work with the C3 slave variant, this version also features ferro-fibrous armor and a light fusion engine; the Gauss rifle is replaced with a C3 Master Computer, a new 'Mech-scale Plasma Rifle and a Rotary AC/5. The infantry bay has been retained and expanded, allowing it to carry either two squads of standard infantry or one of battle armor troops.",
     "Icon": "uixVhclIcon_fury",
     "Cost": 13675000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

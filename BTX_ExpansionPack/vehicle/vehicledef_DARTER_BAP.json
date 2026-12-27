@@ -23,8 +23,8 @@
     "UIName": "Darter Scout Car (BAP)",
     "Details": "<b>Name: <color=#85DBF6>Darter Scout Car (BAP)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>7/11 (Wheeled)</color>\tEngine: <color=#85DBF6>75 ICE</color></b>\n\nThe Darter owes its existence to the destructive nature of the First Succession War, and the need to support combat units without using up precious resources.\n\nThis version of the Darter replaces half its cargo space with a single Beagle Active Probe.The armament and armor remains the same as the standard Darter.",
     "Icon": "uixVhclIcon_darter",
-    "Cost": 290000,
-    "Rarity": 0,
+    "Cost": 286000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

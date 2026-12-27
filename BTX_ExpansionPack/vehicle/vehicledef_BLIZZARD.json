@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Blizzard Hover Transport</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>95 ICE</color></b>\n\nThe Blizzard Hover Transport is a fast and inexpensive troop carrier. Designed to quickly deploy infantry into battle, it gained notoriety in the Chaos March and proved its effectiveness in the Capellan-St. Ives War.\n\nDespite its impressive speed of up to 151 km/h, the Blizzard's internal combustion engine limits its firepower. With six tons of cargo space, its only weapon is a LRM-5 launcher mounted on a turret. This allows the speedy vehicle to remain out of range of most weapons while still contributing to the fight once its infantry troops have disembarked.",
     "Icon": "uixVhclIcon_blizzard",
     "Cost": 333000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

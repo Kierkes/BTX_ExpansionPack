@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Cavalry",
-      "Exclude": false
+      "PrefabID": "Cavalry"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_CAVALRY_SRM",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Cavalry Attack Helicopter (SRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (VTOL)</color>\tEngine: <color=#85DBF6>110 ICE</color></b>\n\nThe Cavalry Attack Helicopter, a 3054 VTOL from Michaelson Heavy Industries, excels in hit-and-run tactics. Despite ammunition limitations, it's proven reliable and effective across the Inner Sphere.\n\nThis 3055 variant increases the SRM-2 Launchers count to four. However, to accomplish this, its armor reduced considerably.",
     "Icon": "uixVhclIcon_cavalry",
     "Cost": 706000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Attack Helicopter",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

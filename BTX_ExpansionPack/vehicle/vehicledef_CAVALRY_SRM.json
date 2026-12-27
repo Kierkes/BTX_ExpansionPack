@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Cavalry Attack Helicopter (SRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (VTOL)</color>\tEngine: <color=#85DBF6>110 ICE</color></b>\n\nThe Cavalry Attack Helicopter, a 3054 VTOL from Michaelson Heavy Industries, excels in hit-and-run tactics. Despite ammunition limitations, it's proven reliable and effective across the Inner Sphere.\n\nThis 3055 variant increases the SRM-2 Launchers count to four. However, to accomplish this, its armor reduced considerably.",
     "Icon": "uixVhclIcon_cavalry",
     "Cost": 706000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Demon",
-      "Exclude": false
+      "PrefabID": "Demon"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Demon (PPC)",
     "Details": "<b>Name: <color=#85DBF6>Demon Tank (PPC)</color>\nArmor: <color=#85DBF6>Standard + CASE</color>  Technology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b>\n\nOriginally created by the SLDF as its standard fighting vehicle, the Demon is a match for any light or medium BattleMech thanks to its powerful Gauss Rifle.\n\nThis variant was created to make a supply-independent version of the tank for the SLDF. The vehicle trades all of its weapons for two Particle Projector Cannons. While better than the original, it was not well received and thus relegated to the Hegemony's militia.",
     "Icon": "uixVhclIcon_demon",
-    "Cost": 2005000,
-    "Rarity": 0,
+    "Cost": 2012000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Tank",
@@ -25,12 +25,12 @@
   "PrefabBase": "demon",
   "Tonnage": 60,
   "weightClass": "HEAVY",
-  "BattleValue": 4180000,
+  "BattleValue": 4275000,
   "TopSpeed": 64.8,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
   "Radius": 4,
@@ -79,7 +79,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 240,
+      "MaxArmor": 250,
       "InternalStructure": 30
     },
     {
@@ -87,7 +87,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 140,
+      "MaxArmor": 150,
       "InternalStructure": 30
     },
     {
@@ -95,7 +95,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 140,
+      "MaxArmor": 150,
       "InternalStructure": 30
     },
     {
@@ -103,7 +103,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 95,
+      "MaxArmor": 100,
       "InternalStructure": 30
     },
     {
@@ -120,7 +120,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 145,
+      "MaxArmor": 150,
       "InternalStructure": 30
     }
   ]

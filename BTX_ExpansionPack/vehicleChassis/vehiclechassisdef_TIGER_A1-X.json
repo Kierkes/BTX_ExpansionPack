@@ -1,0 +1,145 @@
+{
+  "Custom": {
+    "VAssemblyVariant": {
+      "PrefabID": "Tiger (Fusion)"
+    }
+  },
+  "CustomParts": {
+    "AOEHeight": 45,
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
+    "Unaffected": {
+      "DesignMasks": true,
+      "Pathing": true,
+      "Fire": true,
+      "Landmines": true,
+      "MoveClamp": 1.0,
+      "AllowPartialMovement": false
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
+  },
+  "Description": {
+    "Id": "vehiclechassisdef_TIGER_A1-X",
+    "Name": "Tiger Attack Helicopter A1-X",
+    "Details": "<b>Name: <color=#85DBF6>Tiger Attack Helicopter A1-X</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (VTOL)</color>\tEngine: <color=#85DBF6>85 Fusion</color></b>\n\nThe Tiger Attack Helicopter is a new design developed by the Draconis Combine to replace the aging Warrior H-7. The Tiger A1-X is equipped with a centerline-mounted Autocannon/2 and a pair of SRM-2 racks, providing token firepower at any range. The use of tilt jets and a fusion engine lets it operate in a vacuum.",
+    "Icon": "uixVhclIcon_warrior",
+    "Cost": 907000,
+    "Rarity": 99,
+    "Purchasable": true
+  },
+  "StockRole": "Attack Helicopter",
+  "MovementCapDefID": "movedef_vee_9",
+  "PathingCapDefID": "pathingdef_light_vtol",
+  "HardpointDataDefID": "hardpointdatadef_cuwarriorvtol",
+  "PrefabIdentifier": "chrprfmech_warrior_vtol",
+  "PrefabBase": "cuwarriorvtol",
+  "Tonnage": 25,
+  "weightClass": "LIGHT",
+  "BattleValue": 2245000,
+  "TopSpeed": 151.2,
+  "TurnRadius": 90,
+  "movementType": "Wheeled",
+  "SpotterDistanceMultiplier": 1,
+  "VisibilityMultiplier": 1,
+  "SensorRangeMultiplier": 1,
+  "Signature": 0,
+  "Radius": 2,
+  "LOSSourcePositions": [
+    {
+      "x": 0,
+      "y": 4,
+      "z": -0.5
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3.5
+    }
+  ],
+  "LOSTargetPositions": [
+    {
+      "x": 0,
+      "y": 4,
+      "z": -0.5
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3.5
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": -4.5
+    }
+  ],
+  "Locations": [
+    {
+      "Location": "Front",
+      "Hardpoints": [
+        {
+          "WeaponMount": "Ballistic",
+          "Omni": false
+        },
+        {
+          "WeaponMount": "Missile",
+          "Omni": false
+        },
+        {
+          "WeaponMount": "Missile",
+          "Omni": false
+        }
+      ],
+      "Tonnage": 0,
+      "InventorySlots": 0,
+      "MaxArmor": 125,
+      "InternalStructure": 15
+    },
+    {
+      "Location": "Left",
+      "Hardpoints": [],
+      "Tonnage": 0,
+      "InventorySlots": 0,
+      "MaxArmor": 95,
+      "InternalStructure": 15
+    },
+    {
+      "Location": "Right",
+      "Hardpoints": [],
+      "Tonnage": 0,
+      "InventorySlots": 0,
+      "MaxArmor": 95,
+      "InternalStructure": 15
+    },
+    {
+      "Location": "Rear",
+      "Hardpoints": [],
+      "Tonnage": 0,
+      "InventorySlots": 0,
+      "MaxArmor": 75,
+      "InternalStructure": 15
+    },
+    {
+      "Location": "Turret",
+      "Hardpoints": [],
+      "Tonnage": 0,
+      "InventorySlots": 0,
+      "MaxArmor": 10,
+      "InternalStructure": 15
+    }
+  ]
+}

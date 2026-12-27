@@ -1,11 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Condor (Fusion)",
-      "Exclude": false
+      "PrefabID": "Condor (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
+    "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +17,8 @@
     "Name": "Condor (Laser)",
     "Details": "<b>Name: <color=#85DBF6>Condor Heavy Hover Tank (Laser)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>165 Fusion</color></b>\n\nThe Condor is a heavy cavalry unit designed to respond quickly to shifting battles. It is one of the few heavy hover tanks available, and one of the fastest vehicles in its weight class.\n\nApparently a hybrid between the original Condor and the Condor Upgrade, this version uses a standard fusion engine to provide power. The turret carries four ER Medium Lasers and three SRM-2 launchers with two tons of ammunition.",
     "Icon": "uixVhclIcon_condor",
-    "Cost": 2460000,
-    "Rarity": 0,
+    "Cost": 2458000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Hover Tank",
@@ -33,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

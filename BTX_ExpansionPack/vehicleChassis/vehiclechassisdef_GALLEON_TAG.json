@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Galleon (Fusion)",
-      "Exclude": false
+      "PrefabID": "Galleon (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,11 +14,11 @@
     "Details": "<b>Name: <color=#85DBF6>Galleon Light Tank GAL-102 (TAG)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>7/11 (Tracked)</color>\tEngine: <color=#85DBF6>210 Fusion</color></b>\n\nThe Galleon, a light combat vehicle first produced in 2692, served well during the Amaris Civil War as an economical means of supporting infantry and BattleMechs. It is often paired with the Harasser Missile Platform.\n\nIntroduced the same year as the GAL-102, this Galleon variant trades the Beagle Active Probe and ferro-fibrous armor for increased standard armor and a TAG system, making it exceptionally durable for a light tank.",
     "Icon": "uixVhclIcon_galleon",
     "Cost": 900000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Light Tank",
-  "MovementCapDefID": "movedef_vee_7",
+  "MovementCapDefID": "movedef_vee_6",
   "PathingCapDefID": "pathingdef_light_tracked",
   "HardpointDataDefID": "hardpointdatadef_galleon",
   "PrefabIdentifier": "chrPrfVhcl_galleon",
@@ -26,14 +26,14 @@
   "Tonnage": 30,
   "weightClass": "LIGHT",
   "BattleValue": 3415000,
-  "TopSpeed": 118.8,
+  "TopSpeed": 97.2,
   "TurnRadius": 90,
   "movementType": "Tracked",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 3,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

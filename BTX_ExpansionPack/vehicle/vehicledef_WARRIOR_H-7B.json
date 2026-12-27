@@ -26,37 +26,37 @@
     "Details": "<b>Name: <color=#85DBF6>Warrior Attack Helicopter H-7B</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (VTOL)</color>\tEngine: <color=#85DBF6>50 ICE</color></b>\n\nThe Warrior attack helicopter is a common sight across the Inner Sphere. Once dismissed as a worthless \"flying toy\" by the Lyran High Command, it has proven to be a vital military tool, providing quick response fire support.\n\nThis Federated Suns field modification has become popular with mercenaries and planetary defenders. Designed for maximum firepower and ease of use, it replaces the Autocannon/2 and SRM-4 with a Medium Laser and two wing-mounted SRM-2 launchers, shifting the Warrior's role from long-range sniper to close air support.",
     "Icon": "uixVhclIcon_warrior",
     "Cost": 511000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
+      "CurrentArmor": 100,
+      "CurrentInternalStructure": 15,
+      "AssignedArmor": 100,
+      "DamageLevel": "Functional"
+    },
+    {
+      "Location": "Left",
       "CurrentArmor": 75,
       "CurrentInternalStructure": 15,
       "AssignedArmor": 75,
       "DamageLevel": "Functional"
     },
     {
-      "Location": "Left",
-      "CurrentArmor": 55,
-      "CurrentInternalStructure": 15,
-      "AssignedArmor": 55,
-      "DamageLevel": "Functional"
-    },
-    {
       "Location": "Right",
-      "CurrentArmor": 55,
+      "CurrentArmor": 75,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 55,
+      "AssignedArmor": 75,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 45,
+      "CurrentArmor": 60,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 45,
+      "AssignedArmor": 60,
       "DamageLevel": "Functional"
     },
     {

@@ -11,6 +11,7 @@
       "unit_lance_tank",
       "unit_range_long",
       "unit_armor_high",
+      "unit_CASE",
       "unit_speed_low",
       "unit_release",
       "unit_veepack"
@@ -25,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Thumper Artillery Vehicle TAV-1</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b>\n\nThe Thumper is a cheaper alternative to the SLDF's Thor Artillery Vehicle. Mass-produced by Brooks Incorporated, it was replaced by more advanced designs following the Fourth Succession War.\n\nThe TAV-1 is the result of the Jihad's efforts to revitalize the Thumper production line. This modern variant carries an ECM suite to defend itself and nearby escorts from enemy targeting systems. The weapon loadout is completed by two ER Small Lasers mounted on a turret that provide additional deterrence to light reconnaissance units.",
     "Icon": "uixVhclIcon_thumper",
     "Cost": 2064000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
@@ -140,5 +141,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": "2734-01-01T00:00:00Z"
+  "MinAppearanceDate": "3072-01-01T00:00:00Z"
 }

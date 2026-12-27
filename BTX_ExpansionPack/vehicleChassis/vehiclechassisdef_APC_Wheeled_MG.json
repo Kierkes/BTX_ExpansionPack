@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Wheeled APC",
-      "Exclude": false
+      "PrefabID": "Wheeled APC"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Wheeled APC (MG)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>40 ICE</color></b>\n\nAPCs, the backbone of vehicular military units, transport infantry on the battlefield. Cheaper and more armored, Wheeled APCs are better suited for urban environments than the other two types of APCs.\n\nThis variant trades the infantry bay for a turret with four Machine Guns and a full ton of ammunition, transforming it into a mobile platform capable of suppressing enemy infantry and light vehicles.",
     "Icon": "uixVhclIcon_wheeledapc",
     "Cost": 79000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": null,
@@ -30,10 +30,10 @@
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

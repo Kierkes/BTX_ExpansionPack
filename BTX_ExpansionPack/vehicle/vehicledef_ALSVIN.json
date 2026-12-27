@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Alsvin APC Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>280 Fusion</color></b>\n\nThe Alsvin is a 50-ton armored personnel carrier that can carry up to two platoons of infantry or two battle armor suits. It is armed with two Machine Guns and a Medium Laser for self-defense, and is also equipped with a TAG to mark targets for allied strikes.",
     "Icon": "uixVhclIcon_alsvin",
     "Cost": 1477000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
@@ -103,5 +103,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": "3048-01-01T00:00:00Z"
+  "MinAppearanceDate": "3044-01-01T00:00:00Z"
 }

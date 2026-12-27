@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Von Luckner",
-      "Exclude": false
+      "PrefabID": "Von Luckner"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Von Luckner Heavy Tank VNL-K75N</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>225 Fusion</color></b>\n\nDesigned for the original Star League after the Reunification War as a BattleMech without legs, the Von Luckner is fully capable of blasting light 'Mechs to pieces. It is named after Count von Luckner, a naval officer during the First World War on Terra.\n\nThis 3062 version of the Von Luckner is equipped with a forward firing MRM-20 and twin Machine Guns. The turret carries an Ultra AC/20, an SRM-6 launcher, and a pair of Medium Lasers.",
     "Icon": "uixVhclIcon_vonluckner",
     "Cost": 4134000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Tank",

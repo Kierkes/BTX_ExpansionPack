@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Peregrine Attack VTOL</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b>\n\nThe Peregrine, one of two VTOLs built by Blackwell for Wolf's Dragoons, is known for its high speed but suffers from poor maneuverability and unreliable components. Its high cost limited its widespread adoption, with only a few houses using it in police or reserve forces.\n\nOriginally tasked to guard transports and secure drop zones, the extremely short range of the SRM-4 and Machine Guns, plus its thin armor, led to unacceptably high losses. The Peregrine was then taken out of front line service.",
     "Icon": "uixVhclIcon_peregrine",
     "Cost": 1536000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

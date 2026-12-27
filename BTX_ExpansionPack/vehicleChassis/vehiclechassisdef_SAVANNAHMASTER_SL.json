@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Savannah Master",
-      "Exclude": false
+      "PrefabID": "Savannah"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,10 +18,10 @@
     "Details": "<b>Name: <color=#85DBF6>Savannah Master Hovercraft (SL)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>13/20 (Hover)</color>\tEngine: <color=#85DBF6>25 Fusion</color></b>\n\nThe Savannah Master, named after the MechWarrior it defeated in its trial run, is notable for its fusion engine and high speed, which allow it to stay mobile and wear down heavier units.\n\nThis variant introduced in 3033 replaces the Medium Laser with two Small Lasers. However, production was not pursued due to the lack of acceptable range.",
     "Icon": "uixVhclIcon_savannahmaster",
     "Cost": 72000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
-  "StockRole": "Hovercraft",
+  "StockRole": "Master Hovercraft",
   "MovementCapDefID": "movedef_vee_13",
   "PathingCapDefID": "pathingdef_light_hover",
   "HardpointDataDefID": "hardpointdatadef_savannah",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1",
+      "unit_clan",
       "unit_vehicle",
       "unit_light",
       "unit_hover",
@@ -10,10 +11,11 @@
       "unit_lance_assassin",
       "unit_range_short",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },

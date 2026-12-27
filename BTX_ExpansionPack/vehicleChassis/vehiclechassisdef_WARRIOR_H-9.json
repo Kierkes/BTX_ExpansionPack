@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Warrior",
-      "Exclude": true
+      "PrefabID": "Warrior (XL)"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_WARRIOR_H-9",
@@ -32,7 +37,7 @@
   "HardpointDataDefID": "hardpointdatadef_cuwarriorvtol",
   "PrefabIdentifier": "chrprfmech_warrior_vtol",
   "PrefabBase": "cuwarriorvtol",
-  "Tonnage": 21,
+  "Tonnage": 20,
   "weightClass": "LIGHT",
   "BattleValue": 2420000,
   "TopSpeed": 162,
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

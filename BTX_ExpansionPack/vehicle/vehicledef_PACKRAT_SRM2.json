@@ -22,7 +22,7 @@
     "Details": "<b>Name: <color=#85DBF6>Packrat LRPV PKR-T5 (SRM2)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>7/11 (Wheeled)</color>\tEngine: <color=#85DBF6>120 Fusion</color></b>\n\nThe Packrat is a speedy eight-wheeled vehicle designed for deep infiltration and sabotage. First produced by Robertson Technologies, the vehicle is meant to operate on its own deep behind enemy lines for extended periods of time.\n\nThe Capellan Confederation introduced this 2824 variant, which expands the infantry bay to three tons, allowing it to carry an entire platoon. This alteration required replacing the six-tube missile launcher with an SRM-2, but the variant still carried two tons of ammunition.",
     "Icon": "uixVhclIcon_packrat",
     "Cost": 332000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Striker (Upgrade)",
-      "Exclude": false
+      "PrefabID": "Striker (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Striker Light Tank (Narc)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>155 Fusion</color></b>\n\nThe Striker Light Tank, a joint venture between Valiant Systems and Wunderland Enterprises, was introduced in the early 31st century as a low-cost light fire support tank. It quickly became a mainstay in the AFFS, outstripping production capacity.\n\nA variant of the 3053 Striker, the vehicle keeps the LRM-10 launcher but replaces the two Streak SRM-2s with standard models to accommodate a Narc missile beacon.",
     "Icon": "uixVhclIcon_striker",
     "Cost": 1059000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Light Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 3,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

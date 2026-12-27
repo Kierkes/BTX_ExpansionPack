@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Goblin",
-      "Exclude": false
+      "PrefabID": "Goblin"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Goblin Medium Tank (SRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>180 ICE</color></b>\n\nThe origin of the Goblin design is unknown, but it was a common sight within the mechanized infantry regiments of the Star League. Later, Johnston Industries was producing the tank for the Federated Suns late into the First Succession War.\n\nSome Goblins have their Large Laser replaced with three SRM-6 racks and 60 shots to increase their firepower.",
     "Icon": "uixVhclIcon_goblin",
     "Cost": 933000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Medium Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

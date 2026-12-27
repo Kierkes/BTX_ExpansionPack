@@ -6,7 +6,6 @@
       "unit_vehicle_apc",
       "unit_light",
       "unit_wheels",
-      "unit_noncombatant",
       "role_missileboat",
       "unit_lance_support",
       "unit_range_long",
@@ -25,17 +24,17 @@
     "UIName": "Wheeled APC (LRM)",
     "Details": "<b>Name: <color=#85DBF6>Wheeled APC (LRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>40 ICE</color></b>\n\nAPCs, the backbone of vehicular military units, transport infantry on the battlefield. Cheaper and more armored, Wheeled APCs are better suited for urban environments than the other two types of APCs.\n\nThe LRM variant of the Wheeled APC replaces the infantry bay and machine guns with a single LRM-5 launcher to provide long-range fire support.",
     "Icon": "uixVhclIcon_wheeledapc",
-    "Cost": 120000,
-    "Rarity": 0,
+    "Cost": 112000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 50,
+      "CurrentArmor": 60,
       "CurrentInternalStructure": 5,
-      "AssignedArmor": 50,
+      "AssignedArmor": 60,
       "DamageLevel": "Functional"
     },
     {
@@ -54,9 +53,9 @@
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 50,
+      "CurrentArmor": 40,
       "CurrentInternalStructure": 5,
-      "AssignedArmor": 50,
+      "AssignedArmor": 40,
       "DamageLevel": "Functional"
     }
   ],

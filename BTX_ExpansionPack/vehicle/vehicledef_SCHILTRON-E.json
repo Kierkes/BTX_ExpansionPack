@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Schiltron Mobile Fire-Support Platform E</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>220 XL</color></b>\n\nThe Schiltron is designed to coordinate and support allied forces. Its modular design allows for quick reconfiguration to adapt to various mission parameters, while its C3 computer and ECM Suite enhance its command and control capabilities.\n\nThis new configuration centers around multi-missile launchers. Three nine-tubed launchers, supplied with three tons of ammunition, are mounted in the forward pods. The turret houses three Class 5 Light Autocannons, each with two tons of ammunition.",
     "Icon": "uixVhclIcon_schiltron",
     "Cost": 13531000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

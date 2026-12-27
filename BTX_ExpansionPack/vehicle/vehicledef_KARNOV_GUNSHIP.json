@@ -24,37 +24,37 @@
     "Details": "<b>Name: <color=#85DBF6>Karnov UR Gunship</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>11/17 (VTOL)</color>\tEngine: <color=#85DBF6>190 ICE</color></b>The Karnov UR Transport is a heavy-lift VTOL used by the Successor State armed forces and mercenary units for supply and logistics missions for centuries.\n\nThe gunship configuration sacrifices the cargo space to mount two Machine Guns in each bay, for a total of eight Machine Guns, plus two tons of ammunition.",
     "Icon": "uixVhclIcon_karnov",
     "Cost": 634000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 40,
+      "CurrentArmor": 30,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 40,
+      "AssignedArmor": 30,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Left",
-      "CurrentArmor": 35,
+      "CurrentArmor": 25,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 35,
+      "AssignedArmor": 25,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Right",
-      "CurrentArmor": 35,
+      "CurrentArmor": 25,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 35,
+      "AssignedArmor": 25,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 40,
+      "CurrentArmor": 30,
       "CurrentInternalStructure": 15,
-      "AssignedArmor": 40,
+      "AssignedArmor": 30,
       "DamageLevel": "Functional"
     },
     {

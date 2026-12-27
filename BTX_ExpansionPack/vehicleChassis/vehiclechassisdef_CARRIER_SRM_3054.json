@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "SRM Carrier",
-      "Exclude": false
+      "PrefabID": "SRM Carrier"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -26,7 +26,7 @@
   "Tonnage": 60,
   "weightClass": "HEAVY",
   "BattleValue": 3970000,
-  "TopSpeed": 85,
+  "TopSpeed": 54,
   "TurnRadius": 90,
   "movementType": "Tracked",
   "SpotterDistanceMultiplier": 1,

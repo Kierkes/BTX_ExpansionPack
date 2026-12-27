@@ -11,6 +11,7 @@
       "unit_range_long",
       "unit_armor_medium",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
       "unit_veepack"
     ],
@@ -24,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Stygian Strike Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>185 Fusion</color></b>\n\nOriginally named \"Harrasser II\", the Stygian is a fast and lightly armored hovertank first tested by the Second Free Worlds Legionnaires. The tank was later renamed in honor of the Second's nickname.\n\nThe Stygian devotes a quarter of its tonnage to a LRM-15 launcher and three tons of ammunition. Relying on its speed for defense, it can cover its own retreat with the turret-mounted launcher. Two ER Medium Lasers provide backup in the unlikely event that another unit gets in under its gun.",
     "Icon": "uixVhclIcon_stygian",
     "Cost": 2013000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

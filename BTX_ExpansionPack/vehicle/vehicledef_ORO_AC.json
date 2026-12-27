@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.6",
+      "unit_clan",
       "unit_vehicle",
       "unit_heavy",
       "unit_tracks",
@@ -9,10 +10,10 @@
       "unit_lance_assassin",
       "unit_range_medium",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_low",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -23,8 +24,8 @@
     "UIName": "Oro Heavy Tank (AC)",
     "Details": "<b>Name: <color=#85DBF6>Oro Heavy Tank (AC)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nThe Oro is a heavy tank designed to counter conventional vehicles. Its modest speed and armor are offset by powerful weaponry. Upgraded by Clan Steel Viper to counter aerospace threats, the Oro has become a valuable training tool for Clan Snow Raven's fighter pilots.\n\nThe original Oro model uses a standard Autocannon/20, a less versatile weapon than the LB-X version. While it has an extra ton of ammunition, the autocannon is supplemented by only a single Large Pulse Laser.",
     "Icon": "uixVhclIcon_oro",
-    "Cost": 2812000,
-    "Rarity": 0,
+    "Cost": 2764000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,

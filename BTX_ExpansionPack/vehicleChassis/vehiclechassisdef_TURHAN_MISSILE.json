@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Turhan",
-      "Exclude": false
+      "PrefabID": "Turhan"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Turhan Urban Combat Vehicle (Missile)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>180 Fusion</color></b>\n\nThe Turhan is a wheeled APC built for urban infantry support, deploying troops from its spacious transport bay.\n\nThis Turhan variant gains tactical flexibility by replacing one of the two large lasers with an SRM-4 and LRM-15, enabling engagement at both close and long ranges while supporting entrenched troops.",
     "Icon": "uixVhclIcon_turhan",
     "Cost": 1501000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Urban Combat Vehicle",
@@ -30,10 +30,10 @@
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

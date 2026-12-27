@@ -25,16 +25,16 @@
     "Details": "<b>Name: <color=#85DBF6>Ferret Light Scout VTOL (Sensor)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>15/23 (VTOL)</color>\tEngine: <color=#85DBF6>25 ICE</color></b>\n\nThe Ferret Light Scout VTOL is an advanced scout vehicle that can quickly monitor enemy troop movements and radio in artillery strikes. It can also transport troops and cargo, making it a versatile asset on the battlefield.\n\nThis alternate Ferret variant sacrifices some transport capacity to equip a Remote Sensor Dispenser, further enhancing its scouting capabilities.",
     "Icon": "uixVhclIcon_ferret",
     "Cost": 109000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
   "Locations": [
     {
       "Location": "Front",
-      "CurrentArmor": 10,
+      "CurrentArmor": 15,
       "CurrentInternalStructure": 5,
-      "AssignedArmor": 10,
+      "AssignedArmor": 15,
       "DamageLevel": "Functional"
     },
     {
@@ -53,9 +53,9 @@
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 10,
+      "CurrentArmor": 5,
       "CurrentInternalStructure": 5,
-      "AssignedArmor": 10,
+      "AssignedArmor": 5,
       "DamageLevel": "Functional"
     },
     {
@@ -96,5 +96,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": "2901-01-01T00:00:00Z"
+  "MinAppearanceDate": "2845-01-01T00:00:00Z"
 }

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Scorpion",
-      "Exclude": false
+      "PrefabID": "Scorpion"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Scorpion Light Tank (Clan)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>100 ICE</color></b>\n\nThe Scorpion tank, produced by Quikscell Company in 2807, is known for its low cost, easy repair, and availability in numbers. Known as \"The Budget Tank\", it is found on many backwater and Periphery worlds.\n\nIn a minor refit common for captured garrison units, the Clans upgraded this Scorpion by replacing its autocannon with an LB 5-X, while retaining the two Machine Guns.",
     "Icon": "uixVhclIcon_scorpion",
     "Cost": 576000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Light Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

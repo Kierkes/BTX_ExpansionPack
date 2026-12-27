@@ -6,7 +6,6 @@
       "unit_vehicle_apc",
       "unit_light",
       "unit_wheels",
-      "unit_noncombatant",
       "role_scout",
       "unit_lance_support",
       "unit_range_medium",
@@ -26,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Wheeled APC (SRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>40 ICE</color></b>\n\nAPCs, the backbone of vehicular military units, transport infantry on the battlefield. Cheaper and more armored, Wheeled APCs are better suited for urban environments than the other two types of APCs.\n\nThe SRM variant of the Wheeled APC keeps the infantry bay and replaces the machine guns with a single SRM-2 and a ton of ammunition, giving it more firepower without sacrificing its troop transport capabilities.",
     "Icon": "uixVhclIcon_wheeledapc",
     "Cost": 96000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

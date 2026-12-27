@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Long Tom",
-      "Exclude": true
+      "PrefabID": "Long Tom"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,19 +13,19 @@
     "Name": "Mobile Long Tom LT-MOB-25F",
     "Details": "<b>Name: <color=#85DBF6>Mobile Long Tom Artillery LT-MOB-25F</color>\nArmor: <color=#85DBF6>Ferro + CASE</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>195 ICE</color></b>\n\nThe Mobile Long Tom is a six-vehicle heavy artillery convoy. The tracked main unit is accompanied by two 5-ton support carriages and three 10-ton ammunition carriages, relying on supporting units for defense due to its light armor.\n\nBuilt on a 65-ton chassis, the LT-MOB-25F is faster than its predecessor. Ferro-fibrous armor and CASE provide equivalent protection despite the reduced mass, though limited ammunition reserves and no extra communication equipment within the tractor itself leave the LT-MOB-25F unable to perform any sort of extended fire support mission without a full complement of trailers.",
     "Icon": "uixVhclIcon_longtom",
-    "Cost": 2189000,
-    "Rarity": 0,
+    "Cost": 2073000,
+    "Rarity": 5,
     "Purchasable": true
   },
-  "StockRole": null,
+  "StockRole": "Mobile Artillery",
   "MovementCapDefID": "movedef_vee_3",
   "PathingCapDefID": "pathingdef_assault_tracked",
   "HardpointDataDefID": "hardpointdatadef_longtom",
   "PrefabIdentifier": "chrprfvhcl_longtombase1",
   "PrefabBase": "longtom",
-  "Tonnage": 105,
+  "Tonnage": 95,
   "weightClass": "ASSAULT",
-  "BattleValue": 6590000,
+  "BattleValue": 5850000,
   "TopSpeed": 54,
   "TurnRadius": 90,
   "movementType": "Tracked",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 6,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -84,8 +84,8 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 375,
-      "InternalStructure": 55
+      "MaxArmor": 300,
+      "InternalStructure": 50
     },
     {
       "Location": "Left",
@@ -101,8 +101,8 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 400,
-      "InternalStructure": 55
+      "MaxArmor": 320,
+      "InternalStructure": 50
     },
     {
       "Location": "Right",
@@ -118,16 +118,16 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 400,
-      "InternalStructure": 55
+      "MaxArmor": 320,
+      "InternalStructure": 50
     },
     {
       "Location": "Rear",
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 375,
-      "InternalStructure": 55
+      "MaxArmor": 300,
+      "InternalStructure": 50
     }
   ]
 }

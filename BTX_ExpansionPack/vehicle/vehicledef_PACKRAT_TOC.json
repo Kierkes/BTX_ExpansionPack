@@ -4,9 +4,9 @@
       "mr-resize-1.2",
       "unit_vehicle",
       "unit_vehicle_mobileHQ",
-      "unit_weaponless",
       "unit_light",
       "unit_wheels",
+      "unit_weaponless",
       "unit_noncombatant",
       "role_none",
       "unit_armor_medium",
@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Packrat LRPV PKR-T5 (Mobile TacOps)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>7/11 (Wheeled)</color>\tEngine: <color=#85DBF6>120 Fusion</color></b>\n\nThe Packrat is a speedy eight-wheeled vehicle designed for deep infiltration and sabotage. First produced by Robertson Technologies, the vehicle is meant to operate on its own deep behind enemy lines for extended periods of time.\n\nThis 3050 variant of the PKR-T5 is designed as a mobile HQ, sacrificing its weaponry for a Cockpit Command Console, a Guardian ECM Suite, and additional Comms Equipment.",
     "Icon": "uixVhclIcon_packrat",
     "Cost": 1045000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,
@@ -81,5 +81,5 @@
       "DamageLevel": "Functional"
     }
   ],
-  "MinAppearanceDate": "3041-01-01T00:00:00Z"
+  "MinAppearanceDate": "3050-01-01T00:00:00Z"
 }

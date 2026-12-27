@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Padilla Heavy Artillery Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Tracked)</color>\tEngine: <color=#85DBF6>375 XL</color></b>\n\nThe Padilla Heavy Artillery Tank, a Star League-era vehicle, was designed for long-range missile fire alongside the Chaparral. Although most were destroyed during the Amaris Civil War, a few survived into the 31st century, serving with ComStar's Com Guards and the Second Star League's SLDF.\n\nThe vehicle's primary weapon is its forward-mounted Arrow IV missile launcher, stocked with six tons of ammunition. For self-defense, it has a pair of Medium Pulse Lasers and an Anti-Missile System protecting it from return fire. The vehicle was also equipped with its own TAG to guide its missile fire.",
     "Icon": "uixVhclIcon_padilla",
     "Cost": 14821000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Main Gauche Light Support Tank (XL)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Tracked)</color>\tEngine: <color=#85DBF6>180 XL</color></b>\n\nThe Main Gauche is a fire support tank designed to complement Brooks Incorporated's Galleon. Though slower, its five tons of protection and long-range capabilities make it an ideal companion.\n\nThis other 3066 variant upgrades the engine to an extralight, boosting the tank's top speed to 97 km/h. The weight savings also allow for a slight armor increase. However, these enhancements increases the cost of the tank considerably.",
     "Icon": "uixVhclIcon_maingauche",
     "Cost": 2399000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

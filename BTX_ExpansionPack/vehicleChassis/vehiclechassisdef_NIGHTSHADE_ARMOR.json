@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Nightshade",
-      "Exclude": false
+      "PrefabID": "Nightshade"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_NIGHTSHADE_ARMOR",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Nightshade ECM VTOL (Armor)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>14/21 (VTOL)</color>\tEngine: <color=#85DBF6>210 Fusion</color></b>\n\nThe Nightshade is a light VTOL designed specifically to carry a Guardian ECM Suite. Its limited armament and light protection made it highly unpopular, leading to its relegation to second-line militias and ComStar's Terran stockpiles.\n\nAfter the Guardian system became LosTech, the most common field refit was to strip the system out to create an impromptu and cramped two-person passenger bay.",
     "Icon": "uixVhclIcon_nightshade",
     "Cost": 1027000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "ECM VTOL",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Shoden",
-      "Exclude": false
+      "PrefabID": "Shoden"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Shoden Assault Vehicle</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>260 Fusion</color></b>\n\nThe Shoden is a vehicle designed by Clan Nova Cat for defensive missions. The assault vehicle was named after the Japanese god of wisdom, Shoden, in respect to the Draconis Combine.\n\nThe core of the Shoden is a trio of turret-mounted ATM 9 launchers. Nine tons of ammunition allows them to utilize all the types of munitions that make the ATM system so flexible. Four Light Machine Guns protect the tank from unarmored infantry. Two are mounted in the front, while one protects each side.",
     "Icon": "uixVhclIcon_shoden",
     "Cost": 3863000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Assault Vehicle",

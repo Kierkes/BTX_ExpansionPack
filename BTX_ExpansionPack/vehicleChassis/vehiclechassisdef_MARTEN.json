@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Marten",
-      "Exclude": false
+      "PrefabID": "Marten"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_MARTEN",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Marten Scout VTOL</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>13/20 (VTOL)</color>\tEngine: <color=#85DBF6>100 Fusion</color></b>\n\nCal-Boeing's Marten Light Scout VTOL was a less fragile follow-up to their Ferret \"Wild Weasel\". Designed for light transport and recon, its high cost and the Ferret's poor reputation hindered sales despite its effectiveness.\n\nThe Marten is armed with a front-mounted SRM-2 launcher with one ton of ammunition. It also features a one-ton infantry bay and a Remote Sensor Dispenser, increasing the Marten's utility as a scout craft.",
     "Icon": "uixVhclIcon_marten",
     "Cost": 432000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Scout VTOL",
@@ -35,14 +40,14 @@
   "Tonnage": 15,
   "weightClass": "LIGHT",
   "BattleValue": 895000,
-  "TopSpeed": 248.4,
+  "TopSpeed": 216,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

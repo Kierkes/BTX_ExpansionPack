@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ballista Self-Propelled Artillery Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>165 ICE</color></b>\n\nThe Ballista is an artillery vehicle designed specifically for long-range artillery support. It is appropriately armed with a Sniper Artillery Piece mounted in the turret. While the vehicle only carries three tons of ammunition onboard, a trailer hitch allows for additional ammunition. The Ballista's secondary weaponry only includes three Machine Guns, mounting two forward and one in the rear.",
     "Icon": "uixVhclIcon_ballista",
     "Cost": 1015000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

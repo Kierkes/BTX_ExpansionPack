@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Warrior",
-      "Exclude": false
+      "PrefabID": "Warrior"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_WARRIOR_H-7B",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Warrior Attack Helicopter H-7B</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (VTOL)</color>\tEngine: <color=#85DBF6>50 ICE</color></b>\n\nThe Warrior attack helicopter is a common sight across the Inner Sphere. Once dismissed as a worthless \"flying toy\" by the Lyran High Command, it has proven to be a vital military tool, providing quick response fire support.\n\nThis Federated Suns field modification has become popular with mercenaries and planetary defenders. Designed for maximum firepower and ease of use, it replaces the Autocannon/2 and SRM-4 with a Medium Laser and two wing-mounted SRM-2 launchers, shifting the Warrior's role from long-range sniper to close air support.",
     "Icon": "uixVhclIcon_warrior",
     "Cost": 511000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Attack Helicopter",
@@ -34,15 +39,15 @@
   "PrefabBase": "cuwarriorvtol",
   "Tonnage": 21,
   "weightClass": "LIGHT",
-  "BattleValue": 2070000,
+  "BattleValue": 2055000,
   "TopSpeed": 151.2,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -97,7 +102,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 75,
+      "MaxArmor": 100,
       "InternalStructure": 15
     },
     {
@@ -110,7 +115,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 55,
+      "MaxArmor": 75,
       "InternalStructure": 15
     },
     {
@@ -123,7 +128,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 55,
+      "MaxArmor": 75,
       "InternalStructure": 15
     },
     {
@@ -131,7 +136,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 45,
+      "MaxArmor": 60,
       "InternalStructure": 15
     },
     {

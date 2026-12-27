@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.2",
+      "unit_clan",
       "unit_vehicle",
       "unit_light",
       "unit_tracks",
@@ -9,12 +10,12 @@
       "unit_lance_vanguard",
       "unit_range_long",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_low",
       "NoBiome_lunarVacuum",
       "NoBiome_martianVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -26,7 +27,7 @@
     "Details": "<b>Name: <color=#85DBF6>Scorpion Light Tank (Clan)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>100 ICE</color></b>\n\nThe Scorpion tank, produced by Quikscell Company in 2807, is known for its low cost, easy repair, and availability in numbers. Known as \"The Budget Tank\", it is found on many backwater and Periphery worlds.\n\nIn a minor refit common for captured garrison units, the Clans upgraded this Scorpion by replacing its autocannon with an LB 5-X, while retaining the two Machine Guns.",
     "Icon": "uixVhclIcon_scorpion",
     "Cost": 576000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,

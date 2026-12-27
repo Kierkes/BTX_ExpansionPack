@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Goblin II",
-      "Exclude": false
+      "PrefabID": "Goblin (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Goblin (Infantry Support)",
     "Details": "<b>Name: <color=#85DBF6>Goblin Infantry Support Vehicle</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>180 Fusion</color></b>\n\nThe origin of the Goblin design is unknown, but it was a common sight within the mechanized infantry regiments of the Star League. Later, Johnston Industries was producing the tank for the Federated Suns late into the First Succession War.\n\nThe Clan Invasion spurred Johnston Industries to upgrade the Goblin. A 180 FireHeart fusion engine replaces the original ICE engine, and the large laser is swapped for a Large Pulse Laser. An SRM-6 adds missile firepower, two Machine Guns enhance anti-infantry defense, and an Anti-Missile System improves survivability. Armor protection is increased to 9.5 tons of ferro-fibrous.",
     "Icon": "uixVhclIcon_goblin",
-    "Cost": 1740000,
-    "Rarity": 0,
+    "Cost": 1739000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Infantry Support Vehicle",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

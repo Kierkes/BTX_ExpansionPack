@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Prowler",
-      "Exclude": false
+      "PrefabID": "Prowler"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Amphibious",
     "CrewLocation": "None"
   },
@@ -14,8 +14,8 @@
     "Name": "Prowler (Succession Wars)",
     "Details": "<b>Name: <color=#85DBF6>Prowler Multi-Terrain Vehicle (Succession Wars)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b>\n\nThe Prowler was the most common hostile and exotic environment military-grade exploration vehicle developed during the Star League era.\n\nThis variant introduced during the Second Succession War replaces the Medium Pulse Lasers with standard models and removes the BeagLe Active Probe, providing extra room for a slightly larger crew and an 8-ton cargo bay.",
     "Icon": "uixVhclIcon_prowler",
-    "Cost": 1966000,
-    "Rarity": 0,
+    "Cost": 1979000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Multi-Terrain Vehicle",
@@ -31,10 +31,10 @@
   "TurnRadius": 90,
   "movementType": "Tracked",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 1,
+  "VisibilityMultiplier": 0.85,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

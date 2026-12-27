@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Bulwark",
-      "Exclude": false
+      "PrefabID": "Bulwark"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Bulwark Assault Vehicle</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>340 XL</color></b>\n\nDeveloped at the dawn of the Jihad, the Bulwark assault vehicle incorporates cutting-edge technology. Despite limited production due to critical component shortages, it has already found its way into the arsenals of Free Worlds League and elite mercenary commands.\n\nThe Bulwark boasts two anti-BattleMech weapons, either of which is capable of disabling any opponent. Its primary armament is a highly accurate Improved Heavy Gauss Rifle, fed by 16 rounds of ammunition. A turret-mounted Heavy Particle Projection Cannon provides additional firepower.",
     "Icon": "uixVhclIcon_bulwark",
     "Cost": 16621000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Assault Vehicle",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

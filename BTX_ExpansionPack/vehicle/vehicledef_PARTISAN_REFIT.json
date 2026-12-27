@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Partisan Heavy Tank (Refit)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 ICE</color></b>\n\nKallon Industries, known for their anti-aircraft 'Mechs, designed the Partisan to offer a cheaper, more easily produced vehicle with a targeting system capable of tracking up to 200 targets, computing optimal targets, and linking to other Partisans' systems.\n\nA common Clan Invasion-era field refit, this variant replaces the original weapons with two LB 10-X ACs and a UAC-5. The engine and armor remain unchanged.",
     "Icon": "uixVhclIcon_partisan",
     "Cost": 2824000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

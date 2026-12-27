@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Heimdall",
-      "Exclude": false
+      "PrefabID": "Heimdall"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Heimdall Ground Monitor Tank B</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>285 XL</color></b>\n\nThe Heimdall, designed for defensive operations by Clan Wolf-in-Exile, sacrifices speed for exceptional armor protection. Its 22 tons of armor make it a formidable defensive platform, though its fixed LB-X AC/10s somewhat limit the versatility of its OmniVehicle chassis.\n\nThe B configuration pairs them with three LRM-20 missile launchers in the turret with six tons of ammunition, making it better suited for long-range defensive engagements.",
     "Icon": "uixVhclIcon_heimdall",
     "Cost": 22953000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Ground Monitor Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

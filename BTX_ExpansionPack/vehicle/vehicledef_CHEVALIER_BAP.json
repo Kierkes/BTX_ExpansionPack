@@ -23,7 +23,7 @@
     "Details": "<b>Name: <color=#85DBF6>Chevalier Light Tank (BAP)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>190 Fusion</color></b>\n\nThe Chevalier Light Tank, originally produced for the Star League, suffered heavy losses during the Succession Wars as Successor States cannibalized its design for parts. Only Millennium Industries continued production, later acquired by ComStar.\n\nThis variant that is popular with the Explorer Corps removes armor to mount additional components. It adds a Beagle Active Probe and a Machine Gun.",
     "Icon": "uixVhclIcon_chevalier",
     "Cost": 1215000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Kestrel VTOL (SRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>160 ICE</color></b>\n\nThe Kestrel is a VTOL designed by Wolf's Dragoons for their special operations teams. Prioritizing stealth over armor and firepower, the Kestrel is a potent tool for infiltration and extraction.\n\nA later field variant introduced in 3042 replaces the machine guns with a single SRM-2 and a ton of ammunition.",
     "Icon": "uixVhclIcon_kestrel",
     "Cost": 474000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

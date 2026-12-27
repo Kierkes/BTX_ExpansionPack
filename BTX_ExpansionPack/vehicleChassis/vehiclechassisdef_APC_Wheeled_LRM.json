@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Wheeled APC",
-      "Exclude": false
+      "PrefabID": "Wheeled APC"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Wheeled APC (LRM)",
     "Details": "<b>Name: <color=#85DBF6>Wheeled APC (LRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>40 ICE</color></b>\n\nAPCs, the backbone of vehicular military units, transport infantry on the battlefield. Cheaper and more armored, Wheeled APCs are better suited for urban environments than the other two types of APCs.\n\nThe LRM variant of the Wheeled APC replaces the infantry bay and machine guns with a single LRM-5 launcher to provide long-range fire support.",
     "Icon": "uixVhclIcon_wheeledapc",
-    "Cost": 120000,
-    "Rarity": 0,
+    "Cost": 112000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": null,
@@ -25,15 +25,15 @@
   "PrefabBase": "apc",
   "Tonnage": 10,
   "weightClass": "LIGHT",
-  "BattleValue": 1085000,
+  "BattleValue": 970000,
   "TopSpeed": 97.2,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -84,7 +84,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 50,
+      "MaxArmor": 60,
       "InternalStructure": 5
     },
     {
@@ -108,7 +108,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 50,
+      "MaxArmor": 40,
       "InternalStructure": 5
     }
   ]

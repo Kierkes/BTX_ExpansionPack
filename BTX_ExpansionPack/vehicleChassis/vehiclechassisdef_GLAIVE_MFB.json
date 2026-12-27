@@ -1,12 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Glaive",
-      "Exclude": false
+      "PrefabID": "Glaive"
     }
   },
   "CustomParts": {
-    "MoveCost": "Amphibious",
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,8 +13,8 @@
     "Name": "Glaive (MFB)",
     "Details": "<b>Name: <color=#85DBF6>Glaive Medium Tank (MFB)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (Wheeled)</color>\tEngine: <color=#85DBF6>205 Fusion</color></b>\n\nThe Glaive Medium Tank was designed as an affordable alternative to 'Mechs for forces loyal to Duke Robert Kelswa-Steiner and the Isle of Skye. Developed quickly, it was ready for action in 3066, with most components produced locally.\n\nThis version of the Glaive was introduced in 3068 and has a limited amphibious chassis and a single Mobile Field Base. To make room for this equipment, it has no weapons of any kind.",
     "Icon": "uixVhclIcon_glaive",
-    "Cost": 1103000,
-    "Rarity": 0,
+    "Cost": 1084000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Medium Tank",
@@ -26,15 +25,15 @@
   "PrefabBase": "glaive",
   "Tonnage": 45,
   "weightClass": "MEDIUM",
-  "BattleValue": 1385000,
+  "BattleValue": 1030000,
   "TopSpeed": 86.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 1,
+  "VisibilityMultiplier": 0.85,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -80,7 +79,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 135,
+      "MaxArmor": 80,
       "InternalStructure": 25
     },
     {
@@ -88,7 +87,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 85,
+      "MaxArmor": 55,
       "InternalStructure": 25
     },
     {
@@ -96,7 +95,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 85,
+      "MaxArmor": 55,
       "InternalStructure": 25
     },
     {
@@ -104,7 +103,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 55,
+      "MaxArmor": 50,
       "InternalStructure": 25
     }
   ]

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Morrigu",
-      "Exclude": false
+      "PrefabID": "Morrigu"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -13,8 +13,8 @@
     "Name": "Morrigu",
     "Details": "<b>Name: <color=#85DBF6>Morrigu Fire Support Vehicle</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nThe Morrigu, named after a Celtic goddess of war, is a Clan Blood Spirit fire support vehicle designed to deliver maximum firepower at enemies from a distance using inexpensive and efficient weapons favored by the Spirits.\n\nPairs of ER Large Lasers and LRM-15s in the Morrigu's turret provide devastating firepower against targets at all angles, while two SRM-2s protect the flanks. The fire support vehicle foregoes the typically meager armor on Clan combat vehicles in favor of thirteen tons of standard armor, while an Guardian ECM scrambles most enemy electronics.",
     "Icon": "uixVhclIcon_morrigu",
-    "Cost": 4919000,
-    "Rarity": 0,
+    "Cost": 4918000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Fire Support Vehicle",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

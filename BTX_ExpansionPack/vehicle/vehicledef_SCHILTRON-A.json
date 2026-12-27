@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Schiltron Mobile Fire-Support Platform A</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Wheeled)</color>\tEngine: <color=#85DBF6>220 XL</color></b>\n\nThe Schiltron is designed to coordinate and support allied forces. Its modular design allows for quick reconfiguration to adapt to various mission parameters, while its C3 computer and ECM Suite enhance its command and control capabilities.\n\nDesigned for close-range combat, the A configuration replaces the artillery with twinned MRM-40s and MRM-10s, allowing for devastating missile strikes. The Schiltron Prime's lasers remain to neutralize 'Mechs that might outmaneuver its missile barrage.",
     "Icon": "uixVhclIcon_schiltron",
     "Cost": 13446000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

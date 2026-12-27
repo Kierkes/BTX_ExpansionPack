@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Centipede Scout Car (SRM)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>75 ICE</color></b>\n\nThe Centipede, produced by Gienah Combat Vehicles and Red Devil Industries in 3053, is designed for reconnaissance and replaces the Skulker scout vehicle.\n\nIntroduced during the FedCom Civil War in 3062, this battlefield-created variant removes all of the original equipment in favor of six front-mounted twin-tubed short-range missile launchers and a ton of ammunition.",
     "Icon": "uixVhclIcon_centipede",
     "Cost": 311000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

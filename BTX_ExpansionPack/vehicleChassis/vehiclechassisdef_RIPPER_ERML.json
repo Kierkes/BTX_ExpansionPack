@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Ripper",
-      "Exclude": false
+      "PrefabID": "Ripper"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_RIPPER_ERML",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ripper Infantry Transport (ERML)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>12/18 (VTOL)</color>\tEngine: <color=#85DBF6>70 Fusion</color></b>\n\nThe Ripper is a VTOL aircraft that can carry a squad of infantry and their equipment. It was designed for quick response and deployment, and is often used to transport elite or jump infantry.\n\nThis simple modification replaces the standard lasers with ER Medium Lasers, increasing the weapon's range.",
     "Icon": "uixVhclIcon_ripper",
     "Cost": 389000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Infantry Transport",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

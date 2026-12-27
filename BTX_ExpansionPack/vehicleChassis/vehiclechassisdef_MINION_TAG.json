@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Minion",
-      "Exclude": false
+      "PrefabID": "Minion"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Minion Advanced Tactical Vehicle (TAG)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>95 Fusion</color></b>\n\nThe Minion, an advanced tactical vehicle designed for urban warfare, was originally intended for open-field combat, but its role shifted because of the FedCom Civil War. It often operates alongside the Morningstar to suppress urban resistance.\n\nThis variant swaps the C3 Slave for a Targeting Computer, enhancing the accuracy of its Medium Pulse Lasers when a C3 network is not available.",
     "Icon": "uixVhclIcon_minion",
     "Cost": 590000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Advanced Tactical Vehicle",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

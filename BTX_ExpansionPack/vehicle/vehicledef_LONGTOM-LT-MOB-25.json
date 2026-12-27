@@ -6,7 +6,6 @@
       "unit_vehicle_artillery",
       "unit_assault",
       "unit_tracks",
-      "unit_noncombatant",
       "role_missileboat",
       "unit_lance_support",
       "unit_range_long",
@@ -25,8 +24,8 @@
     "UIName": "Mobile Long Tom Artillery LT-MOB-25",
     "Details": "<b>Name: <color=#85DBF6>Mobile Long Tom Artillery LT-MOB-25</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>225 ICE</color></b>\n\nThe Mobile Long Tom is a six-vehicle heavy artillery convoy. The tracked main unit is accompanied by two 5-ton support carriages and three 10-ton ammunition carriages, relying on supporting units for defense due to its light armor.\n\nThis entire convoy exists to transport and operate a single weapon: the Long Tom Rifle Mobile Chassis System. This artillery piece excels at extremely long-range bombardment, ideal for destroying fortifications rather than engaging mobile targets. Four side-mounted Machine Guns provide limited close-range defense, primarily against infantry.",
     "Icon": "uixVhclIcon_longtom",
-    "Cost": 1920146,
-    "Rarity": 0,
+    "Cost": 1920000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

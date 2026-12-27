@@ -6,7 +6,6 @@
       "unit_vehicle_apc",
       "unit_light",
       "unit_wheels",
-      "unit_noncombatant",
       "role_scout",
       "unit_lance_support",
       "unit_range_short",
@@ -26,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Heavy Wheeled APC</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>100 ICE</color></b>\n\nThe Heavy Wheeled APC is a larger version of the Wheeled APC that can carry up to two platoons of infantry.\n\nNo more a fighting vehicle than its standard counterpart, the Heavy Wheeled APC carries two front-mounted Machine Guns, carried only for defense against other infantry units. The lack of a turret makes the APC particularly vulnerable to flanking attacks from the rear, but most can successfully unload their troops before an enemy is in position to launch such an attack.",
     "Icon": "uixVhclIcon_heavywheeledapc",
     "Cost": 120000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

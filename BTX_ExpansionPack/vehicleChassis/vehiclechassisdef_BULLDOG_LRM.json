@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Bulldog",
-      "Exclude": false
+      "PrefabID": "Bulldog"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Bulldog Medium Tank (LRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>240 ICE</color></b>\n\nThe Bulldog could be called a \"Jack of all trades\", capable of performing a variety of combat roles, from reconnaissance to flanking to direct fire support.\n\nIn this configuration, the Large Laser is removed and replaced with an LRM-20 with 18 reloads, giving the tank indirect fire capabilities and a more powerful long-range punch than the AC model.",
     "Icon": "uixVhclIcon_bulldog",
     "Cost": 1475000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Medium Tank",

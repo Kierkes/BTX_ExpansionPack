@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "SM Tank Destroyer",
-      "Exclude": false
+      "PrefabID": "SM"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>SM1 Tank Destroyer</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>165 Fusion</color></b>\n\nThe SM Tank Destroyer was created as a fast infighter through a collaboration between Clan Nova Cat and Luthien Armor Works on Irece. This primary configuration mounts a deadly Ultra AC/20 backed by six tons of ammunition, while a dedicated anti-infantry turret housing four Light Machine Guns protects the hull from close-range swarming.",
     "Icon": "uixVhclIcon_tankdestroyer",
     "Cost": 3096000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Tank Destroyer",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

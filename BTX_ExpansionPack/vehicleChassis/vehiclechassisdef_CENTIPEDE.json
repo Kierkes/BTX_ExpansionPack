@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Centipede",
-      "Exclude": false
+      "PrefabID": "Centipede"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Centipede Scout Car</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>75 ICE</color></b>\n\nThe Centipede, produced by Gienah Combat Vehicles and Red Devil Industries in 3053, is designed for reconnaissance and replaces the Skulker scout vehicle.\n\nShielded by three and a half tons of armor, the Centipede is equipped with a Medium Laser and, for anti-infantry purposes, a vehicular Flamer fueled by a ton of flammable liquid. To gather vital intelligence, the Centipede relies on a Beagle Active Probe. Its impressive top speed of 130 km/h allows it to outrun anything it may conceive as threat and report back to its allies.",
     "Icon": "uixVhclIcon_centipede",
     "Cost": 552000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Scout Car",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

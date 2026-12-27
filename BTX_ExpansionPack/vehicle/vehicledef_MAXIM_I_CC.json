@@ -10,10 +10,10 @@
       "role_striker",
       "unit_lance_vanguard",
       "unit_lance_support",
-      "unit_electronicWarfare",
       "unit_range_short",
       "unit_armor_medium",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
       "unit_veepack"
     ],
@@ -27,7 +27,7 @@
     "Details": "<b>Name: <color=#85DBF6>Maxim (I) Heavy Hover Transport (Company Command)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>165 Fusion</color></b>\n\nThe Maxim is a hover APC designed to provide cover fire for deploying infantry and to support them in the field. To that end, the Maxim is heavily armored for an APC and is outfitted with a variety of weapons.\n\nBased on the Infantry variant, this Maxim has twin C3 Master Computers and a Guardian ECM suite. Otherwise identical in armor and weaponry, this variant sacrifices the 12-ton infantry bay.",
     "Icon": "uixVhclIcon_maxim",
     "Cost": 8888000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -9,7 +9,7 @@
       "unit_lance_tank",
       "unit_range_long",
       "unit_armor_medium",
-      "unit_vehicle_case",
+      "unit_CASE",
       "unit_speed_low",
       "NoBiome_lunarVacuum",
       "NoBiome_martianVacuum",
@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Behemoth Heavy Tank (Refit)</color>\nArmor: <color=#85DBF6>Standard + CASE</color>  Technology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>2/3 (Tracked)</color>\tEngine: <color=#85DBF6>200 ICE</color></b>\n\nThe Behemoth is a heavily armored tank designed to engage both distant and short-range targets with its increased firepower, while allowing it to stand up to almost any type of unit possible.\n\nThis simple update to the classic variant replaces the traditional AC/10s with LBX-10s and adds CASE to the vehicle's vast ammunition stores.",
     "Icon": "uixVhclIcon_behemoth",
     "Cost": 4048000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "Version": 1,

@@ -11,6 +11,7 @@
       "unit_range_short",
       "unit_armor_low",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
       "unit_veepack"
     ],
@@ -24,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Winterhawk APC</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (Hover)</color>\tEngine: <color=#85DBF6>115 Fuel Cell</color></b>\n\nThe Winterhawk APC, introduced in 3059 by ScolTek Associates, faced criticism due to its unusual fuel cell engine design. The vehicle was sold to corporate security forces, mercenaries, and backwater militias, with orders not picking up until after the Jihad.\n\nThe vehicle has two weapon systems and a four-ton infantry compartment. A Machine Gun is mounted in the turret, and a single SRM-2 launcher is located on the vehicle's front.",
     "Icon": "uixVhclIcon_winterhawk",
     "Cost": 346000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

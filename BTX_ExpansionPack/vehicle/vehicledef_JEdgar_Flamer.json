@@ -8,9 +8,10 @@
       "role_scout",
       "unit_lance_vanguard",
       "unit_range_short",
-      "unit_speed_high",
       "unit_armor_high",
       "unit_speed_high",
+      "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release"
     ],
     "tagSetSourceFile": ""
@@ -23,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>J. Edgar Light Hover Tank (Flamer)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>11/17 (Hover)</color>\tEngine: <color=#85DBF6>145 Fusion</color></b>\n\nDesigned as a fast, cheap, and effective raider, the J.Edgar was the last military vehicle that Alphard Trading Corporation manufactured before they disappeared during the conflagration of the Succession Wars.\n\nIntroduced in 2793, this version of the J. Edgar replaces the two SRM-2 missile launchers with a pair of Flamers. These Flamers are primarily used as a defoliant, clearing vegetation to deny cover to enemy forces.",
     "Icon": "uixVhclIcon_jedgar",
     "Cost": 684000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

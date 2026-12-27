@@ -1,16 +1,16 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Sturmfeur",
-      "Exclude": true
+      "PrefabID": "SturmFeur (Fusion)"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
     "Id": "vehiclechassisdef_STURMFEUR_HGAUSS",
-    "Name": "Sturmfeur (Heavy Gauss)",
+    "Name": "SturmFeur (Heavy Gauss)",
     "Details": "<b>Name: <color=#85DBF6>SturmFeur Heavy Tank (Heavy Gauss)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>255 Fusion</color></b>\n\nThe SturmFeur is the largest combat vehicle dedicated to providing missile support. It is a slow but well-armored vehicle that can withstand a determined counterassault before needing to withdraw. Its name is a misspelling of \"Assault Fire\".\n\nSignificantly departing from the original design, this variant replaces the turret-mounted LRM-20 and Machine Guns with an Artemis IV-assisted LRM-10 and an ER Medium Laser. The fixed missile rack is removed in favor of a front-mounted Heavy Gauss Rifle. This radical redesign shifts the SturmFeur's role from fire support to close-range combat.",
     "Icon": "uixVhclIcon_sturmfeur",
     "Cost": 5134000,
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 5,
   "LOSSourcePositions": [
     {
       "x": 0,

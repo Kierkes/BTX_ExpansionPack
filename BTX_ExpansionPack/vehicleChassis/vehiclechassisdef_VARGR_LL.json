@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Vargr",
-      "Exclude": false
+      "PrefabID": "Vargr"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Vargr APC Tank (LL)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Wheeled)</color>\tEngine: <color=#85DBF6>240 ICE</color></b>\n\nThe Vargr, meaning \"Wolf\" in Old Norse, is a large APC with a seven-ton infantry bay and substantial armor protection. This allows it to carry a significant number of troops to the battlefield and deliver them safely.\n\nThe LL variant, introduced in 3025, removes all weapons and most of the infantry bay to mount a single Large Laser in their place.",
     "Icon": "uixVhclIcon_vargr",
     "Cost": 839000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "APC Tank",
@@ -30,7 +30,7 @@
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
   "Radius": 4,

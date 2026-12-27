@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Packrat LRPV PKR-T5 (ICE)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>7/11 (Wheeled)</color>\tEngine: <color=#85DBF6>120 ICE</color></b>\n\nThe Packrat is a speedy eight-wheeled vehicle designed for deep infiltration and sabotage. First produced by Robertson Technologies, the vehicle is meant to operate on its own deep behind enemy lines for extended periods of time.\n\nThe Successor Wars caused many Packrats to have their advanced fusion engines replaced with heavier internal combustion engines. To make room for the ICE, the Flamer and one ton of armor had to be removed.",
     "Icon": "uixVhclIcon_packrat",
     "Cost": 257000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

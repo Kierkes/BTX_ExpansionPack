@@ -7,7 +7,6 @@
       "unit_vtol",
       "role_scout",
       "unit_lance_support",
-      "unit_electronicWarfare",
       "unit_range_medium",
       "unit_armor_low",
       "unit_speed_high",
@@ -25,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Nightshade ECM VTOL</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>14/21 (VTOL)</color>\tEngine: <color=#85DBF6>210 Fusion</color></b>\n\nThe Nightshade is a light VTOL designed specifically to carry a Guardian ECM Suite. Its limited armament and light protection made it highly unpopular, leading to its relegation to second-line militias and ComStar's Terran stockpiles.\n\nAdded almost as an afterthought, the Nightshade carries a single nose-mounted Medium Laser. While a dependable weapon, made highly accurate by being linked to track the movement of the pilot's helmet, it adds negligible firepower to a battle.",
     "Icon": "uixVhclIcon_nightshade",
     "Cost": 1377000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

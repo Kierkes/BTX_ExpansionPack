@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Stygian",
-      "Exclude": true
+      "PrefabID": "Stygian"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Stygian Strike Tank (Armor)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>145 Fusion</color></b>\n\nOriginally named \"Harrasser II\", the Stygian is a fast and lightly armored hovertank first tested by the Second Free Worlds Legionnaires. The tank was later renamed in honor of the Second's nickname.\n\nThis 3065 variant, recommended by the Stygians, swaps a smaller engine for an additional two and a half tons of armor and another ammo bin. This variant has been nicknamed the \"Stygian Mudskipper\".",
     "Icon": "uixVhclIcon_stygian",
     "Cost": 1920000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Strike Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

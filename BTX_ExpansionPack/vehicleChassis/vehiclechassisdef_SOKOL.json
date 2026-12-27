@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Sokol",
-      "Exclude": false
+      "PrefabID": "Sokol"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 360,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,15 +17,18 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_SOKOL",
     "Name": "Sokol",
-    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nEmployed by the Santander's Killers at the start of the Clan Invasion, this variant mounts four Autocannon/5s.",
+    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nWith four Autocannon/5s, the regular version doubles the Igor's firepower while maintaining nearly the same level of durability.",
     "Icon": "uixVhclIcon_sokol",
-    "Cost": 6371000,
-    "Rarity": 0,
+    "Cost": 6490000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Superheavy VTOL",
@@ -34,15 +39,15 @@
   "PrefabBase": "curedkite",
   "Tonnage": 60,
   "weightClass": "HEAVY",
-  "BattleValue": 3620000,
+  "BattleValue": 3995000,
   "TopSpeed": 86.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 4,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -105,7 +110,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 140,
+      "MaxArmor": 180,
       "InternalStructure": 30
     },
     {
@@ -113,7 +118,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 105,
+      "MaxArmor": 140,
       "InternalStructure": 30
     },
     {
@@ -121,7 +126,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 105,
+      "MaxArmor": 140,
       "InternalStructure": 30
     },
     {
@@ -129,7 +134,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 85,
+      "MaxArmor": 120,
       "InternalStructure": 30
     },
     {
@@ -137,7 +142,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 10,
+      "MaxArmor": 15,
       "InternalStructure": 30
     }
   ]

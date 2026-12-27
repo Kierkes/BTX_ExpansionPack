@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Hephaestus",
-      "Exclude": false
+      "PrefabID": "Hephaestus"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,8 +17,8 @@
     "Name": "Hephaestus B",
     "Details": "<b>Name: <color=#85DBF6>Hephaestus Scout Tank B</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>110 Fusion</color></b>\n\nThe Hephaestus Scout Tank, an OmniVehicle developed by Clan Hell's Horses, is a versatile platform based on the Star League-era Kanga. With a four-ton cargo bay, a fixed Active Probe, and five tons of armor, it offers moderate protection and utility.\n\nThe Hephaestus B is a mid-range brawler, armed with a pair of ER Medium Lasers and a Streak SRM-6. Even with only one ton of ammunition, the Streak system ensures that no shot is wasted.",
     "Icon": "uixVhclIcon_hephaestus",
-    "Cost": 1995000,
-    "Rarity": 0,
+    "Cost": 2023000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Scout Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -6,7 +6,6 @@
       "unit_vehicle_apc",
       "unit_light",
       "unit_hover",
-      "unit_noncombatant",
       "role_missileboat",
       "unit_lance_support",
       "unit_range_long",
@@ -27,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Hover APC (LRM)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (Hover)</color>\tEngine: <color=#85DBF6>60 ICE</color></b>\n\nAPCs, the backbone of vehicular military units, transport infantry on the battlefield. Prioritizing speed and agility over armor, Hover APCs excel at rapid deployments across open terrain.\n\nThe LRM variant of the Hover APC replaces the infantry bay and machine guns with a single LRM-5 launcher to provide long-range fire support.",
     "Icon": "uixVhclIcon_hoverapc",
     "Cost": 144000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -26,7 +26,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ignis Infantry Support Tank (SRM)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>120 ICE</color></b>\n\nThe Ignis was an anti-insurgent vehicle designed for urban assault in the Rim Worlds Republic. Its primary role was to ram buildings, creating breaches for infantry squads to enter. During the Amaris Coup, the Ignis became notorious for its use against civilian targets.\n\nAs an anti-light BattleMech variant, this model foregoes two of its four flamers in favor of a pair of SRM-2 launchers mounted in the turret. Vehicle crews often use alternate ammunition types such as Inferno, Harpoon, Tear Gas and Fragmentation.",
     "Icon": "uixVhclIcon_ignis",
     "Cost": 381000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

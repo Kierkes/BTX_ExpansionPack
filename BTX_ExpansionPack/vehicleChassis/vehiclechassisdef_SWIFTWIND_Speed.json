@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Swift Wind (ICE)",
-      "Exclude": false
+      "PrefabID": "Swift Wind (ICE)"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Swift Wind Scout Car (ICE - Speed)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>11/17 (Wheeled)</color>\tEngine: <color=#85DBF6>70 ICE</color></b>\n\nThe Swift Wind is a one-person scout car designed for the Capellan Confederation Armed Forces. It boasts advanced communication gear and fast speed, ensuring the pilot gets where they need to be and get out of there just as quickly, all while relaying information.\n\nThis modification of the ICE Swift Wind, reduces armor protection to a half-ton, removes the communications equipment, and replaces the engine with a larger one, boosting the car's top speed to an impressive 171 km/h.",
     "Icon": "uixVhclIcon_swiftwind",
     "Cost": 32000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Scout Car",
@@ -30,10 +30,10 @@
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
-  "VisibilityMultiplier": 0.85,
+  "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 3,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,

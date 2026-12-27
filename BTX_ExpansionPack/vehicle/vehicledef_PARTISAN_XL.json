@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Partisan Air Defense Tank (XL)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 XL</color></b>\n\nKallon Industries, known for their anti-aircraft 'Mechs, designed the Partisan to offer a cheaper, more easily produced vehicle with a targeting system capable of tracking up to 200 targets, computing optimal targets, and linking to other Partisans' systems.\n\nThe XL variant of the Partisan utilizes a 240-rated XL engine, freeing up considerable mass. Mounting twelve tons of ferro-fibrous armor, twin LB 10-X ACs, and twin Ultra AC/2s, the only stumbling block seems to be its hefty price tag.",
     "Icon": "uixVhclIcon_partisan",
     "Cost": 12494000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

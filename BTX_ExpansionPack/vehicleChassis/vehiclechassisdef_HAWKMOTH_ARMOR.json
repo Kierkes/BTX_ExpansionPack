@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Hawk Moth",
-      "Exclude": false
+      "PrefabID": "Hawk Moth"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_HAWKMOTH_ARMOR",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Hawk Moth Gunship (Armor)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (VTOL)</color>\tEngine: <color=#85DBF6>60 ICE</color></b>\n\nFollowing up on the success of the Yellow Jacket, the Hawk Moth Gunship is a speedy and light armored VTOL that can stand off at extreme range like its predecessor.\n\nThis variant, which first appeared during the Clan Invasion, exchanges a ton of ammunition for an extra ton of armor.",
     "Icon": "uixVhclIcon_hawkmoth",
     "Cost": 935000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Gunship",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -22,7 +22,7 @@
     "Details": "<b>Name: <color=#85DBF6>Merkava Heavy Tank Mk VIII</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>300 Fusion</color></b>\n\nThe Merkava, Hebrew for \"chariot\", was the main heavy tank of the Terran Alliance and later the Terran Hegemony, with variants of the venerable design serving continuously from the late 23rd century to the end of the 26th century.\n\nThe Mark VI is the last Merkava variant with an internal combustion engine. It shares a similar loadout to the original model, with an AC/5, SRM-4, LRM-10, and Machine Gun, each with a ton of reloads. However, its biggest problem is its armor protection, with only four and a half tons of armor. Several Mark VIs had their LRM launchers removed to create remote-controlled versions of the tank, which were used to test the prototype Mackie BattleMech in combat.",
     "Icon": "uixVhclIcon_merkava",
     "Cost": 3828000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

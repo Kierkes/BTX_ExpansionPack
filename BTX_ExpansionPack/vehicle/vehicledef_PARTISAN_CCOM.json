@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Partisan Air Defense Tank (Company Command)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>240 Fusion</color></b>\n\nKallon Industries, known for their anti-aircraft 'Mechs, designed the Partisan to offer a cheaper, more easily produced vehicle with a targeting system capable of tracking up to 200 targets, computing optimal targets, and linking to other Partisans' systems.\n\nThis variant sacrifices the twin AC/2s to accommodate two C3 Master units, enabling it to coordinate the fire of multiple units.",
     "Icon": "uixVhclIcon_partisan",
     "Cost": 9865000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

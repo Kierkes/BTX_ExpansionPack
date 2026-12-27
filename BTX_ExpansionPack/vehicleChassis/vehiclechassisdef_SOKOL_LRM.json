@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Sokol",
-      "Exclude": false
+      "PrefabID": "Sokol"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 360,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,15 +17,18 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_SOKOL_LRM",
     "Name": "Sokol (LRM)",
-    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL (LRM)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nThis variant is equipped with two Artemis IV-enhanced LRM-15s with three tons of ammunition. A chin-mounted Anti-Missile System enhances its survivability.",
+    "Details": "<b>Name: <color=#85DBF6>Sokol Superheavy VTOL (LRM)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>5/8 (VTOL)</color>\tEngine: <color=#85DBF6>70 XL</color></b>\n\nThe Sokol is an evolution of the Igor featuring advanced technologies like an extralight engine and ferro-fibrous armor. Its high cost limits its use to elite forces within the Inner Sphere.\n\nThis variant is equipped with two Artemis IV-enhanced LRM-15s with three tons of ammunition. A chin-mounted Anti-Missile System and eleven tons of armor greatly enhance its survivability.",
     "Icon": "uixVhclIcon_sokol",
-    "Cost": 7394000,
-    "Rarity": 0,
+    "Cost": 7708000,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Superheavy VTOL",
@@ -34,15 +39,15 @@
   "PrefabBase": "curedkite",
   "Tonnage": 60,
   "weightClass": "HEAVY",
-  "BattleValue": 4575000,
+  "BattleValue": 5680000,
   "TopSpeed": 86.4,
   "TurnRadius": 90,
   "movementType": "Wheeled",
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 4,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -101,7 +106,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 160,
+      "MaxArmor": 285,
       "InternalStructure": 30
     },
     {
@@ -109,7 +114,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 130,
+      "MaxArmor": 245,
       "InternalStructure": 30
     },
     {
@@ -117,7 +122,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 130,
+      "MaxArmor": 245,
       "InternalStructure": 30
     },
     {
@@ -125,7 +130,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 105,
+      "MaxArmor": 205,
       "InternalStructure": 30
     },
     {
@@ -133,7 +138,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 10,
+      "MaxArmor": 15,
       "InternalStructure": 30
     }
   ]

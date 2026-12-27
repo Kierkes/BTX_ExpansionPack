@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "LRM Carrier",
-      "Exclude": false
+      "PrefabID": "LRM Carrier"
     }
   },
   "CustomParts": {
+    "FiringArc": 90,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>MRM Carrier</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>3/5 (Tracked)</color>\tEngine: <color=#85DBF6>180 ICE</color></b>\n\nFor centuries, mobile missile systems have been a staple of military forces. Missile Carriers play a crucial role in battles across the Inner Sphere, offering a potent mix of firepower and mobility.\n\nDeveloped by the Draconis Combine during the FedCom Civil War, this vehicle uses the standard LRM Carrier as its base, but carries three MRM-30 launchers in place of the LRM-20s. A C3 Slave allows it to take advantage of shared targeting data.",
     "Icon": "uixVhclIcon_mrmcarrier",
     "Cost": 2032000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": null,

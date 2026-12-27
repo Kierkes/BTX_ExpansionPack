@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Cavalry",
-      "Exclude": false
+      "PrefabID": "Cavalry"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_CAVALRY_TAG",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Cavalry Attack Helicopter (TAG)</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>10/15 (VTOL)</color>\tEngine: <color=#85DBF6>110 ICE</color></b>\n\nThe Cavalry Attack Helicopter, a 3054 VTOL from Michaelson Heavy Industries, excels in hit-and-run tactics. Despite ammunition limitations, it's proven reliable and effective across the Inner Sphere.\n\nThis configuration, first seen in 3059, completely removes the vehicle's primary armament and replaces it with an LRM-10 launcher and a TAG.",
     "Icon": "uixVhclIcon_cavalry",
     "Cost": 836000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Attack Helicopter",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

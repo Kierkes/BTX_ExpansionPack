@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.5",
+      "unit_clan",
       "unit_vehicle",
       "unit_medium",
       "unit_hover",
@@ -10,10 +11,11 @@
       "unit_lance_assassin",
       "unit_range_short",
       "unit_armor_high",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -25,7 +27,7 @@
     "Details": "<b>Name: <color=#85DBF6>SM1 Tank Destroyer</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>8/12 (Hover)</color>\tEngine: <color=#85DBF6>165 Fusion</color></b>\n\nThe SM Tank Destroyer was created as a fast infighter through a collaboration between Clan Nova Cat and Luthien Armor Works on Irece. This primary configuration mounts a deadly Ultra AC/20 backed by six tons of ammunition, while a dedicated anti-infantry turret housing four Light Machine Guns protects the hull from close-range swarming.",
     "Icon": "uixVhclIcon_tankdestroyer",
     "Cost": 3096000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

@@ -1,12 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Sabaku Kaze",
-      "Exclude": false
+      "PrefabID": "Sabaku Kaze"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "MoveCost": "Hover",
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 1.5
+    },
     "CrewLocation": "None"
   },
   "Description": {
@@ -15,7 +18,7 @@
     "Details": "<b>Name: <color=#85DBF6>Sabaku Kaze Heavy Scout Hover Tank</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>215 Fusion</color></b>\n\nThe Sabaku Kaze, which literally means \"Desert Wind\", is a hovertank based on the ancient Sand Devil design. A Davion strike destroyed its production plant, causing the Sabaku Kaze to fade from Combine front-line units and history.\n\nThe vehicle is equipped with four Medium Lasers and two Small Lasers in its turret, and forward- and rear-mounted SRM-4 launchers with a ton of ammunition for additional firepower.",
     "Icon": "uixVhclIcon_sabakukaze",
     "Cost": 2633000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Heavy Scout Hover Tank",
@@ -34,7 +37,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 3,
   "LOSSourcePositions": [
     {
       "x": 0,

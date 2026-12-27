@@ -1,13 +1,15 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Ferret",
-      "Exclude": false
+      "PrefabID": "Ferret"
     }
   },
   "CustomParts": {
     "AOEHeight": 45,
-    "CrewLocation": "None",
+    "FiringArc": 60,
+    "MoveCostModPerBiome": {
+      "DesignMaskBiomeMartianVacuum": 2
+    },
     "Unaffected": {
       "DesignMasks": true,
       "Pathing": true,
@@ -15,7 +17,10 @@
       "Landmines": true,
       "MoveClamp": 1.0,
       "AllowPartialMovement": false
-    }
+    },
+    "CrewLocation": "None",
+    "NullifyBodyMesh": true,
+    "TieToGroundOnDeath": true
   },
   "Description": {
     "Id": "vehiclechassisdef_FERRET_SENSOR",
@@ -23,7 +28,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ferret Light Scout VTOL (Sensor)</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>15/23 (VTOL)</color>\tEngine: <color=#85DBF6>25 ICE</color></b>\n\nThe Ferret Light Scout VTOL is an advanced scout vehicle that can quickly monitor enemy troop movements and radio in artillery strikes. It can also transport troops and cargo, making it a versatile asset on the battlefield.\n\nThis alternate Ferret variant sacrifices some transport capacity to equip a Remote Sensor Dispenser, further enhancing its scouting capabilities.",
     "Icon": "uixVhclIcon_ferret",
     "Cost": 109000,
-    "Rarity": 0,
+    "Rarity": 99,
     "Purchasable": true
   },
   "StockRole": "Light Scout VTOL",
@@ -41,8 +46,8 @@
   "SpotterDistanceMultiplier": 1,
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
-  "Signature": 1,
-  "Radius": 3,
+  "Signature": 0,
+  "Radius": 1,
   "LOSSourcePositions": [
     {
       "x": 0,
@@ -93,7 +98,7 @@
       ],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 10,
+      "MaxArmor": 15,
       "InternalStructure": 5
     },
     {
@@ -117,7 +122,7 @@
       "Hardpoints": [],
       "Tonnage": 0,
       "InventorySlots": 0,
-      "MaxArmor": 10,
+      "MaxArmor": 5,
       "InternalStructure": 5
     },
     {

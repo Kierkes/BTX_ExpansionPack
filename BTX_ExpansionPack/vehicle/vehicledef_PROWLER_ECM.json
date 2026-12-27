@@ -23,7 +23,7 @@
     "Details": "<b>Name: <color=#85DBF6>Prowler Multi-Terrain Vehicle (ECM)</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>220 Fusion</color></b>\n\nThe Prowler was the most common hostile and exotic environment military-grade exploration vehicle developed during the Star League era.\n\nA variation of the standard model developed in 2614, the Beagle probe was replaced with a Guardian ECM Suite to cover its own troops against detection.",
     "Icon": "uixVhclIcon_prowler",
     "Cost": 2346000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

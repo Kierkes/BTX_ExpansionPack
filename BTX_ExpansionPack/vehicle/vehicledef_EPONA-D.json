@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.4",
+      "unit_clan",
       "unit_omni_vehicle",
       "unit_vehicle",
       "unit_vehicle_spotter",
@@ -12,10 +13,11 @@
       "unit_lance_support",
       "unit_range_long",
       "unit_armor_medium",
+      "unit_CASE",
       "unit_speed_high",
+      "NoBiome_lunarVacuum",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -26,7 +28,7 @@
     "UIName": "Epona Pursuit Tank D",
     "Details": "<b>Name: <color=#85DBF6>Epona Pursuit Tank D</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>9/14 (Hover)</color>\tEngine: <color=#85DBF6>215 Fusion</color></b>\n\nThe Epona Pursuit Tank was once a front-line unit in the most prestigious Galaxies of the Horses. Known for its speed and scouting capabilities, it is built on the largest hovercraft frame possible, reaching 150 km/h at the expense of armor.\n\nA configuration introduced since the start of the Jihad, the Epona D has a Targeting Computer, which guides a pair of ER Medium Lasers and a Class 20 Hyper-Assault Gauss Rifle. The rifle is fed by 12 rounds of ammunition",
     "Icon": "uixVhclIcon_epona",
-    "Cost": 4367000,
+    "Cost": 4242000,
     "Rarity": 0,
     "Purchasable": true
   },

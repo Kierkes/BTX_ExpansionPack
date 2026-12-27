@@ -24,7 +24,7 @@
     "Details": "<b>Name: <color=#85DBF6>Warrior Attack Helicopter H-7C</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>9/14 (VTOL)</color>\tEngine: <color=#85DBF6>50 ICE</color></b>\n\nThe Warrior attack helicopter is a common sight across the Inner Sphere. Once dismissed as a worthless \"flying toy\" by the Lyran High Command, it has proven to be a vital military tool, providing quick response fire support.\n\nThe 7C variant substitutes an LRM-10 rack with two tons of reloads in place of the autocannon.",
     "Icon": "uixVhclIcon_warrior",
     "Cost": 713000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

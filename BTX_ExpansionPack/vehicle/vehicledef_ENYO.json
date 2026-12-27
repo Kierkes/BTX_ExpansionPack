@@ -2,6 +2,7 @@
   "VehicleTags": {
     "items": [
       "mr-resize-1.2-1.4-1.2",
+      "unit_clan",
       "unit_vehicle",
       "unit_medium",
       "unit_tracks",
@@ -10,10 +11,10 @@
       "unit_lance_tank",
       "unit_range_medium",
       "unit_armor_high",
+      "unit_CASE",
       "unit_speed_medium",
       "unit_release",
-      "unit_veepack",
-      "unit_clan"
+      "unit_veepack"
     ],
     "tagSetSourceFile": ""
   },
@@ -24,8 +25,8 @@
     "UIName": "Enyo Strike Tank (Standard)",
     "Details": "<b>Name: <color=#85DBF6>Enyo Strike Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>6/9 (Tracked)</color>\tEngine: <color=#85DBF6>330 XL</color></b>\n\nThe Enyo Strike Tank, a Clan Hell's Horses design, is a fast, agile main battle tank. Its lightweight XL engine and substantial armor enable it to outmaneuver Clan medium 'Mechs.\n\nThe Enyo's main weapon is a highly accurate Large Pulse Laser mounted in the turret, offering respectable range and unlimited ammunition. Supporting this firepower are three Streak SRM-6 launchers, each with its own ammunition bin for sustained fire. One launcher joins the laser in the turret, while the other two are mounted on the front of the tank. Machine guns on each side provide protection against infantry.",
     "Icon": "uixVhclIcon_enyo",
-    "Cost": 8964000,
-    "Rarity": 0,
+    "Cost": 9048000,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

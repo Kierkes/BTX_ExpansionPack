@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Kokou",
-      "Exclude": false
+      "PrefabID": "Kokou"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Kokou Defense Tank</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Clan</color>\nMovement: <color=#85DBF6>2/3 (Tracked)</color>\tEngine: <color=#85DBF6>140 Fusion</color></b>\n\nThe Kokou is an early Clan combat vehicle first developed by Clan Star Adder from the SLDF's Royal Burke. Given its low speed, the Kokou is used primarily as a defensive unit.\n\nIts long-range weapon is an LRM-10 launcher mounted on the front of the tank's hull. Intermediate and close range threats are handled by the blistering power of three Large Pulse Lasers found in its turret. Thirty heat sinks are fitted to dissipate the immense heat of the lasers.",
     "Icon": "uixVhclIcon_kokou",
     "Cost": 2862000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Defense Tank",

@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Ignis",
-      "Exclude": false
+      "PrefabID": "Ignis"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Ignis Infantry Support Tank</color>\nArmor: <color=#85DBF6>Standard</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>4/6 (Tracked)</color>\tEngine: <color=#85DBF6>120 ICE</color></b>\n\nThe Ignis was an anti-insurgent vehicle designed for urban assault in the Rim Worlds Republic. Its primary role was to ram buildings, creating breaches for infantry squads to enter. During the Amaris Coup, the Ignis became notorious for its use against civilian targets.\n\nEquipped with four Vehicle Flamers and a single Machine Gun, the Ignis is ideal for combating infantry. Its nine tons of armor, with a focus on frontal protection, make it suitable for ramming structures. A one-ton infantry bay allows for rapid deployment of troops into the breach.",
     "Icon": "uixVhclIcon_ignis",
     "Cost": 308000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Infantry Support Tank",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

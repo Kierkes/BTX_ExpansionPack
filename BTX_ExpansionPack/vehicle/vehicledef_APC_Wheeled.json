@@ -6,7 +6,6 @@
       "unit_vehicle_apc",
       "unit_light",
       "unit_wheels",
-      "unit_noncombatant",
       "role_scout",
       "unit_lance_support",
       "unit_range_short",
@@ -26,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Wheeled APC</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Wheeled)</color>\tEngine: <color=#85DBF6>40 ICE</color></b>\n\nAPCs, the backbone of vehicular military units, transport infantry on the battlefield. Cheaper and more armored, Wheeled APCs are better suited for urban environments than the other two types of APCs.\n\nThe standard Wheeled APC carries two Machine Guns, primarily for defense against other infantry units while transporting a full squad of infantry.",
     "Icon": "uixVhclIcon_wheeledapc",
     "Cost": 68000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,

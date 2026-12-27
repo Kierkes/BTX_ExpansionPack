@@ -23,7 +23,7 @@
     "Details": "<b>Name: <color=#85DBF6>Soarece Superheavy MBT</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>2/3 (Tracked)</color>\tEngine: <color=#85DBF6>350 Fuel Cell</color></b>\n\nThe Soarece was a superheavy tank developed by the Free Worlds League during the Third Succession War. Intended to provide a cost-effective and durable platform, it proved to be slower and less versatile than the Ontos, prompting its discontinuation.\n\nDesigned as a heavy-hitting armored vehicle, the Soarece sports three classes of autocannon: a Class 2 for anti-aircraft defense, and Class 10 and 20 autocannons for the tank's offensive punch. All three cannons have plenty of ammunition, allowing the tank to stay active on the field in a prolonged fight. A front-mounted Machine Gun provides anti-infantry capabilities. This mammoth tank is protected by 40.5 tons of armor.",
     "Icon": "uixVhclIcon_soarece",
     "Cost": 12243000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
@@ -31,36 +31,36 @@
     {
       "Location": "Front",
       "CurrentArmor": 780,
-      "CurrentInternalStructure": 126,
+      "CurrentInternalStructure": 90,
       "AssignedArmor": 780,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Left",
       "CurrentArmor": 690,
-      "CurrentInternalStructure": 126,
+      "CurrentInternalStructure": 90,
       "AssignedArmor": 690,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Right",
       "CurrentArmor": 690,
-      "CurrentInternalStructure": 126,
+      "CurrentInternalStructure": 90,
       "AssignedArmor": 690,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Rear",
-      "CurrentArmor": 415,
-      "CurrentInternalStructure": 126,
-      "AssignedArmor": 415,
+      "CurrentArmor": 530,
+      "CurrentInternalStructure": 90,
+      "AssignedArmor": 530,
       "DamageLevel": "Functional"
     },
     {
       "Location": "Turret",
-      "CurrentArmor": 665,
-      "CurrentInternalStructure": 126,
-      "AssignedArmor": 665,
+      "CurrentArmor": 550,
+      "CurrentInternalStructure": 90,
+      "AssignedArmor": 550,
       "DamageLevel": "Functional"
     }
   ],

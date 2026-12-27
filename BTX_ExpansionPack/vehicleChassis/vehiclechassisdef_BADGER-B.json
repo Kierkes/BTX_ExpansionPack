@@ -1,11 +1,11 @@
 {
   "Custom": {
     "VAssemblyVariant": {
-      "PrefabID": "Badger",
-      "Exclude": false
+      "PrefabID": "Badger"
     }
   },
   "CustomParts": {
+    "FiringArc": 360,
     "CrewLocation": "None"
   },
   "Description": {
@@ -14,7 +14,7 @@
     "Details": "<b>Name: <color=#85DBF6>Badger Tracked Transport B</color>\nArmor: <color=#85DBF6>Standard </color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>6/9 (Tracked)</color>\tEngine: <color=#85DBF6>180 Fusion</color></b>\n\nThe Badger, a light tracked APC, is the first OmniVehicle constructed in the Inner Sphere at the behest of the Wolf's Dragoons, but its role as an infantry carrier prevents it from taking full advantage of this technology.\n\nA higher-powered version of the A variant, the B configuration is armed with a pair of SRM-4 launchers, one turret-mounted and one front-mounted, carrying a single ton of reloads between each launcher.",
     "Icon": "uixVhclIcon_badger",
     "Cost": 990000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "StockRole": "Tracked Transport",
@@ -33,7 +33,7 @@
   "VisibilityMultiplier": 1,
   "SensorRangeMultiplier": 1,
   "Signature": 0,
-  "Radius": 4,
+  "Radius": 2,
   "LOSSourcePositions": [
     {
       "x": 0,

@@ -25,7 +25,7 @@
     "Details": "<b>Name: <color=#85DBF6>Hawk Moth Gunship</color>\nArmor: <color=#85DBF6>Ferro-Fibrous</color>\tTechnology: <color=#85DBF6>Inner Sphere</color>\nMovement: <color=#85DBF6>8/12 (VTOL)</color>\tEngine: <color=#85DBF6>60 ICE</color></b>\n\nFollowing up on the success of the Yellow Jacket, the Hawk Moth Gunship is a speedy and light armored VTOL that can stand off at extreme range like its predecessor.\n\nThe Hawk Moth is equipped with a Light Gauss Rifle to showcase the new weapon on a proven platform. The light rifle, with twice the ammunition of the standard model and two tons of ammunition, provides the Hawk Moth with the ability to indiscriminately pepper targets from extreme range, while its speed allows it to stay out of the enemy's effective range.",
     "Icon": "uixVhclIcon_hawkmoth",
     "Cost": 935000,
-    "Rarity": 0,
+    "Rarity": 5,
     "Purchasable": true
   },
   "Version": 1,
