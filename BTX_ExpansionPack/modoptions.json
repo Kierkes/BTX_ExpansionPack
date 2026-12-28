@@ -7,6 +7,15 @@
   ],
   "options": [
     {
+      "key": "Gameplay.EnableAdditionalLances",
+      "label": "Enable Additional Lances",
+      "tooltip": "Allow additional allied and enemy lances to spawn during missions.\n<i>Note: This setting may reduce performance because of the increased number of units.</i>",
+      "section": "Gameplay",
+      "type": "bool",
+      "default": true,
+      "applyMode": "restart"
+    },
+    {
       "key": "Gameplay.UseCustomDHSEngineCooling",
       "label": "Use Custom DHS Engine Cooling",
       "tooltip": "When enabled, set Double Heat Sink engine cooling bonus using the multiplier below.",

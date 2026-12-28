@@ -16,6 +16,7 @@ namespace BTX_ExpansionPack
 
     public class GameplaySettings
     {
+        public bool EnableAdditionalLances { get; set; } = true;
         public bool UseCustomDHSEngineCooling { get; set; } = true;
         public double DHSEngineCoolingMultiplier { get; set; } = 1.5;
         public bool RemoveNonStandardAmmoBins { get; set; } = false;

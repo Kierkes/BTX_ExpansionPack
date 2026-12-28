@@ -6,6 +6,7 @@ using BattleTech.UI.Tooltips;
 using BTX_ExpansionPack.Features.Refit;
 using BTX_ExpansionPack.Features.Simulation;
 using HBS.Logging;
+using MissionControl.Config;
 using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
@@ -185,6 +186,7 @@ namespace BTX_ExpansionPack
         {
             ApplyBEXSettings();
             ApplyQuirkSettings();
+            ApplyMissionControlSettings();
             RemoveNonStandardAmmoBins();
         }
 
@@ -212,6 +214,62 @@ namespace BTX_ExpansionPack
                 settings.ExtraLargeInitiative = -1;
                 settings.ExtremeToHit = 2;
                 settings.ExtremeInitiative = -1;
+            }
+        }
+
+        private static void ApplyMissionControlSettings()
+        {
+            var settings = MissionControl.Main.Settings;
+            if (settings != null)
+            {
+                // Enable additional lances by default
+                settings.AdditionalLanceSettings.Enable = Settings.Gameplay.EnableAdditionalLances;
+                settings.AdditionalLanceSettings.SkullValueMatters = true;
+
+                // Add modded factions with lances of more than 4 units
+                settings.ExtendedLances ??= new ExtendedLancesSettings();
+                ApplyExtendedLanceSettings(settings.ExtendedLances);
+            }
+        }
+
+        private static void ApplyExtendedLanceSettings(ExtendedLancesSettings settings)
+        {
+            var extendedLanceFactions = new Dictionary<string, (string lanceSize, int difficultyMod)>
+            {
+                { "DarkCaste", ("5", 0) },
+                { "HellsHorses", ("5", 0) },
+                { "Marian", ("5", -1) },
+                { "RavenAlliance", ("5", 0) },
+                { "SnowRaven", ("5", 0) },
+                { "ComStarA", ("6", 0) },
+                { "WordOfBlakeA", ("6", 0) },
+                { "AugmentedLance", ("6", -2) }
+            };
+
+            settings.LanceSizes ??= [];
+            foreach (var entry in extendedLanceFactions)
+            {
+                string faction = entry.Key;
+                var (lanceSize, difficultyMod) = entry.Value;
+                if (!settings.LanceSizes.TryGetValue(lanceSize, out var factions) || factions == null)
+                {
+                    factions = [];
+                    settings.LanceSizes[lanceSize] = factions;
+                }
+
+                var existingFaction = factions.FirstOrDefault(lance => lance.Faction == faction);
+                if (existingFaction == null)
+                {
+                    factions.Add(new ExtendedLance
+                    {
+                        Faction = faction,
+                        DifficultyMod = difficultyMod
+                    });
+                }
+                else
+                {
+                    existingFaction.DifficultyMod = difficultyMod;
+                }
             }
         }
 

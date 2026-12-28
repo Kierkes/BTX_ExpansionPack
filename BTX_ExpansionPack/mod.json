@@ -15,6 +15,7 @@
   
   "Settings": {
     "Gameplay": {
+      "EnableAdditionalLances": true,
       "UseCustomDHSEngineCooling": true,
         "DHSEngineCoolingMultiplier": 1.5,
       "RemoveNonStandardAmmoBins": false,
