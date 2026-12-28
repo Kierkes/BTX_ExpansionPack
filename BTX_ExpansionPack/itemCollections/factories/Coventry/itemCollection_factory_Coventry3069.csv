@@ -1,6 +1,6 @@
 itemCollection_factory_Coventry3069,,,
-mechdef_stinger_STG-3P,Mech,0,1
-mechdef_stinger_STG-6S,Mech,0,1
+mechdef_stinger_STG-3Y,Mech,0,1
+mechdef_stinger_STG-3Y2,Mech,0,1
 mechdef_commando_COM-5S,Mech,0,1
 mechdef_commando_COM-7A,Mech,0,1
 mechdef_commando_COM-7J,Mech,0,1
@@ -27,7 +27,6 @@ mechdef_firestarter_FS9-OD,Mech,0,1
 mechdef_firestarter_FS9-OE,Mech,0,1
 mechdef_firestarter_FS9-OF,Mech,0,1
 mechdef_firestarter_FS9-OG,Mech,0,1
-mechdef_firestarter_FS9-OH,Mech,0,1
 mechdef_firestarter_FS9-OX,Mech,1,1
 mechdef_hollanderii_BZK-F5,Mech,0,1
 mechdef_hollanderii_BZK-F7,Mech,0,1
@@ -37,15 +36,14 @@ mechdef_phoenixhawk_PXH-7S,Mech,0,1
 mechdef_blitzkrieg_BTZ-3F,Mech,0,1
 mechdef_hunchback_HBK-4G,Mech,0,1
 mechdef_hunchback_HBK-5S,Mech,0,1
-mechdef_hunchback_HBK-5SS,Mech,0,1
 mechdef_hunchback_HBK-6S,Mech,0,1
+mechdef_dervish_DV-7S,Mech,0,1
 mechdef_blackhawk-ku_BHKU-O,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OA,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OB,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OC,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OD,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OE,Mech,0,1
-mechdef_blackhawk-ku_BHKU-OF,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OX,Mech,1,1
 mechdef_hauptmann_HA1-O,Mech,0,1
 mechdef_hauptmann_HA1-OA,Mech,0,1

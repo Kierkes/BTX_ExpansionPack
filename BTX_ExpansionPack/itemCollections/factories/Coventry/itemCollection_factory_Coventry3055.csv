@@ -1,5 +1,7 @@
 itemCollection_factory_Coventry3055,,,
 mechdef_stinger_STG-3R,Mech,0,1
+mechdef_stinger_STG-3Y,Mech,0,1
+mechdef_stinger_STG-3Y2,Mech,0,1
 mechdef_commando_COM-5S,Mech,0,1
 mechdef_commando_COM-7Z,Mech,0,1
 mechdef_commando_COM-7Z2,Mech,0,1
@@ -13,6 +15,7 @@ mechdef_vulcan_VL-5S,Mech,0,1
 mechdef_phoenixhawk_PXH-1,Mech,0,1
 mechdef_phoenixhawk_PXH-3S,Mech,0,1
 mechdef_hunchback_HBK-4G,Mech,0,1
+mechdef_dervish_DV-7S,Mech,0,1
 mechdef_blackhawk-ku_BHKU-O,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OA,Mech,0,1
 mechdef_blackhawk-ku_BHKU-OB,Mech,0,1

@@ -1,4 +1,9 @@
 itemCollection_factory_Ares3067,,,
+mechdef_locust_LCT-1P,Mech,0,1
+mechdef_locust_LCT-1Y,Mech,0,1
+mechdef_locust_LCT-1Y2,Mech,0,1
+mechdef_stinger_STG-3Y,Mech,0,1
+mechdef_stinger_STG-3Y2,Mech,0,1
 mechdef_stinger_STG-6L,Mech,0,1
 vehicledef_SCORPION,Mech,0,1
 vehicledef_SCORPION_ARMOR,Mech,0,1

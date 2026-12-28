@@ -21,13 +21,14 @@ mechdef_flashman_FLS-7K,Mech,0,1
 mechdef_salamander_PPR-5S,Mech,0,1
 mechdef_salamander_PPR-5T,Mech,0,1
 mechdef_zeus-x_ZEU-X,Mech,1,1
+mechdef_zeus_ZEU-6S,Mech,0,1
+mechdef_zeus_ZEU-6T,Mech,0,1
 mechdef_zeus_ZEU-6Y,Mech,0,1
-mechdef_zeus_ZEU-9S,Mech,0,1
 mechdef_zeus_ZEU-9S2,Mech,0,1
 mechdef_gunslinger_GUN-1ERD,Mech,0,1
-mechdef_banshee_BNC-3E,Mech,0,1
+mechdef_banshee_BNC-3S,Mech,0,1
+mechdef_banshee_BNC-3S-X,Mech,0,1
 mechdef_banshee_BNC-5S,Mech,0,1
-mechdef_atlas_AS7-D,Mech,0,1
 mechdef_atlas_AS7-D-DC,Mech,1,1
 mechdef_atlas_AS7-S,Mech,0,1
 mechdef_berserker_BRZ-A3,Mech,0,1

@@ -18,12 +18,14 @@ mechdef_shadowhawk_SHD-2D2,Mech,0,1
 mechdef_wolverine_WVR-8D,Mech,0,1
 mechdef_wolverine_WVR-9D,Mech,0,1
 mechdef_rifleman_RFL-3N,Mech,0,1
+mechdef_rifleman_RFL-4DA1,Mech,0,1
 mechdef_rifleman_RFL-5D,Mech,0,1
 mechdef_rifleman_RFL-6X,Mech,0,1
 mechdef_rifleman_RFL-8D,Mech,0,1
 mechdef_crusader_CRD-4D,Mech,0,1
 mechdef_crusader_CRD-6D,Mech,0,1
 mechdef_jagermech_JM6-B,Mech,0,1
+mechdef_jagermech_JM6-B2,Mech,0,1
 mechdef_jagermech_JM6-DD,Mech,0,1
 mechdef_jagermech_JM6-DG,Mech,0,1
 mechdef_jagermech_JM6-DGr,Mech,0,1
@@ -40,6 +42,5 @@ mechdef_templar_TLR1-OB,Mech,0,1
 mechdef_templar_TLR1-OC,Mech,0,1
 mechdef_templar_TLR1-OD,Mech,0,1
 mechdef_templar_TLR1-OE,Mech,0,1
-mechdef_templar_TLR1-OF,Mech,0,1
 vehicledef_PARTISAN,Mech,0,1
 vehicledef_PARTISAN_REFIT,Mech,0,1

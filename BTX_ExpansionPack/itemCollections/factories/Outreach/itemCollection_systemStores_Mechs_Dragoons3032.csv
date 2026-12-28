@@ -9,9 +9,9 @@ mechdef_firefly_FFL-4A,Mech,1,4
 mechdef_wolfhound_WLF-1,Mech,1,1
 mechdef_wolfhound_WLF-1A,Mech,1,1
 mechdef_wolfhound_WLF-1B,Mech,1,1
-mechdef_hoplite_HOP-4B,Mech,1,4
 mechdef_hoplite_HOP-4C,Mech,1,4
 mechdef_archer_ARC-2W,Mech,1,4
+mechdef_archer_C,Mech,0,1
 mechdef_shogun_SHG-2E,Mech,1,2
 mechdef_shogun_SHG-2F,Mech,1,2
 mechdef_annihilator_ANH-1A,Mech,1,4

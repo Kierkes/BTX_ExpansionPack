@@ -14,5 +14,5 @@ mechdef_falconer_FLC-8R,Mech,0,1
 mechdef_goliath_GOL-3S,Mech,0,1
 mechdef_goliath_GOL-4S,Mech,0,1
 mechdef_victor_VTR-10S,Mech,0,1
-vehicledef_PROWLER,Mech,0,1
-vehicledef_PROWLER_ECM,Mech,0,1
+vehicledef_PROWLER_SUPPORT,Mech,0,1
+vehicledef_PROWLER_SW,Mech,0,1

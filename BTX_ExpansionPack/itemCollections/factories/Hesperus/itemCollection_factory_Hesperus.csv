@@ -13,7 +13,7 @@ mechdef_flashman_FLS-7K,Mech,0,1
 mechdef_zeus_ZEU-6S,Mech,0,1
 mechdef_zeus_ZEU-6Y,Mech,0,1
 mechdef_banshee_BNC-3E,Mech,0,1
-mechdef_atlas_AS7-D,Mech,0,1
+mechdef_banshee_BNC-3S-X,Mech,0,1
 mechdef_atlas_AS7-D-DC,Mech,1,1
 vehicledef_HUNTER,Mech,0,1
 vehicledef_HUNTER_AMMO,Mech,0,1

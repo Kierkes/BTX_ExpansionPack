@@ -16,7 +16,6 @@ mechdef_avatar_AV1-OD,Mech,0,1
 mechdef_avatar_AV1-OE,Mech,0,1
 mechdef_avatar_AV1-OF,Mech,0,1
 mechdef_avatar_AV1-OG,Mech,0,1
-mechdef_avatar_AV1-OH,Mech,0,1
 mechdef_falconer_FLC-8R,Mech,0,1
 mechdef_victor_VTR-10D,Mech,0,1
 mechdef_victor_VTR-11D,Mech,0,1
@@ -26,8 +25,6 @@ mechdef_templar_TLR1-OB,Mech,0,1
 mechdef_templar_TLR1-OC,Mech,0,1
 mechdef_templar_TLR1-OD,Mech,0,1
 mechdef_templar_TLR1-OE,Mech,0,1
-mechdef_templar_TLR1-OF,Mech,0,1
-mechdef_templar_TLR1-OG,Mech,0,1
 vehicledef_KESTREL,Mech,0,1
 vehicledef_BADGER-A,Mech,0,1
 vehicledef_BADGER-B,Mech,0,1

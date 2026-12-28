@@ -1,10 +1,6 @@
 itemCollection_systemStores_Vehicles_Dragoons3062,,,
-vehicledef_KESTREL,Mech,1,2
 vehicledef_KESTREL_CLAN,Mech,1,1
-vehicledef_KESTREL_ML,Mech,1,1
 vehicledef_KESTREL_SCOUT,Mech,1,1
-vehicledef_KESTREL_SL,Mech,1,1
-vehicledef_KESTREL_SRM,Mech,1,1
 vehicledef_BADGER-A,Mech,1,1
 vehicledef_BADGER-B,Mech,1,1
 vehicledef_BADGER-C,Mech,1,1
@@ -20,7 +16,6 @@ vehicledef_BADGER_C-E,Mech,1,1
 vehicledef_BADGER_C-H,Mech,1,1
 vehicledef_BADGER_C-PRIME,Mech,1,2
 vehicledef_PEREGRINE,Mech,1,2
-vehicledef_PEREGRINE_KURITA,Mech,1,1
 vehicledef_BANDIT-A,Mech,1,1
 vehicledef_BANDIT-B,Mech,1,1
 vehicledef_BANDIT-C,Mech,1,1

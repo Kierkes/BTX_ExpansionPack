@@ -1,6 +1,9 @@
 itemCollection_factory_GrandBase3060,,,
+mechdef_stinger_STG-3Y,Mech,0,1
+mechdef_stinger_STG-3Y2,Mech,0,1
 mechdef_stinger_STG-5M,Mech,0,1
 mechdef_archer_ARC-4M,Mech,0,1
+mechdef_cataphract_CTF-0X,Mech,0,1
 mechdef_cataphract_CTF-1X,Mech,0,1
 mechdef_cataphract_CTF-3L,Mech,0,1
 mechdef_cataphract_CTF-3LC,Mech,0,1

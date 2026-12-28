@@ -1,11 +1,14 @@
 itemCollection_factory_Keystone3054,,,
 mechdef_stinger_STG-3R,Mech,0,1
+mechdef_stinger_STG-3Y,Mech,0,1
+mechdef_stinger_STG-3Y2,Mech,0,1
 mechdef_stinger_STG-5M,Mech,0,1
 mechdef_jackal_JA-KL-1532,Mech,0,1
 mechdef_phoenixhawk_PXH-1,Mech,0,1
 mechdef_phoenixhawk_PXH-3K,Mech,0,1
 mechdef_phoenixhawk_PXH-3M,Mech,0,1
 mechdef_apollo_APL-1M,Mech,0,1
+mechdef_griffin_GRF-1M,Mech,0,1
 mechdef_griffin_GRF-1N,Mech,0,1
 mechdef_griffin_GRF-3M,Mech,0,1
 mechdef_thunderbolt_TDR-5S,Mech,0,1

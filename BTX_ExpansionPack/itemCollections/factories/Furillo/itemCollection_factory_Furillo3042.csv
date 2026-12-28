@@ -1,6 +1,8 @@
 itemCollection_factory_Furillo3042,,,
 mechdef_locust_LCT-1V,Mech,0,1
 mechdef_wasp_WSP-1A,Mech,0,1
+mechdef_wasp_WSP-1Y,Mech,0,1
+mechdef_axman_AXM-1X,Mech,0,1
 mechdef_zeus_ZEU-6S,Mech,0,1
 mechdef_stalker_STK-3F,Mech,0,1
 vehicledef_WARRIOR_H-7,Mech,0,1
