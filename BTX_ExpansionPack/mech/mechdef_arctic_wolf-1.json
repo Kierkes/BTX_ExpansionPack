@@ -4,7 +4,6 @@
       "unit_clan",
       "unit_mech",
       "unit_medium",
-      "unit_role_flanker",
       "unit_role_scout",
       "unit_lance_support",
       "unit_range_medium",
@@ -20,7 +19,7 @@
   "HeraldryID": null,
   "Description": {
     "Cost": 7770000,
-    "Rarity": 5,
+    "Rarity": 3,
     "Purchasable": true,
     "Manufacturer": null,
     "Model": null,

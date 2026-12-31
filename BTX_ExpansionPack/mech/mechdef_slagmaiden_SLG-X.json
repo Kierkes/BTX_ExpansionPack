@@ -157,28 +157,28 @@
     },
     {
       "MountedLocation": "RightArm",
+      "ComponentDefID": "Weapon_Flamer_FlamerER_0-STOCK",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "RightArm",
+      "ComponentDefID": "Weapon_Flamer_FlamerER_0-STOCK",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "RightArm",
       "ComponentDefID": "Gear_Addon_Laser_Insulator",
       "ComponentDefType": "Upgrade",
       "HardpointSlot": -1,
       "DamageLevel": "Functional",
       "hasPrefabName": false,
       "TargetComponentGUID": "WeaponAttachment0"
-    },
-    {
-      "MountedLocation": "RightArm",
-      "ComponentDefID": "Weapon_Flamer_FlamerER_0-STOCK",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false
-    },
-    {
-      "MountedLocation": "RightArm",
-      "ComponentDefID": "Weapon_Flamer_FlamerER_0-STOCK",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false
     },
     {
       "MountedLocation": "LeftLeg",

@@ -1,6 +1,6 @@
 {
   "Description": {
-    "Cost": 5130000,
+    "Cost": 5150000,
     "Rarity": 99,
     "Purchasable": true,
     "Manufacturer": "",
@@ -19,8 +19,8 @@
   "Tonnage": 60,
   "InitialTonnage": 22.5,
   "weightClass": "HEAVY",
-  "BattleValue": 6240000,
-  "Heatsinks": -3,
+  "BattleValue": 6410000,
+  "Heatsinks": 0,
   "TopSpeed": 64.8,
   "TurnRadius": 90,
   "MaxJumpjets": 0,

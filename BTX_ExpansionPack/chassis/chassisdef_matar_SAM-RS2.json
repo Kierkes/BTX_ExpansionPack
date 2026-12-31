@@ -11,7 +11,7 @@
     "Details": "With an intended role of static defense, the Matar is built around long-range firepower, toting a pair of Gauss Rifles in the side torsos supplemented by a dorsal-mounted ER Large Laser. To deal with faster units, the 'Mech is armed with a pair of Large Pulse Lasers and a single Medium Pulse Laser. The Matar also carries a pair of Flamers to roast opposing infantry alive and a Guardian ECM to guard against against long-range threats.",
     "Icon": "uixTxrIcon_matar"
   },
-  "MovementCapDefID": "movedef_mech_assault_2",
+  "MovementCapDefID": "movedef_mech_superheavy_2",
   "PathingCapDefID": "pathingdef_superheavy",
   "HardpointDataDefID": "hardpointdatadef_stonerhino",
   "PrefabIdentifier": "chrprfmech_stonerhinobase-001",

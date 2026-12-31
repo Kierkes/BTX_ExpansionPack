@@ -124,15 +124,6 @@
       "hasPrefabName": false
     },
     {
-      "MountedLocation": "LeftTorso",
-      "ComponentDefID": "Weapon_SRM_SRM6_0-STOCK",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "LocalGUID": "WeaponAttachment0"
-    },
-    {
       "MountedLocation": "LeftArm",
       "ComponentDefID": "Gear_Addon_Artemis4",
       "ComponentDefType": "Upgrade",
@@ -140,6 +131,15 @@
       "DamageLevel": "Functional",
       "hasPrefabName": false,
       "TargetComponentGUID": "WeaponAttachment0"
+    },
+    {
+      "MountedLocation": "LeftTorso",
+      "ComponentDefID": "Weapon_SRM_SRM6_0-STOCK",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "LocalGUID": "WeaponAttachment0"
     },
     {
       "MountedLocation": "LeftTorso",

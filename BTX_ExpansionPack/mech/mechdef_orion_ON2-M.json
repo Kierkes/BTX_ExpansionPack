@@ -126,20 +126,20 @@
     },
     {
       "MountedLocation": "LeftTorso",
+      "ComponentDefID": "Weapon_Laser_MediumLaserPulse_NU_0-STOCK",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "LeftTorso",
       "ComponentDefID": "Gear_Addon_Artemis4",
       "ComponentDefType": "Upgrade",
       "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "hasPrefabName": false,
       "TargetComponentGUID": "WeaponAttachment0"
-    },
-    {
-      "MountedLocation": "LeftTorso",
-      "ComponentDefID": "Weapon_Laser_MediumLaserPulse_NU_0-STOCK",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false
     },
     {
       "MountedLocation": "LeftTorso",

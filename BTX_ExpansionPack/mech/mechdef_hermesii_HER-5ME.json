@@ -27,7 +27,7 @@
     "Id": "mechdef_hermesii_HER-5ME",
     "Name": "“Mercury Elite”",
     "Details": "An upgrade of the Mercury model used by Dark Shadows units, the \"Mercury Elite\" is armed with only a Light Gauss Rifle, albeit with two tons of ammo, turning the Hermes II into a sniper. This comes at the cost of two tons of armor.",
-    "Icon": "uixTxrIcon_hermes"
+    "Icon": "uixTxrIcon_hermesii"
   },
   "simGameMechPartCost": 350000,
   "Version": 1,

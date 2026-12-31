@@ -1,6 +1,6 @@
 {
   "Description": {
-    "Cost": 29420000,
+    "Cost": 29590000,
     "Rarity": 99,
     "Purchasable": true,
     "Manufacturer": "",
@@ -19,9 +19,9 @@
   "Tonnage": 100,
   "InitialTonnage": 21.5,
   "weightClass": "ASSAULT",
-  "BattleValue": 11795000,
+  "BattleValue": 11420000,
   "Heatsinks": 22,
-  "TopSpeed": 64.8,
+  "TopSpeed": 54,
   "TurnRadius": 90,
   "MaxJumpjets": 0,
   "Stability": 200,
@@ -39,7 +39,7 @@
   "Signature": 0,
   "Radius": 8,
   "PunchesWithLeftArm": false,
-  "MeleeDamage": 70,
+  "MeleeDamage": 120,
   "MeleeInstability": 100,
   "MeleeToHitModifier": 0,
   "DFADamage": 125,
@@ -215,7 +215,7 @@
       "chassis_DHS",
       "chassis_endo",
       "ArmLimitLowerLeft",
-      "ArmLimitUpperRight",
+      "ArmLimitLowerRight",
       "mech_quirk_hyperextendingactuators",
       "mech_quirk_nonstandardparts"
     ],

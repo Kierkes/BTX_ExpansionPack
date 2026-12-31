@@ -128,15 +128,6 @@
     },
     {
       "MountedLocation": "LeftArm",
-      "ComponentDefID": "Gear_Addon_Laser_Insulator",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "TargetComponentGUID": "WeaponAttachment0"
-    },
-    {
-      "MountedLocation": "LeftArm",
       "ComponentDefID": "Weapon_Laser_MediumLaserPulse_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
@@ -146,21 +137,30 @@
     },
     {
       "MountedLocation": "LeftArm",
-      "ComponentDefID": "Gear_Addon_Laser_Insulator",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "TargetComponentGUID": "WeaponAttachment1"
-    },
-    {
-      "MountedLocation": "LeftArm",
       "ComponentDefID": "Weapon_Laser_MediumLaserPulse_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "hasPrefabName": false,
       "LocalGUID": "WeaponAttachment2"
+    },
+    {
+      "MountedLocation": "LeftArm",
+      "ComponentDefID": "Gear_Addon_Laser_Insulator",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "WeaponAttachment0"
+    },
+    {
+      "MountedLocation": "LeftArm",
+      "ComponentDefID": "Gear_Addon_Laser_Insulator",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "WeaponAttachment1"
     },
     {
       "MountedLocation": "LeftArm",
@@ -230,15 +230,6 @@
     },
     {
       "MountedLocation": "RightArm",
-      "ComponentDefID": "Gear_Addon_Laser_Insulator",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "TargetComponentGUID": "WeaponAttachment3"
-    },
-    {
-      "MountedLocation": "RightArm",
       "ComponentDefID": "Weapon_Laser_MediumLaserPulse_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
@@ -248,21 +239,30 @@
     },
     {
       "MountedLocation": "RightArm",
-      "ComponentDefID": "Gear_Addon_Laser_Insulator",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "TargetComponentGUID": "WeaponAttachment4"
-    },
-    {
-      "MountedLocation": "RightArm",
       "ComponentDefID": "Weapon_Laser_MediumLaserPulse_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "hasPrefabName": false,
       "LocalGUID": "WeaponAttachment5"
+    },
+    {
+      "MountedLocation": "RightArm",
+      "ComponentDefID": "Gear_Addon_Laser_Insulator",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "WeaponAttachment3"
+    },
+    {
+      "MountedLocation": "RightArm",
+      "ComponentDefID": "Gear_Addon_Laser_Insulator",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "WeaponAttachment4"
     },
     {
       "MountedLocation": "RightArm",

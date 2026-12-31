@@ -20,7 +20,7 @@
   "InitialTonnage": 29,
   "weightClass": "ASSAULT",
   "BattleValue": 13875000,
-  "Heatsinks": 10,
+  "Heatsinks": 52,
   "TopSpeed": 64.8,
   "TurnRadius": 90,
   "MaxJumpjets": 0,

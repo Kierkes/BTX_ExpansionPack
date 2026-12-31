@@ -28,7 +28,7 @@
     "UIName": "War Dog WR-DG-02FC",
     "Id": "mechdef_wardog_WR-DG-02FC",
     "Name": "War Dog",
-    "Details": "This upgraded War Dog, powered by a 300-rated extralight engine, uses double heat sink technology to cope with its advanced arsenal, a Guardian ECM Suite for protection, and twelve tons of ferro-fibrous armor. Its primary weapon, a Gauss Rifle, delivers devastating blows, while a highly accurate Large Pulse Laser supports it at close to medium ranges. For close-quarters encounters, it wields two Medium Pulse Lasers, a Small Pulse Laser, and two One-Shot Streak SRM-2 launchers. To deter missile strikes, an Anti-Missile System adds an extra layer of defense.",
+    "Details": "This upgraded War Dog, powered by a 300-rated extralight engine, uses double heat sink technology to cope with its advanced arsenal, a Guardian ECM Suite for protection, and twelve tons of ferro-fibrous armor. Its primary weapon, a Gauss rifle, delivers devastating blows, while a highly accurate Large Pulse Laser supports it at close to medium ranges. For close-quarters encounters, it wields two Medium Pulse Lasers, a Small Pulse Laser, and two One-Shot Streak SRM-2 launchers. To deter missile strikes, an Anti-Missile System adds an extra layer of defense.",
     "Icon": "uixTxrIcon_wardog"
   },
   "simGameMechPartCost": 1570000,
@@ -214,22 +214,14 @@
     },
     {
       "MountedLocation": "LeftLeg",
-      "ComponentDefID": "Weapon_SRM_SSRM2_OneShot",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
+      "ComponentDefID": "Gear_HeatSink_Generic_Double",
+      "ComponentDefType": "HeatSink",
+      "HardpointSlot": -1,
       "DamageLevel": "Functional",
       "hasPrefabName": false
     },
     {
       "MountedLocation": "LeftLeg",
-      "ComponentDefID": "Gear_HeatSink_Generic_Double",
-      "ComponentDefType": "HeatSink",
-      "HardpointSlot": -1,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false
-    },
-    {
-      "MountedLocation": "RightLeg",
       "ComponentDefID": "Weapon_SRM_SSRM2_OneShot",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
@@ -241,6 +233,14 @@
       "ComponentDefID": "Gear_HeatSink_Generic_Double",
       "ComponentDefType": "HeatSink",
       "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "RightLeg",
+      "ComponentDefID": "Weapon_SRM_SSRM2_OneShot",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "hasPrefabName": false
     }

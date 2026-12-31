@@ -25,7 +25,7 @@
   "ChassisID": "chassisdef_schwerergustav_SG-1X_Jäger",
   "HeraldryID": null,
   "Description": {
-    "Cost": 29420000,
+    "Cost": 29590000,
     "Rarity": 99,
     "Purchasable": true,
     "Manufacturer": null,
@@ -36,7 +36,7 @@
     "Details": "The Schwerer Jäger, or Heavy Hunter, takes the Inner Sphere/Clan hybrid design further by swapping the engine for a Clan-spec 300-rated one. This allows for more versatility by supplementing the Thumper Artillery Cannon and Rotary AC/5 with two pairs of Plasma Rifles and Anti-Missile Systems. The addition of a MASC makes this configuration ideal for closing in on an enemy and striking it before it can react, much like a hunter with his prey.",
     "Icon": "uixTxrIcon_schwerergustav"
   },
-  "simGameMechPartCost": 2940000,
+  "simGameMechPartCost": 2960000,
   "Version": 1,
   "Locations": [
     {
@@ -131,6 +131,14 @@
     },
     {
       "MountedLocation": "LeftArm",
+      "ComponentDefID": "Weapon_AMSCAC_2",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "LeftArm",
       "ComponentDefID": "Ammo_AmmunitionBox_Generic_Plasma",
       "ComponentDefType": "AmmunitionBox",
       "HardpointSlot": -1,
@@ -154,12 +162,13 @@
       "hasPrefabName": false
     },
     {
-      "MountedLocation": "LeftArm",
-      "ComponentDefID": "Weapon_AMSCAC_2",
+      "MountedLocation": "LeftTorso",
+      "ComponentDefID": "Weapon_Artillery_ThumperCannon_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
       "DamageLevel": "Functional",
-      "hasPrefabName": false
+      "hasPrefabName": false,
+      "LocalGUID": "WeaponAttachment0"
     },
     {
       "MountedLocation": "LeftTorso",
@@ -168,15 +177,6 @@
       "HardpointSlot": -1,
       "DamageLevel": "Functional",
       "TargetComponentGUID": "WeaponAttachment0"
-    },
-    {
-      "MountedLocation": "LeftTorso",
-      "ComponentDefID": "Weapon_Artillery_ThumperCannon_0-STOCK",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "LocalGUID": "WeaponAttachment0"
     },
     {
       "MountedLocation": "LeftTorso",
@@ -236,17 +236,17 @@
     },
     {
       "MountedLocation": "RightArm",
-      "ComponentDefID": "Ammo_AmmunitionBox_Generic_MG",
-      "ComponentDefType": "AmmunitionBox",
-      "HardpointSlot": -1,
+      "ComponentDefID": "Weapon_AMSCAC_2",
+      "ComponentDefType": "Weapon",
+      "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "hasPrefabName": false
     },
     {
       "MountedLocation": "RightArm",
-      "ComponentDefID": "Weapon_AMSCAC_2",
-      "ComponentDefType": "Weapon",
-      "HardpointSlot": 0,
+      "ComponentDefID": "Ammo_AmmunitionBox_Generic_MG",
+      "ComponentDefType": "AmmunitionBox",
+      "HardpointSlot": -1,
       "DamageLevel": "Functional",
       "hasPrefabName": false
     },

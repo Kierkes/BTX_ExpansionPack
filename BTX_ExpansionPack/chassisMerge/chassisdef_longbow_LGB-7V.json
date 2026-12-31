@@ -1,0 +1,16 @@
+{
+  "HardpointDataDefID": "hardpointdatadef_mwolongbow",
+  "PrefabIdentifier": "chrPrfMech_mwolongbowBase-001",
+  "PrefabBase": "mwolongbow",
+  "ChassisTags": {
+    "items": [
+      "chassis_DHS",
+      "mech_case_left",
+      "mech_case_right",
+      "mech_quirk_antiaircraft",
+      "mech_quirk_searchlight_CT",
+      "mech_quirk_nominimalarms"
+    ],
+    "tagSetSourceFile": ""
+  }
+}

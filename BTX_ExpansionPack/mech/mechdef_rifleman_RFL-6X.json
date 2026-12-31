@@ -27,7 +27,7 @@
     "Id": "mechdef_rifleman_RFL-6X",
     "Name": "Rifleman",
     "Details": "PLACEHOLDER",
-    "Icon": "uixTxrIcon_sneede"
+    "Icon": "uixTxrIcon_rifleman"
   },
   "simGameMechPartCost": 1230000,
   "Version": 1,

@@ -13,9 +13,9 @@
   },
   "MovementCapDefID": "movedef_mech_assault_4",
   "PathingCapDefID": "pathingdef_assault",
-  "HardpointDataDefID": "hardpointdatadef_ionlongbow",
-  "PrefabIdentifier": "chrprfmech_ionlongbowbase-001",
-  "PrefabBase": "ionlongbow",
+  "HardpointDataDefID": "hardpointdatadef_mwolongbow",
+  "PrefabIdentifier": "chrPrfMech_mwolongbowBase-001",
+  "PrefabBase": "mwolongbow",
   "Tonnage": 85,
   "InitialTonnage": 42.5,
   "weightClass": "ASSAULT",
@@ -283,7 +283,6 @@
   "VariantName": "LGB-0H",
   "ChassisTags": {
     "items": [
-      "mr-resize-0.95",
       "chassis_DHS",
       "ArmLimitUpperLeft",
       "ArmLimitUpperRight",

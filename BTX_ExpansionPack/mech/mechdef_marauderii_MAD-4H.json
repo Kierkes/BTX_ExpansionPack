@@ -3,7 +3,6 @@
     "items": [
       "unit_mech",
       "unit_assault",
-      "unit_role_flanker",
       "unit_lance_vanguard",
       "unit_range_medium",
       "unit_armor_high",
@@ -28,7 +27,7 @@
     "Id": "mechdef_marauderii_MAD-4H",
     "Name": "Marauder II",
     "Details": "PLACEHOLDER",
-    "Icon": "uixTxrIcon_marauder"
+    "Icon": "uixTxrIcon_marauderii"
   },
   "simGameMechPartCost": 1050000,
   "Version": 1,
@@ -293,14 +292,6 @@
     },
     {
       "MountedLocation": "LeftLeg",
-      "ComponentDefID": "Gear_JumpJet_Generic_Assault",
-      "ComponentDefType": "JumpJet",
-      "HardpointSlot": -1,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false
-    },
-    {
-      "MountedLocation": "LeftLeg",
       "ComponentDefID": "Gear_HeatSink_Generic_Standard",
       "ComponentDefType": "HeatSink",
       "HardpointSlot": -1,
@@ -316,7 +307,7 @@
       "hasPrefabName": false
     },
     {
-      "MountedLocation": "RightLeg",
+      "MountedLocation": "LeftLeg",
       "ComponentDefID": "Gear_JumpJet_Generic_Assault",
       "ComponentDefType": "JumpJet",
       "HardpointSlot": -1,
@@ -335,6 +326,14 @@
       "MountedLocation": "RightLeg",
       "ComponentDefID": "Gear_HeatSink_Generic_Standard",
       "ComponentDefType": "HeatSink",
+      "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "RightLeg",
+      "ComponentDefID": "Gear_JumpJet_Generic_Assault",
+      "ComponentDefType": "JumpJet",
       "HardpointSlot": -1,
       "DamageLevel": "Functional",
       "hasPrefabName": false

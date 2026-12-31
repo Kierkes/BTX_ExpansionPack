@@ -12,7 +12,7 @@
     "Icon": "uixTxrIcon_celerity"
   },
   "MovementCapDefID": "movedef_mech_light_16",
-  "PathingCapDefID": "pathingdef_light_quad",
+  "PathingCapDefID": "pathingdef_ultralight_quad",
   "HardpointDataDefID": "hardpointdatadef_cucelerity",
   "PrefabIdentifier": "chrprfmech_cucelerity",
   "PrefabBase": "cucelerity",
