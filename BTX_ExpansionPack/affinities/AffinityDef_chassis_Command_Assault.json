@@ -5,17 +5,18 @@
     "chassisNames": [
       "chrPrfMech_atlasBase-001_100",
       "chrPrfMech_atlasiiBase-001_100",
-      "chrprfmech_atlas3base-001_100",
       "chrPrfMech_battlemasterBase-001_85",
       "chrprfmech_emperorbase-001_90",
       "chrprfmech_hermesbase-001_90",
       "chrPrfMech_highlanderBase-001_90",
       "chrprfmech_highlanderiicbase-001_90",
+      "chrprfmech_impbase-001_100",
       "chrprfmech_marauderiibase-001_100",
       "chrprfmech_marauderiicbase-001_85",
       "chrprfmech_naginatabase-001_95",
       "chrprfmech_nightstarbase-001_95",
-      "chrprfmech_schwerergustavbase-001_100"
+      "chrprfmech_schwerergustavbase-001_100",
+      "Akuma"
     ],
     "idType": "AssemblyVariant",
     "altMaps": [],

@@ -1,4 +1,9 @@
 {
+  "Custom": {
+    "AssemblyVariant": {
+      "PrefabID": "Mongrel"
+    }
+  },
   "Description": {
     "Cost": 26500000,
     "Rarity": 5,
@@ -13,9 +18,9 @@
   },
   "MovementCapDefID": "movedef_mech_assault_5",
   "PathingCapDefID": "pathingdef_assault",
-  "HardpointDataDefID": "hardpointdatadef_grendel",
-  "PrefabIdentifier": "chrprfmech_grendelbase-001",
-  "PrefabBase": "grendel",
+  "HardpointDataDefID": "hardpointdatadef_gargoyle",
+  "PrefabIdentifier": "chrprfmech_gargoylebase-001",
+  "PrefabBase": "gargoyle",
   "Tonnage": 80,
   "InitialTonnage": 37.5,
   "weightClass": "ASSAULT",

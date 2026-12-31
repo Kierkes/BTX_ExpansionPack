@@ -4,7 +4,7 @@
   "affinityData": {
     "chassisNames": [
       "chrprfmech_masondevbase-001_80",
-      "chrprfmech_ionlongbowbase-001_85",
+      "chrPrfMech_mwolongbowBase-001_85",
       "chrprfmech_salamanderbase-001_80"
     ],
     "idType": "AssemblyVariant",

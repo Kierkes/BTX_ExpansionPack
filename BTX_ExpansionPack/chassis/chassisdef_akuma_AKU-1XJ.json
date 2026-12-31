@@ -1,4 +1,9 @@
 {
+  "Custom": {
+    "AssemblyVariant": {
+      "PrefabID": "Akuma"
+    }
+  },
   "Description": {
     "Cost": 9790000,
     "Rarity": 3,

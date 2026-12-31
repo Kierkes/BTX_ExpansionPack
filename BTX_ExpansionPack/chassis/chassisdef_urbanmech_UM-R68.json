@@ -14,7 +14,7 @@
   "MovementCapDefID": "movedef_mech_light_2",
   "PathingCapDefID": "pathingdef_light",
   "HardpointDataDefID": "hardpointdatadef_urbie",
-  "PrefabIdentifier": "chrPrfMech_urbieBase-001",
+  "PrefabIdentifier": "chrprfmech_urbiebase-001",
   "PrefabBase": "urbie",
   "Tonnage": 30,
   "InitialTonnage": 8.5,
