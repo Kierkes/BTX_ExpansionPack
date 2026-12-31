@@ -45,7 +45,7 @@
       "Location": "LeftArm",
       "CurrentArmor": 5,
       "CurrentRearArmor": -1,
-      "CurrentInternalStructure": 10,
+      "CurrentInternalStructure": 15,
       "AssignedArmor": 5,
       "AssignedRearArmor": -1
     },
@@ -81,7 +81,7 @@
       "Location": "RightArm",
       "CurrentArmor": 5,
       "CurrentRearArmor": -1,
-      "CurrentInternalStructure": 10,
+      "CurrentInternalStructure": 15,
       "AssignedArmor": 5,
       "AssignedRearArmor": -1
     },

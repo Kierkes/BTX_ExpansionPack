@@ -68,7 +68,7 @@
       "InventorySlots": 8,
       "MaxArmor": 20,
       "MaxRearArmor": -1,
-      "InternalStructure": 10
+      "InternalStructure": 5
     },
     {
       "Location": "LeftTorso",
@@ -109,7 +109,7 @@
       "InventorySlots": 8,
       "MaxArmor": 20,
       "MaxRearArmor": -1,
-      "InternalStructure": 10
+      "InternalStructure": 5
     },
     {
       "Location": "LeftLeg",

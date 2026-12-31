@@ -46,6 +46,16 @@
   "DFAToHitModifier": 0,
   "DFASelfDamage": 20,
   "DFAInstability": 20,
+  "CustomParts": {
+    "Unaffected": {
+      "DesignMasks": "false",
+      "Pathing": "false",
+      "Fire": "false",
+      "Landmines": "false"
+    },
+    "ArmsCountedAsLegs": true,
+    "CustomParts": []
+  },
   "Locations": [
     {
       "Location": "Head",
