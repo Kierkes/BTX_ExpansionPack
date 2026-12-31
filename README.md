@@ -9,7 +9,7 @@ An expansion for **BattleTech Extended (BEX)** featuring hundreds of new 'Mechs 
 * **Strategic Depth:** Enhances gameplay with new tactical options and lance variety.
 
 > [!IMPORTANT]
-> The newest version (1.4) reintegrates all 100+ BattleMechs into the faction stores. The faction rosters are being updated and will be released as minor updates until the 1.5 release.
+> The 1.5 release reintegrated most of the 100+ BattleMechs into the faction stores and rosters.
 
 ## Installation
 
@@ -19,7 +19,7 @@ An expansion for **BattleTech Extended (BEX)** featuring hundreds of new 'Mechs 
 4. Unpack the mod folders into your Mods directory, overwriting all files when prompted.
 
 > [!NOTE]
-> When updating, first remove the existing `BTX_ExpansionPack` folder from your Mods directory.
+> When updating, first remove the existing `BTX_ExpansionPack` and `BTX_PlayableVehicles` folders from your Mods directory.
 
 ### 🛠️ Optionals
 
@@ -45,120 +45,121 @@ The Expansion Pack adds over **100 new BattleMechs** and **680 variants**. Most 
   
 > [!NOTE]
 > * Faction rosters use MegaMek distribution tables (RATs) to boost variant variety while keeping BEX's original chassis rarity through the late 3050s. Post-3050s rosters switch fully to MegaMek RATs.
-> * 30 chassis use proxy models chosen for their likeness to the original art.
+> * 41 chassis use proxy models chosen for their likeness to the original art.
 
 * **New hero 'Mechs are available** as unique rewards for flashpoints, like the upgraded *Yen-Lo-Wang* and *Big Steel Claw*, as well as end-of-career rewards.
 
   <details>
     <summary>New Chassis (by Availability)</summary>
   
-  | Name                              |  Proxy Model  |      Class       |   Mass   |    Avail.    | Faction Availability                                                    |
-  | :-------------------------------- | :-----------: | :--------------: | :------: | :----------: | :---------------------------------------------------------------------- |
-  | Ambassador                        |       -       |    Ultralight    |    15    |     3025     | Unique (Ultralight Start)                                               |
-  | Apollo                            |       -       |    Ultralight    |    15    |     3025     | Free Worlds League                                                      |
-  | Bellerophon                       |       -       |      Heavy       |    60    |     3025     | Free Worlds League                                                      |
-  | Celerity                          |       -       |    Ultralight    |    15    |     3025     | ComStar                                                                 |
-  | Crosscut                          |       -       |      Light       |    30    |     3025     | Pirates                                                                 |
-  | Dig King /<br>Dig Lord            |       -       |  Light<br>Heavy  | 35<br>65 | 3025<br>3057 | Pirates<br>FedCom                                                       |
-  | Dragoon                           |       -       |      Heavy       |    70    |     3025     | ComStar                                                                 |
-  | Foxfire                           |       -       |    Ultralight    |    15    |     3025     | Lyran Commonwealth                                                      |
-  | Gulon                             |       -       |      Light       |    25    |     3025     | Outworlds Alliance                                                      |
-  | Hybrid Rifleman                   |       -       |      Heavy       |    60    |     3025     | Unique (Heavy Metal Crate)                                              |
-  | Jackrabbit                        |       -       |      Light       |    25    |     3025     | ComStar, Word of Blake                                                  |
-  | Junior                            |       -       |    Ultralight    |    10    |     3025     | Federated Suns                                                          |
-  | Kiso                              |       -       |     Assault      |   100    |     3025     | Draconis Combine                                                        |
-  | Mite                              |       -       |    Ultralight    |    10    |     3025     | Federated Suns                                                          |
-  | Rampage                           |       -       |     Assault      |    85    |     3025     | Periphery States, ComStar / Word of Blake                               |
-  | Rising Star /<br>Legacy           |       -       |     Assault      |    80    | 3025<br>3064 | ComStar<br>Word of Blake                                                |
-  | Sling                             |       -       |      Light       |    25    |     3025     | ComStar, Clan Smoke Jaguar                                              |
-  | Slowpoke                          |       -       |    Ultralight    |    10    |     3025     | Capellan Confederation                                                  |
-  | Spartan                           |     Victor    |     Assault      |    80    |     3025     | ComStar / Word of Blake                                                 |
-  | Stiletto (StarDrive)              |       -       |    Ultralight    |    15    |     3025     | Draconis Combine                                                        |
-  | Titan                             |       -       |     Assault      |   100    |     3025     | Federated Suns                                                          |
-  | Matar                             |   Behemoth    |    Superheavy    |   110    |     3036     | ComStar (3036+)                                                         |
-  | Rattlesnake                       |    Generic    |      Light       |    35    |     3042     | Federated Suns                                                          |
-  | Battle Cobra                      |    Medusa     |      Medium      |    40    | 3049<br>3063 | Clan Snow Raven, Clan Steel Viper / Clans (3067+)<br>ComStar            |
-  | Bowman                            |       -       |      Heavy       |    70    |     3049     | Clan Diamond Shark, Clan Hell's Horses                                  |
-  | Fox                               |       -       |      Medium      |    50    |     3049     | Clan Ghost Bear                                                         |
-  | Galahad (Glass Spider)            |       -       |      Heavy       |    60    |     3049     | Clans                                                                   |
-  | Gladiator-B (Executioner-B)       |       -       |     Assault      |    95    |     3049     | Clans                                                                   |
-  | Grizzly                           |       -       |      Heavy       |    70    |     3049     | Clans                                                                   |
-  | Lupus                             |       -       |      Heavy       |    60    |     3049     | Clan Steel Viper                                                        |
-  | Mercury II /<br>Coyotl            |   Hellfire    |      Medium      |    40    | 3049<br>3058 | Clan Diamond Shark<br>Clan Wolf (Harvest Trials)                        |
-  | Peregrine (Horned Owl)            |    Kintaro    |      Light       |    35    |     3049     | Clans                                                                   |
-  | Phoenix Hawk IIC                  |   Hellhound   |     Assault      |    80    |     3049     | Clans                                                                   |
-  | Pulverizer                        |       -       |     Assault      |    90    |     3049     | Clan Snow Raven                                                         |
-  | Shadow Hawk IIC                   |       -       |      Medium      |    45    |     3049     | Clans                                                                   |
-  | Sidewinder                        |       -       |      Heavy       |    75    |     3049     | Clan Jade Falcon                                                        |
-  | Thresher                          | Thunderbolt   |      Heavy       |    60    |     3049     | Clans                                                                   |
-  | Woodsman /<br>Naga II             |       -       | Heavy<br>Assault | 75<br>80 |     3049     | Clan Wolf<br>Clans                                                      |
-  | Pouncer                           |     Puma      |      Medium      |    40    |     3050     | Clan Wolf<br>Clan Nova Cat (3062+)                                      |
-  | Roughneck                         |       -       |      Heavy       |    65    |     3050     | FedCom                                                                  |
-  | Storm Giant /<br>Scylla           |       -       |     Assault      |   100    | 3051<br>3062 | Clan Steel Viper<br>Clan Jade Falcon, Clan Snow Raven, Clan Steel Viper |
-  | Fire Falcon                       |  Raptor II    |      Light       |    25    |     3052     | Clan Jade Falcon<br>Clan Hell's Horses, Clan Nova Cat (3062+)           |
-  | Minsk                             |       -       |      Heavy       |    70    |     3052     | Clan Ghost Bear                                                         |
-  | Phantom                           |       -       |      Medium      |    40    |     3052     | Clans                                                                   |
-  | Raijin                            |    Locust     |      Medium      |    50    |     3052     | ComStar / Word of Blake                                                 |
-  | Stag / Stag II                    |       -       |      Medium      |    45    |     3052     | Clans / Clan Wolf                                                       |
-  | War Dog /<br>Masauwu              | BattleMaster  |      Heavy       |    75    | 3052<br>3058 | Inner Sphere<br>Clan Jade Falcon, Clan Wolf (Harvest Trials)            |
-  | Battle Hawk                       | Grasshopper   |      Light       |    30    |     3053     | Federated Suns, Lyran Commonwealth                                      |
-  | Grand Crusader                    |  Devastator   |     Assault      |    80    |     3053     | Word of Blake                                                           |
-  | Hammer                            |  Atlas SBA    |      Light       |    30    |     3053     | Free Worlds League, Word of Blake, Capellan Confederation               |
-  | Juggernaut                        |       -       |     Assault      |    90    |     3053     | Lyran Commonwealth                                                      |
-  | Nightsky                          |  Hatchetman   |      Medium      |    50    |     3053     | FedCom                                                                  |
-  | Prometheus                        |       -       |      Heavy       |    75    |     3053     | Federated Suns                                                          |
-  | Bombard                           |       -       |      Medium      |    50    |     3054     | Lyran Commonwealth                                                      |
-  | Iron Cheetah                      |       -       |     Assault      |   100    |     3054     | Clan Smoke Jaguar                                                       |
-  | Nexus                             |   Tiburon     |      Light       |    25    |     3054     | ComStar / Word of Blake                                                 |
-  | Zeus-X                            |       -       |     Assault      |    80    |     3054     | Federated Suns                                                          |
-  | Buccaneer                         |       -       |      Medium      |    55    |     3055     | Free Worlds League, Word of Blake                                       |
-  | Tempest                           |  Guillotine   |      Heavy       |    65    |     3055     | Free Worlds League, Word of Blake                                       |
-  | Sentry                            |   Commando    |      Medium      |    40    |     3056     | Federated Suns, Word of Blake                                           |
-  | Akuma                             |  Atlas III    |     Assault      |    90    |     3058     | Draconis Combine                                                        |
-  | Canis                             |       -       |     Assault      |    80    |     3058     | Clan Jade Falcon (Harvest Trials)                                       |
-  | Dervish IIC                       |       -       |      Medium      |    55    |     3058     | Clans                                                                   |
-  | Hellfire                          |       -       |      Heavy       |    60    |     3058     | Clan Steel Viper                                                        |
-  | JagerMech III                     |     Balar     |      Heavy       |    65    |     3058     | Federated Suns                                                          |
-  | Lineholder                        |    Brigand    |      Medium      |    55    |     3058     | Inner Sphere                                                            |
-  | Arctic Fox                        |     Uller     |      Light       |    30    |     3059     | Arc-Royal DC, Clan Wolf-In-exile                                        |
-  | Arctic Wolf                       |       -       |      Medium      |    40    |     3059     | Clan Wolf-In-Exile                                                      |
-  | Kabuto                            |    Javelin    |      Light       |    20    |     3059     | Draconis Combine                                                        |
-  | Marshal                           |   Chameleon   |      Medium      |    55    |     3059     | Trinity Alliance                                                        |
-  | Night Chanter (Crab Omni)         |       -       |      Medium      |    45    |     3059     | Clan Jade Falcon, Clan Wolf (Harvest Trials)                            |
-  | Spirit Walker (Black Knight Omni) |       -       |      Heavy       |    75    |     3059     | Clan Jade Falcon, Clan Wolf (Harvest Trials)                            |
-  | Warthog                           |  Linebacker   |     Assault      |    95    |     3059     | Clans                                                                   |
-  | Assassin II                       |       -       |      Medium      |    45    |     3060     | Federated Suns                                                          |
-  | Bishamon                          |   Scorpion    |      Medium      |    45    |     3060     | Draconis Combine, Free Worlds League                                    |
-  | Black Heart                       |       -       |      Heavy       |    70    |     3060     | Word of Blake (3060+)                                                   |
-  | Star Adder (Blood Asp)            |       -       |     Assault      |    90    |     3060     | Clan Hell's Horses                                                      |
-  | Black Watch                       |   Fireball    |     Assault      |    85    |     3061     | Successor States                                                        |
-  | Blitzkrieg                        |       -       |      Medium      |    50    |     3061     | Lyran Commonwealth, Free Worlds League                                  |
-  | Mantis                            |       -       |      Light       |    30    |     3061     | Lyran Commonwealth                                                      |
-  | Stiletto                          |  Jenner IIC   |      Light       |    35    |     3061     | Federated Suns, Lyran Commonwealth                                      |
-  | Thanatos                          |       -       |      Heavy       |    75    |     3061     | FedCom                                                                  |
-  | Argus                             |       -       |      Heavy       |    60    |     3062     | Federated Suns                                                          |
-  | Hellspawn                         |       -       |      Medium      |    45    |     3062     | Federated Suns                                                          |
-  | Lao Hu                            |       -       |      Heavy       |    75    |     3062     | Capellan Confederation                                                  |
-  | Mad Cat Mk II                     |       -       |     Assault      |    90    |     3062     | Clan Diamond Shark, Clan Nova Cat<br>Clans (3067+)                      |
-  | Templar                           |       -       |     Assault      |    85    |     3062     | Federated Suns                                                          |
-  | Anubis                            |       -       |      Light       |    30    |     3063     | Capellan Confederation, Magistracy of Canopus, Taurian Concordat        |
-  | Chimera                           |       -       |      Medium      |    40    |     3063     | FedCom, Draconis Combine, Word of Blake                                 |
-  | Fafnir                            |       -       |     Assault      |   100    |     3063     | Lyran Commonwealth                                                      |
-  | Gurkha                            |       -       |      Light       |    35    |     3063     | Word of Blake                                                           |
-  | Osiris                            |       -       |      Light       |    30    |     3063     | Federated Suns                                                          |
-  | Razorback                         |       -       |      Light       |    30    |     3063     | FedCom                                                                  |
-  | Sha Yu                            |       -       |      Medium      |    40    |     3063     | Capellan Confederation, Magistracy of Canopus                           |
-  | Uziel                             |       -       |      Medium      |    50    |     3063     | FedCom                                                                  |
-  | Vanquisher                        |       -       |     Assault      |   100    |     3063     | Word of Blake                                                           |
-  | Verfolger                         |       -       |      Heavy       |    65    |     3063     | Arc-Royal DC, Lyran Commonwealth                                        |
-  | Volkh                             |       -       |      Medium      |    45    |     3063     | Lyran Commonwealth                                                      |
-  | Lightray                          |    Cyclone    |      Medium      |    55    |     3064     | Word of Blake                                                           |
-  | Brigand                           |       -       |      Light       |    25    |     3065     | Pirates                                                                 |
-  | Valiant                           |       -       |      Light       |    30    |     3066     | Draconis Combine, Federated Suns, Lyran Commonwealth                    |
-  | Great Turtle                      |       -       |     Assault      |   100    |     3067     | Lyran Commonwealth                                                      |
-  | Wight                             |       -       |      Light       |    35    |     3068     | Draconis Combine, Free Worlds League, Lyran Commonwealth                |
-  | Schwerer Gustav                   |       -       |     Assault      |   100    |     3073     | Arc-Royal DC (3064+)                                                    |
-  | Slagmaiden                        |       -       |      Medium      |    55    |     3076     | Arc-Royal DC (3067+)                                                    |
+  | Name                                 |  Proxy Model  |      Class       |   Mass   |    Avail.    | Faction Availability                                                    |
+  | :----------------------------------- | :-----------: | :--------------: | :------: | :----------: | :---------------------------------------------------------------------- |
+  | Ambassador                           |       -       |    Ultralight    |    15    |     3025     | Unique (Ultralight Start)                                               |
+  | Apollo                               |       -       |    Ultralight    |    15    |     3025     | Free Worlds League                                                      |
+  | Bellerophon                          |       -       |      Heavy       |    60    |     3025     | Free Worlds League                                                      |
+  | Celerity                             |       -       |    Ultralight    |    15    |     3025     | ComStar                                                                 |
+  | Crosscut                             |       -       |      Light       |    30    |     3025     | Pirates                                                                 |
+  | Dig King /<br>Dig Lord               |       -       |  Light<br>Heavy  | 35<br>65 | 3025<br>3057 | Pirates<br>FedCom                                                       |
+  | Dragoon                              |       -       |      Heavy       |    70    |     3025     | ComStar                                                                 |
+  | Foxfire                              |       -       |    Ultralight    |    15    |     3025     | Lyran Commonwealth                                                      |
+  | Gulon                                |       -       |      Light       |    25    |     3025     | Outworlds Alliance                                                      |
+  | Hybrid Rifleman                      |       -       |      Heavy       |    60    |     3025     | Unique (Heavy Metal Crate)                                              |
+  | Jackrabbit                           |       -       |      Light       |    25    |     3025     | ComStar, Word of Blake                                                  |
+  | Junior                               |       -       |    Ultralight    |    10    |     3025     | Federated Suns                                                          |
+  | Kiso                                 |       -       |     Assault      |   100    |     3025     | Draconis Combine                                                        |
+  | Mite                                 |       -       |    Ultralight    |    10    |     3025     | Federated Suns                                                          |
+  | Rampage                              |       -       |     Assault      |    85    |     3025     | Periphery States, ComStar / Word of Blake                               |
+  | Rising Star /<br>Legacy              |       -       |     Assault      |    80    | 3025<br>3064 | ComStar<br>Word of Blake                                                |
+  | Sling                                |       -       |      Light       |    25    |     3025     | ComStar, Clan Smoke Jaguar                                              |
+  | Slowpoke                             |       -       |    Ultralight    |    10    |     3025     | Capellan Confederation                                                  |
+  | Spartan                              |     Victor    |     Assault      |    80    |     3025     | ComStar / Word of Blake                                                 |
+  | Stiletto (StarDrive)                 |       -       |    Ultralight    |    15    |     3025     | Draconis Combine                                                        |
+  | Titan                                |       -       |     Assault      |   100    |     3025     | Federated Suns                                                          |
+  | Matar                                |   Behemoth    |    Superheavy    |   110    |     3036     | ComStar (3036+)                                                         |
+  | Rattlesnake                          |    Generic    |      Light       |    35    |     3042     | Federated Suns                                                          |
+  | Battle Cobra                         |    Medusa     |      Medium      |    40    | 3049<br>3063 | Clan Snow Raven, Clan Steel Viper / Clans (3067+)<br>ComStar            |
+  | Bowman                               |       -       |      Heavy       |    70    |     3049     | Clan Diamond Shark, Clan Hell's Horses                                  |
+  | Fox                                  |       -       |      Medium      |    50    |     3049     | Clan Ghost Bear                                                         |
+  | Galahad<br>(Glass Spider)            |       -       |      Heavy       |    60    |     3049     | Clans                                                                   |
+  | Gladiator-B<br>(Executioner-B)       |       -       |     Assault      |    95    |     3049     | Clans                                                                   |
+  | Grizzly                              |       -       |      Heavy       |    70    |     3049     | Clans                                                                   |
+  | Mongrel<br>(Grotesque)               |   Gargoyle    |     Assault      |    80    |     3049     | Clan Diamond Shark                                                      |
+  | Lupus                                |       -       |      Heavy       |    60    |     3049     | Clan Steel Viper                                                        |
+  | Mercury II /<br>Coyotl               |   Hellfire    |      Medium      |    40    | 3049<br>3058 | Clan Diamond Shark<br>Clan Wolf (Harvest Trials)                        |
+  | Peregrine<br>(Horned Owl)            |    Kintaro    |      Light       |    35    |     3049     | Clans                                                                   |
+  | Phoenix Hawk IIC                     |   Hellhound   |     Assault      |    80    |     3049     | Clans                                                                   |
+  | Pulverizer                           |       -       |     Assault      |    90    |     3049     | Clan Snow Raven                                                         |
+  | Shadow Hawk IIC                      |       -       |      Medium      |    45    |     3049     | Clans                                                                   |
+  | Sidewinder                           |       -       |      Heavy       |    75    |     3049     | Clan Jade Falcon                                                        |
+  | Thresher                             | Thunderbolt   |      Heavy       |    60    |     3049     | Clans                                                                   |
+  | Woodsman /<br>Naga II                |       -       | Heavy<br>Assault | 75<br>80 |     3049     | Clan Wolf<br>Clans                                                      |
+  | Pouncer                              |     Puma      |      Medium      |    40    |     3050     | Clan Wolf<br>Clan Nova Cat (3062+)                                      |
+  | Roughneck                            |       -       |      Heavy       |    65    |     3050     | FedCom                                                                  |
+  | Storm Giant /<br>Scylla              |       -       |     Assault      |   100    | 3051<br>3062 | Clan Steel Viper<br>Clan Jade Falcon, Clan Snow Raven, Clan Steel Viper |
+  | Fire Falcon                          |  Raptor II    |      Light       |    25    |     3052     | Clan Jade Falcon<br>Clan Hell's Horses, Clan Nova Cat (3062+)           |
+  | Minsk                                |       -       |      Heavy       |    70    |     3052     | Clan Ghost Bear                                                         |
+  | Phantom                              |       -       |      Medium      |    40    |     3052     | Clans                                                                   |
+  | Raijin                               |    Locust     |      Medium      |    50    |     3052     | ComStar / Word of Blake                                                 |
+  | Stag /<br>Stag II                    |       -       |      Medium      |    45    |     3052     | Clans / Clan Wolf                                                       |
+  | War Dog /<br>Masauwu                 | BattleMaster  |      Heavy       |    75    | 3052<br>3058 | Inner Sphere<br>Clan Jade Falcon, Clan Wolf (Harvest Trials)            |
+  | Battle Hawk                          | Grasshopper   |      Light       |    30    |     3053     | Federated Suns, Lyran Commonwealth                                      |
+  | Grand Crusader                       |  Devastator   |     Assault      |    80    |     3053     | Word of Blake                                                           |
+  | Hammer                               |  Atlas SBA    |      Light       |    30    |     3053     | Free Worlds League, Word of Blake, Capellan Confederation               |
+  | Juggernaut                           |       -       |     Assault      |    90    |     3053     | Lyran Commonwealth                                                      |
+  | Nightsky                             |  Hatchetman   |      Medium      |    50    |     3053     | FedCom                                                                  |
+  | Prometheus                           |       -       |      Heavy       |    75    |     3053     | Federated Suns                                                          |
+  | Bombard                              |       -       |      Medium      |    50    |     3054     | Lyran Commonwealth                                                      |
+  | Iron Cheetah                         |       -       |     Assault      |   100    |     3054     | Clan Smoke Jaguar                                                       |
+  | Nexus                                |   Tiburon     |      Light       |    25    |     3054     | ComStar / Word of Blake                                                 |
+  | Zeus-X                               |       -       |     Assault      |    80    |     3054     | Federated Suns                                                          |
+  | Buccaneer                            |       -       |      Medium      |    55    |     3055     | Free Worlds League, Word of Blake                                       |
+  | Tempest                              |  Guillotine   |      Heavy       |    65    |     3055     | Free Worlds League, Word of Blake                                       |
+  | Sentry                               |   Commando    |      Medium      |    40    |     3056     | Federated Suns, Word of Blake                                           |
+  | Akuma                                |  Atlas III    |     Assault      |    90    |     3058     | Draconis Combine                                                        |
+  | Canis                                |       -       |     Assault      |    80    |     3058     | Clan Jade Falcon (Harvest Trials)                                       |
+  | Dervish IIC                          |       -       |      Medium      |    55    |     3058     | Clans                                                                   |
+  | Hellfire                             |       -       |      Heavy       |    60    |     3058     | Clan Steel Viper                                                        |
+  | JagerMech III                        |     Balar     |      Heavy       |    65    |     3058     | Federated Suns                                                          |
+  | Lineholder                           |    Brigand    |      Medium      |    55    |     3058     | Inner Sphere                                                            |
+  | Arctic Fox                           |     Uller     |      Light       |    30    |     3059     | Arc-Royal DC, Clan Wolf-In-exile                                        |
+  | Arctic Wolf                          |       -       |      Medium      |    40    |     3059     | Clan Wolf-In-Exile                                                      |
+  | Kabuto                               |    Javelin    |      Light       |    20    |     3059     | Draconis Combine                                                        |
+  | Marshal                              |   Chameleon   |      Medium      |    55    |     3059     | Trinity Alliance                                                        |
+  | Night Chanter<br>(Crab Omni)         |       -       |      Medium      |    45    |     3059     | Clan Jade Falcon, Clan Wolf (Harvest Trials)                            |
+  | Spirit Walker<br>(Black Knight Omni) |       -       |      Heavy       |    75    |     3059     | Clan Jade Falcon, Clan Wolf (Harvest Trials)                            |
+  | Warthog                              |  Linebacker   |     Assault      |    95    |     3059     | Clans                                                                   |
+  | Assassin II                          |       -       |      Medium      |    45    |     3060     | Federated Suns                                                          |
+  | Bishamon                             |   Scorpion    |      Medium      |    45    |     3060     | Draconis Combine, Free Worlds League                                    |
+  | Black Heart                          |       -       |      Heavy       |    70    |     3060     | Word of Blake (3060+)                                                   |
+  | Star Adder<br>(Blood Asp)            |       -       |     Assault      |    90    |     3060     | Clan Hell's Horses                                                      |
+  | Black Watch                          |   Fireball    |     Assault      |    85    |     3061     | Successor States                                                        |
+  | Blitzkrieg                           |       -       |      Medium      |    50    |     3061     | Lyran Commonwealth, Free Worlds League                                  |
+  | Mantis                               |       -       |      Light       |    30    |     3061     | Lyran Commonwealth                                                      |
+  | Stiletto                             |  Jenner IIC   |      Light       |    35    |     3061     | Federated Suns, Lyran Commonwealth                                      |
+  | Thanatos                             |       -       |      Heavy       |    75    |     3061     | FedCom                                                                  |
+  | Argus                                |       -       |      Heavy       |    60    |     3062     | Federated Suns                                                          |
+  | Hellspawn                            |       -       |      Medium      |    45    |     3062     | Federated Suns                                                          |
+  | Lao Hu                               |       -       |      Heavy       |    75    |     3062     | Capellan Confederation                                                  |
+  | Mad Cat Mk II                        |       -       |     Assault      |    90    |     3062     | Clan Diamond Shark, Clan Nova Cat<br>Clans (3067+)                      |
+  | Templar                              |       -       |     Assault      |    85    |     3062     | Federated Suns                                                          |
+  | Anubis                               |       -       |      Light       |    30    |     3063     | Capellan Confederation, Magistracy of Canopus, Taurian Concordat        |
+  | Chimera                              |       -       |      Medium      |    40    |     3063     | FedCom, Draconis Combine, Word of Blake                                 |
+  | Fafnir                               |       -       |     Assault      |   100    |     3063     | Lyran Commonwealth                                                      |
+  | Gurkha                               |       -       |      Light       |    35    |     3063     | Word of Blake                                                           |
+  | Osiris                               |       -       |      Light       |    30    |     3063     | Federated Suns                                                          |
+  | Razorback                            |       -       |      Light       |    30    |     3063     | FedCom                                                                  |
+  | Sha Yu                               |       -       |      Medium      |    40    |     3063     | Capellan Confederation, Magistracy of Canopus                           |
+  | Uziel                                |       -       |      Medium      |    50    |     3063     | FedCom                                                                  |
+  | Vanquisher                           |       -       |     Assault      |   100    |     3063     | Word of Blake                                                           |
+  | Verfolger                            |       -       |      Heavy       |    65    |     3063     | Arc-Royal DC, Lyran Commonwealth                                        |
+  | Volkh                                |       -       |      Medium      |    45    |     3063     | Lyran Commonwealth                                                      |
+  | Lightray                             |    Cyclone    |      Medium      |    55    |     3064     | Word of Blake                                                           |
+  | Brigand                              |       -       |      Light       |    25    |     3065     | Pirates                                                                 |
+  | Valiant                              |       -       |      Light       |    30    |     3066     | Draconis Combine, Federated Suns, Lyran Commonwealth                    |
+  | Great Turtle                         |       -       |     Assault      |   100    |     3067     | Lyran Commonwealth                                                      |
+  | Wight                                |       -       |      Light       |    35    |     3068     | Draconis Combine, Free Worlds League, Lyran Commonwealth                |
+  | Schwerer Gustav                      |       -       |     Assault      |   100    |     3073     | Arc-Royal DC (3064+)                                                    |
+  | Slagmaiden                           |       -       |      Medium      |    55    |     3076     | Arc-Royal DC (3067+)                                                    |
 
   ² Wolf's Dragoons and mercenaries have access to many of these 'Mechs.
   </details>
@@ -235,12 +236,11 @@ The Expansion Pack significantly expands mission and lance generation logic to c
 
 ## Roadmap
 
-### History
-
-* **v0.1 to v0.9** focused on adding new 'Mechs, equipment, and later vehicles.
-* **v1.0 to v1.4** expanded the mod scope to include various new features.
-
-### Future Plans
-
-* **v1.5** will focus on updating the faction rosters and allowing more customization in the MechLab.
-* **v2.0** will focus on adding new factions and the FedCom Civil War. This is currently the last planned major update.
+| Version    |       Update Name       | Release Date  | Description                                                                                                                              |
+| :--------: | :---------------------: | :-----------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.1 to 0.9 |            -            |   2023—2024   | • Added new 'Mechs, equipment, and later vehicles.                                                                                       |
+|  **1.0**   |   **Tactics Update**    |   July 2025   | • Ported the mod to BEX:T, reintroducing playable vehicles and adding new mechanics.                                                     |
+| 1.1 to 1.4 |            -            |   2025—2026   | • Added back content from previous versions.<br> • Expanded the mod scope to include various new features.                               |
+|  **1.5**   | **Content Integration** | December 2026 | • Reintegrated most 'Mechs and vehicles into the faction stores and rosters.                                                             |
+| 1.6 to 1.9 |            -            |      TBD      | • Will finish rounding out the mod by add the latest variants and replacing placeholder text and icons.                                  |
+|    2.0     |   Timeline Expansion    |      TBD      | • Will expand the map and timeline to include new factions and the FedCom Civil War.<br>This is currently the last planned major update. |
