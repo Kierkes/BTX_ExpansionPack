@@ -98,7 +98,7 @@ namespace BTX_ExpansionPack.Features.Simulation
                 }
                 catch (Exception ex)
                 {
-                    Main.Logger.LogError($"[SetupFactionTables] Failed to parse '{file}': {ex.Message}");
+                    Main.Logger.LogError($"[FactionTables] Failed to parse '{file}': {ex.Message}");
                 }
             }
 

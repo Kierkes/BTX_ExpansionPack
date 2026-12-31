@@ -183,12 +183,14 @@
 
     "TagToShopItemCollection": {
       "Arc-RoyalDC": "itemCollection_minor_Arc-RoyalDC",
+      "Circinus": "itemCollection_minor_Circinus",
       "Calderon": "itemCollection_minor_TaurianConcordat",
       "Davion": "itemCollection_minor_Davion",
       "Ives": "itemCollection_minor_Ives",
       "Kurita": "itemCollection_minor_Kurita",
       "Liao": "itemCollection_minor_Liao",
       "MagistracyOfCanopus": "itemCollection_minor_MagistracyOfCanopus",
+      "Marian": "itemCollection_minor_Marian",
       "Marik": "itemCollection_minor_Marik",
       "Outworld": "itemCollection_minor_Outworld",
       "Rasalhague": "itemCollection_minor_Rasalhague",

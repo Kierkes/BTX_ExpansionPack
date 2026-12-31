@@ -1,0 +1,16 @@
+,Mercenaries,,,,,,,,,,,
+,Collection:MercenariesA,150,,150,,150,,150,,150,,150
+,Collection:MercenariesB,200,,200,,200,,200,,200,,200
+,Collection:MercenariesC,300,,300,,300,,300,,300,,300
+,Collection:MercenariesD,200,,200,,200,,200,,200,,200
+,Collection:MercenariesF,150,,150,,150,,150,,150,,150
+,,,,,,,,,,,,
+BV,Dates,3025-01-01T00:00:00Z,,3039-01-01T00:00:00Z,,3050-01-01T00:00:00Z,,3058-01-01T00:00:00Z,,3062-01-01T00:00:00Z,,3067-01-01T00:00:00Z
+,Lights,,,,,,,,,,,
+384,mechdef_wasp_WSP-1A,1000,,1000,,1000,,1000,,1000,,1000
+,Mediums,,,,,,,,,,,
+1064,mechdef_shadowhawk_SHD-2H,1000,,1000,,1000,,1000,,1000,,1000
+,Heavies,,,,,,,,,,,
+1317,mechdef_crusader_CRD-3R,1000,,1000,,1000,,1000,,1000,,1000
+,Assaults,,,,,,,,,,,
+1422,mechdef_banshee_BNC-3E,1000,,1000,,1000,,1000,,1000,,1000
