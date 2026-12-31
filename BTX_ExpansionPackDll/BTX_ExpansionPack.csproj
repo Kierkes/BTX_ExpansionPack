@@ -98,6 +98,9 @@
     <Reference Include="IRBTModUtils">
       <HintPath>$(BattleTechGameDir)\Mods\IRBTModUtils\IRBTModUtils.dll</HintPath>
     </Reference>
+    <Reference Include="ISM3025">
+      <HintPath>$(BattleTechGameDir)\Mods\ISM3025\ISM3025.dll</HintPath>
+    </Reference>
     <Reference Include="MechAffinity">
       <HintPath>$(BattleTechGameDir)\Mods\MechAffinity\MechAffinity.dll</HintPath>
     </Reference>

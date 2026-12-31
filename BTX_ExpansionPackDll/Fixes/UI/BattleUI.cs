@@ -131,6 +131,7 @@ namespace BTX_ExpansionPack.Fixes.UI
             {
                 return new CodeMatcher(instructions)
                     .MatchForward(false, new CodeMatch(OpCodes.Callvirt, AccessTools.PropertyGetter(typeof(BaseDescriptionDef), "Details")))
+                    .Advance(1)
                     .InsertAndAdvance(new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(WeaponAmmoCounterHover_ShowSidePanel), "ShortenDescription")))
                     .InstructionEnumeration();
             }

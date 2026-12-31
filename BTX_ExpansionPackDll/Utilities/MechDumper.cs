@@ -37,13 +37,13 @@ namespace BTX_ExpansionPack.Utilities
         {
             try
             {
-                string filePath = Path.Combine(Main.modDir, "misc", "scripts", "mech_stats.csv");
+                string outputPath = Path.Combine(Main.modDir, "misc", "scripts", "mech_stats.csv");
                 Main.Logger.Log($"[MechDumper] Starting dump...");
 
                 var processedChassis = new HashSet<string>();
                 int count = 0;
 
-                using (var writer = new StreamWriter(filePath))
+                using (var writer = new StreamWriter(outputPath))
                 {
                     writer.WriteLine("Mech ID,Variant Name,Max Tonnage,Calculated Initial Tonnage,Current Initial Tonnage,Difference,Heat Rating,Range Rating");
 

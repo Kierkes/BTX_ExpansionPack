@@ -26,11 +26,16 @@ namespace BTX_ExpansionPack.Core.Helpers
 
             }
 
-            public static void StoreContext(string lanceName, int difficulty, string lanceDefId, string factionId) =>
+            public static void StoreContext(string lanceName, int difficulty, string lanceDefId, string factionId)
+            {
+                if (string.IsNullOrEmpty(lanceName))
+                    return;
+
                 storedContexts[lanceName] = new GenerationContext(difficulty, lanceDefId, factionId);
+            }
 
             public static GenerationContext GetContext(string lanceName) =>
-                storedContexts.TryGetValue(lanceName, out var context) ? context : null;
+                string.IsNullOrEmpty(lanceName) ? null : storedContexts.TryGetValue(lanceName, out var context) ? context : null;
 
             public static void ClearAllContexts() =>
                 storedContexts.Clear();

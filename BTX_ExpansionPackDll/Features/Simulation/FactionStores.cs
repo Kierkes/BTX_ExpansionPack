@@ -1,5 +1,4 @@
 using BattleTech;
-using BEXTimeline;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection.Emit;
@@ -101,7 +100,31 @@ namespace BTX_ExpansionPack.Features.Simulation
         }
 
         /// <summary>
-        /// Fix the faction stores on the Alpheratz and Wernke systems so that they update over time.
+        /// Allows Circinus-controlled systems to have shops.
+        /// </summary>
+        [HarmonyPatch(typeof(ISM3025.Features.ShopGeneration), "TryAddItemCollections")]
+        public static class ShopGeneration_TryAddItemCollections
+        {
+            [HarmonyTranspiler]
+            public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+            {
+                var matcher = new CodeMatcher(instructions)
+                    .MatchForward(false,
+                        new CodeMatch(OpCodes.Ldarg_0),
+                        new CodeMatch(OpCodes.Callvirt, AccessTools.PropertyGetter(typeof(StarSystemDef), nameof(StarSystemDef.OwnerValue))),
+                        new CodeMatch(OpCodes.Callvirt, AccessTools.PropertyGetter(typeof(EnumValue), nameof(EnumValue.Name))),
+                        new CodeMatch(i => i.opcode == OpCodes.Ldstr && Equals(i.operand, "Circinus")),
+                        new CodeMatch(OpCodes.Call, AccessTools.Method(typeof(string), "op_Inequality", [typeof(string), typeof(string)])),
+                        new CodeMatch(i => i.opcode == OpCodes.Brfalse || i.opcode == OpCodes.Brfalse_S))
+                    .ThrowIfInvalid("Failed to find the Circinus exclusion in shop generation")
+                    .RemoveInstructions(6);
+
+                return matcher.InstructionEnumeration();
+            }
+        }
+
+        /// <summary>
+        /// Fixes the faction stores on the Alpheratz and Wernke systems so that they update over time.
         /// </summary>
         [HarmonyPatch(typeof(StarSystem), "Rehydrate")]
         public static class StarSystem_Rehydrate
@@ -136,7 +159,7 @@ namespace BTX_ExpansionPack.Features.Simulation
         /// <summary>
         /// Correctly handles systemdef IDs with parenthetical suffixes when creating faction stores.
         /// </summary>
-        [HarmonyPatch(typeof(UpdateOwnership), "UpdateTheMap")]
+        [HarmonyPatch(typeof(BEXTimeline.UpdateOwnership), "UpdateTheMap")]
         public static class UpdateOwnership_UpdateTheMap
         {
             [HarmonyTranspiler]
