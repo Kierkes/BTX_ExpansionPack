@@ -39,7 +39,6 @@
   "ComponentTags": {
     "items": [
       "not_critable",
-      "BUILT-IN",
       "CAC_C_ArtilleryLoader"
     ],
     "tagSetSourceFile": ""
