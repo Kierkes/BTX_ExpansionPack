@@ -1,10 +1,10 @@
 {
   "Custom": {
     "AddonReference": {
-      "installedLocationOnly": true,
+      "installedLocationOnly": false,
       "autoTarget": true,
       "WeaponAddonIds": [
-        "weaponupgrade_artillery_loader_WMN"
+        "weaponupgrade_artillery_loader"
       ]
     }
   },

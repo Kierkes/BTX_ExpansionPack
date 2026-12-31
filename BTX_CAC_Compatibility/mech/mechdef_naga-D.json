@@ -108,6 +108,16 @@
   "inventory": [
     {
       "MountedLocation": "LeftTorso",
+      "ComponentDefID": "Gear_Addon_Artillery_Loader_NGA",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "IsFixed": true,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "arty0"
+    },
+    {
+      "MountedLocation": "LeftTorso",
       "ComponentDefID": "Weapon_SRM_CSRM4_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
@@ -145,6 +155,16 @@
       "HardpointSlot": 0,
       "DamageLevel": "Functional",
       "hasPrefabName": false
+    },
+    {
+      "MountedLocation": "RightTorso",
+      "ComponentDefID": "Gear_Addon_Artillery_Loader_NGA",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "IsFixed": true,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "arty1"
     },
     {
       "MountedLocation": "RightTorso",

@@ -158,12 +158,22 @@
       "hasPrefabName": false
     },
     {
+      "MountedLocation": "CenterTorso",
+      "ComponentDefID": "Gear_Addon_Artillery_Loader",
+      "ComponentDefType": "Upgrade",
+      "HardpointSlot": -1,
+      "DamageLevel": "Functional",
+      "hasPrefabName": false,
+      "TargetComponentGUID": "arty"
+    },
+    {
       "MountedLocation": "RightTorso",
       "ComponentDefID": "Weapon_Artillery_ArrowIV_0-STOCK",
       "ComponentDefType": "Weapon",
       "HardpointSlot": 0,
       "DamageLevel": "Functional",
-      "hasPrefabName": false
+      "hasPrefabName": false,
+      "LocalGUID": "arty"
     }
   ],
   "MinAppearanceDate": "3060-01-01T00:00:00Z"

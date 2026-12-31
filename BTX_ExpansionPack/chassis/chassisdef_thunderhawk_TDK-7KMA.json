@@ -234,15 +234,6 @@
       "hasPrefabName": false
     },
     {
-      "MountedLocation": "LeftArm",
-      "ComponentDefID": "Gear_Addon_Artillery_Loader_TDK",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "IsFixed": true,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false
-    },
-    {
       "MountedLocation": "LeftTorso",
       "ComponentDefID": "Weapon_Artillery_ArrowIV_0-FIXED",
       "ComponentDefType": "Weapon",

@@ -240,26 +240,6 @@
       "LocalGUID": "arty0"
     },
     {
-      "MountedLocation": "LeftTorso",
-      "ComponentDefID": "Gear_Addon_Artillery_Loader",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "IsFixed": true,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "TargetComponentGUID": "arty0"
-    },
-    {
-      "MountedLocation": "RightTorso",
-      "ComponentDefID": "Gear_Addon_Artillery_Loader",
-      "ComponentDefType": "Upgrade",
-      "HardpointSlot": -1,
-      "IsFixed": true,
-      "DamageLevel": "Functional",
-      "hasPrefabName": false,
-      "LocalGUID": "arty1"
-    },
-    {
       "MountedLocation": "RightArm",
       "ComponentDefID": "Weapon_Artillery_CArrowIV_0-STOCK",
       "ComponentDefType": "Weapon",
